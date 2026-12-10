@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://onehealthplaza-code.github.io/CARDIO-LIBRARY/sitemap.xml

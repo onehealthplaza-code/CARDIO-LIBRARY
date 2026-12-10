@@ -1,0 +1,29 @@
+{
+ "name": "Cardiovascular Digital Library",
+ "short_name": "Cardio Library",
+ "lang": "en",
+ "start_url": "./en.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#4a0a1c",
+ "description": "Curriculum catalogue of 10,000 cardiovascular education titles",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

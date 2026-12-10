@@ -8,8 +8,8 @@
 --ink:light-dark(#1a0910,#f6ecef);--mute:light-dark(#6d5660,#bba6ae);--line:light-dark(#efdde2,#36222a);--card:light-dark(#fff,#1c1016);
 --red:light-dark(#c8183a,#ff5d78);--redbg:light-dark(#fde7ec,#3a1420);
 --wine:light-dark(#4a0a1c,#230610);--wine2:light-dark(#6e1030,#3a0b1c);--onwine:#fbeef2;--onwine2:#e9b9c7;
---p1:light-dark(#d0213b,#ff6079);--p2:light-dark(#0c8a82,#3cd3c5);--p3:light-dark(#b01f6c,#f36cb0);--p4:light-dark(#2d5fd3,#7ea4ff);--p5:light-dark(#b8720a,#f3b545);--p6:light-dark(#7140c6,#b48dff);
---grad:linear-gradient(90deg,#d0213b,#b01f6c 40%,#7140c6)}
+--p1:light-dark(#d0213b,#ff6079);--p2:light-dark(#0a7770,#3cd3c5);--p3:light-dark(#b01f6c,#f36cb0);--p4:light-dark(#2d5fd3,#7ea4ff);--p5:light-dark(#99600a,#f3b545);--p6:light-dark(#7140c6,#b48dff);
+--onp:light-dark(#fff,#160a10);--grad:linear-gradient(90deg,#d0213b,#b01f6c 40%,#7140c6)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth}
@@ -97,7 +97,7 @@ td.no{padding-inline-start:16px}
 .parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:22px;margin-top:30px;align-items:start}
 .part{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:20px;border-top:5px solid var(--pc)}
 .part h3{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px;color:#fff}
-.part h3 .pn{display:inline-grid;place-items:center;min-width:36px;height:30px;padding:0 6px;border-radius:8px;background:var(--pc);color:#fff;font-size:15px}
+.part h3 .pn{display:inline-grid;place-items:center;min-width:36px;height:30px;padding:0 6px;border-radius:8px;background:var(--pc);color:var(--onp);font-size:15px}
 .part h3 small{font:400 14px "Public Sans";color:var(--onwine2)}
 .row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 52px;gap:12px;align-items:center;padding:8px 0;border:0;border-bottom:1px solid rgba(255,255,255,.1);cursor:pointer;background:none;width:100%;text-align:start;color:var(--onwine)}
 .row:last-child{border-bottom:0}
@@ -125,9 +125,9 @@ td.no{padding-inline-start:16px}
 /* title dialog */
 dialog{border:0;border-radius:16px;padding:0;max-width:640px;width:calc(100% - 24px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35);overflow:hidden}
 dialog::backdrop{background:rgba(30,6,14,.6)}
-.dhd{background:var(--pc);color:#fff;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.dhd .code{color:#fff}
-.dhd button{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:8px;height:40px;padding:0 14px;font-weight:600;cursor:pointer}
+.dhd{background:var(--pc);color:var(--onp);padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.dhd .code{color:inherit}
+.dhd button{background:rgba(128,128,128,.22);border:0;color:inherit;border-radius:8px;height:40px;padding:0 14px;font-weight:600;cursor:pointer}
 .dlg{padding:22px 26px 26px;display:grid;gap:16px}
 .dlg dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0}
 .dlg dt{color:var(--mute);font-size:14px}.dlg dd{margin:0;font-weight:600}
@@ -162,7 +162,7 @@ dialog::backdrop{background:rgba(30,6,14,.6)}
 .think i:nth-child(2){animation-delay:.2s;background:var(--p4)}.think i:nth-child(3){animation-delay:.4s;background:var(--p6)}
 @keyframes pulse{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.think i{animation:none}}
-.kc{display:inline;font:600 12.5px "IBM Plex Mono",monospace;color:#fff;background:var(--pc);border:0;border-radius:5px;padding:1px 6px;cursor:pointer;white-space:nowrap}
+.kc{display:inline;font:600 12.5px "IBM Plex Mono",monospace;color:var(--onp);background:var(--pc);border:0;border-radius:5px;padding:1px 6px;cursor:pointer;white-space:nowrap}
 .kc:hover{filter:brightness(1.15)}
 .sugs{display:flex;flex-wrap:wrap;gap:8px}
 .sugs button{border:1.5px solid var(--sc);background:color-mix(in srgb,var(--sc) 9%,var(--card));color:var(--ink);border-radius:12px;padding:9px 12px;font-size:14px;text-align:start;cursor:pointer;min-height:44px}

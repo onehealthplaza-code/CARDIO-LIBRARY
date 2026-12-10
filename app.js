@@ -5,7 +5,7 @@ id:{titles:"judul",of:"dari",untitled:"(judul kosong di katalog sumber)",all:{pa
  part:"Bagian",my:"Daftar saya",rm:"Hapus filter",title:"Judul",fmt:"Format",lvl:"Level",save:"Simpan",saveX:"Simpan",
  none:"Tidak ada judul yang cocok. Coba kata kunci lain, atur ulang filter, atau tanyakan ke Asisten AI.",prev:"‹ Sebelumnya",next:"Berikutnya ›",page:(a,b)=>`Halaman ${a} dari ${b}`,
  close:"Tutup",cat:"Kategori",aud:"Sasaran asli",status:"Status",entry:"Entri katalog — belum dikembangkan dan ditelaah klinis",
- saved:"★ Tersimpan",toSave:"☆ Simpan ke daftar",copyRef:"Salin referensi",copied:"Tersalin ✓",copyFail:"Gagal menyalin",seeAll:c=>`Lihat semua ${c}`,askAbout:"Tanya AI tentang judul ini",
+ saved:"★ Tersimpan",toSave:"☆ Simpan ke daftar",copyRef:"Salin referensi",copyLink:"Salin tautan",copied:"Tersalin ✓",copyFail:"Gagal menyalin",seeAll:c=>`Lihat semua ${c}`,askAbout:"Tanya AI tentang judul ini",
  near:"Judul berdekatan dalam kategori yang sama",audLbl:"sasaran",catName:"Katalog Kurikulum v2.0",loading:k=>`Memuat katalog… ${k} KB`,loadFail:"Katalog gagal dimuat. Buka situs ini melalui server web (bukan langsung dari berkas), lalu muat ulang.",
  csvHdr:["No.","Kode katalog","Judul","Bagian kurikulum","Kategori","Format","Sasaran asli","Level kurikulum"],csvName:"katalog-kardiovaskular",csvOk:"Tersimpan ✓",csvCopied:"CSV disalin ke papan klip",csvFail:"Ekspor gagal",csvNo:"Dibatalkan",
  topics:"topik",beat:(p,n,c)=>`Bagian ${p}: ${n}, ${c} judul`,
@@ -22,7 +22,7 @@ en:{titles:"titles",of:"of",untitled:"(title missing in the source catalogue)",a
  part:"Part",my:"My list",rm:"Remove filter",title:"Title",fmt:"Format",lvl:"Level",save:"Save",saveX:"Save",
  none:"No titles match. Try another keyword, reset the filters, or ask the AI assistant.",prev:"‹ Previous",next:"Next ›",page:(a,b)=>`Page ${a} of ${b}`,
  close:"Close",cat:"Category",aud:"Original audience",status:"Status",entry:"Catalogue entry — not yet developed or clinically reviewed",
- saved:"★ Saved",toSave:"☆ Save to my list",copyRef:"Copy reference",copied:"Copied ✓",copyFail:"Copy failed",seeAll:c=>`See all ${c}`,askAbout:"Ask AI about this title",
+ saved:"★ Saved",toSave:"☆ Save to my list",copyRef:"Copy reference",copyLink:"Copy link",copied:"Copied ✓",copyFail:"Copy failed",seeAll:c=>`See all ${c}`,askAbout:"Ask AI about this title",
  near:"Nearby titles in the same category",audLbl:"audience",catName:"Revised Curriculum Catalogue v2.0",loading:k=>`Loading catalogue… ${k} KB`,loadFail:"The catalogue could not load. Open this site through a web server (not directly from the file), then reload.",
  csvHdr:["No.","Catalogue code","Title","Curriculum part","Category","Format","Original audience","Curriculum level"],csvName:"cardiovascular-catalogue",csvOk:"Saved ✓",csvCopied:"CSV copied to clipboard",csvFail:"Export failed",csvNo:"Cancelled",
  topics:"topics",beat:(p,n,c)=>`Part ${p}: ${n}, ${c} titles`,
@@ -44,12 +44,12 @@ const PARTS=[
  ["V",{id:"Populasi Khusus, Rehabilitasi dan Perawatan",en:"Special Populations, Rehabilitation, and Care"},{id:"Populasi khusus",en:"Special populations"},"--p5",[["SP","Special Populations in Cardiology",14],["RH","Rehabilitation, Nursing, and Continuing Care",13]]],
  ["VI",{id:"Riset, Pendidikan dan Sistem Kesehatan",en:"Research, Education, and Health Systems"},{id:"Riset & sistem",en:"Research & systems"},"--p6",[["RS","Research, Education, and Health Systems",28]]]];
 const PN=i=>PARTS[i][1][LANG],PC=i=>`var(${PARTS[i][3]})`;
-const LV=[["L1",{id:"Publik / Pasien",en:"Public / Patient"},{id:"Literasi untuk masyarakat dan pasien",en:"Public and patient literacy"},"#1f8a6e"],
+const LV=[["L1",{id:"Publik / Pasien",en:"Public / Patient"},{id:"Literasi untuk masyarakat dan pasien",en:"Public and patient literacy"},"#17785f"],
  ["L2",{id:"Dasar / Pelajar",en:"Foundational / Learner"},{id:"Mahasiswa dan pembelajar tahap awal",en:"Students and foundational learners"},"#2d6fd0"],
  ["L3",{id:"Klinis Umum / Tim",en:"General Clinical / Team"},{id:"Praktik klinis umum dan tim perawatan",en:"General clinical practice and care teams"},"#7a48c4"],
  ["L4",{id:"Spesialis / Lanjut",en:"Specialty / Advanced"},{id:"Spesialis, fellowship dan praktik lanjut",en:"Specialty, fellowship and advanced practice"},"#c8183a"],
- ["L5",{id:"Riset / Kepemimpinan",en:"Research / Leadership"},{id:"Riset, pendidikan, kepemimpinan dan kebijakan",en:"Research, education, leadership and policy"},"#b8720a"],
- ["X",{id:"Lintas level / Internasional",en:"Cross-level / International"},{id:"Edisi dwibahasa dan internasional",en:"Bilingual and international editions"},"#0c8a82"],
+ ["L5",{id:"Riset / Kepemimpinan",en:"Research / Leadership"},{id:"Riset, pendidikan, kepemimpinan dan kebijakan",en:"Research, education, leadership and policy"},"#99600a"],
+ ["X",{id:"Lintas level / Internasional",en:"Cross-level / International"},{id:"Edisi dwibahasa dan internasional",en:"Bilingual and international editions"},"#0a7770"],
  ["?",{id:"Perlu ditinjau",en:"Review audience"},{id:"Penetapan sasaran pembaca perlu ditinjau",en:"Audience assignment needs review"},"#7d6f76"]];
 const LVN=i=>LV[i][1][LANG];
 const CAT={},catPart={};PARTS.forEach((p,pi)=>p[4].forEach(c=>{CAT[c[0]]=c;catPart[c[0]]=pi}));
@@ -163,13 +163,16 @@ function openItem(i){
   const it=items[i],pi=catPart[it.cat],c=CAT[it.cat];
   const rel=items.filter(x=>x.cat===it.cat&&x.i!==i&&Math.abs(x.i-i)<=4).slice(0,6);
   const ref=`${it.code} — ${it.t}. ${D.formats[it.f]}; ${T.audLbl}: ${D.audiences[it.a]}; ${D.levels[it.l]}. Cardiovascular Digital Library, ${T.catName}.`;
-  $("dlg").style.setProperty("--pc",PC(pi));
+  $("dlg").style.setProperty("--pc",PC(pi));$("dlg").dataset.code=it.code;
   $("dlg").innerHTML=`<div class="dhd"><span class="code">${esc(it.code)} · No. ${it.i+1}</span><button type="button" id="dClose">${T.close}</button></div><div class="dlg">
   <h2 id="dTitle" style="font-size:26px">${esc(it.t)}</h2>
   <dl><dt>${T.part}</dt><dd>${PARTS[pi][0]}. ${esc(PN(pi))}</dd><dt>${T.cat}</dt><dd>${esc(it.cat)} — ${esc(c[1])}</dd><dt>${T.fmt}</dt><dd>${esc(D.formats[it.f])}</dd><dt>${T.aud}</dt><dd>${esc(D.audiences[it.a])}</dd><dt>${T.lvl}</dt><dd>${lvBadge(it.l)} ${esc(LVN(it.l))}</dd><dt>${T.status}</dt><dd style="font-weight:400">${T.entry}</dd></dl>
-  <div class="acts"><button class="btn" type="button" id="dSave">${saved.has(it.code)?T.saved:T.toSave}</button><button class="btn" type="button" id="dCopy">${T.copyRef}</button><button class="btn" type="button" id="dCat">${esc(T.seeAll(it.cat))}</button><button class="btn" type="button" id="dAsk" style="background:var(--grad);color:#fff;border:0">✦ ${T.askAbout}</button></div>
+  <div class="acts"><button class="btn" type="button" id="dSave">${saved.has(it.code)?T.saved:T.toSave}</button><button class="btn" type="button" id="dCopy">${T.copyRef}</button><button class="btn" type="button" id="dLink">${T.copyLink}</button><button class="btn" type="button" id="dCat">${esc(T.seeAll(it.cat))}</button><button class="btn" type="button" id="dAsk" style="background:var(--grad);color:#fff;border:0">✦ ${T.askAbout}</button></div>
   ${rel.length?`<div><h3 style="margin-bottom:6px">${T.near}</h3><ul class="rel">${rel.map(r=>`<li><button type="button" data-i="${r.i}"><span class="cc">${esc(r.code)}</span> ${esc(r.t)}</button></li>`).join("")}</ul></div>`:""}</div>`;
   $("dClose").onclick=()=>$("dlg").close();
+  const link=location.href.split("#")[0]+"#"+itemHash(it.code);
+  if(location.hash!=="#"+itemHash(it.code)){try{history.replaceState(null,"","#"+itemHash(it.code))}catch(e){}}
+  $("dLink").onclick=async e=>{try{await navigator.clipboard.writeText(link);e.target.textContent=T.copied}catch(err){e.target.textContent=T.copyFail}};
   $("dSave").onclick=e=>{toggleSave(it.code);e.target.textContent=saved.has(it.code)?T.saved:T.toSave;render()};
   $("dCopy").onclick=async e=>{try{await navigator.clipboard.writeText(ref);e.target.textContent=T.copied}catch(err){e.target.textContent=T.copyFail}};
   $("dCat").onclick=()=>{$("dlg").close();setF({cat:it.cat});go()};
@@ -178,6 +181,8 @@ function openItem(i){
   if(!$("dlg").open)$("dlg").showModal();
 }
 $("dlg").addEventListener("click",e=>{if(e.target===$("dlg"))$("dlg").close()});
+$("dlg").addEventListener("close",()=>{if(/^#(judul|title)-/.test(location.hash)){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}});
+const itemHash=code=>(LANG==="en"?"title-":"judul-")+code.toLowerCase();
 
 /* ---------- curriculum + levels ---------- */
 function buildSections(catCount,lvCount){
@@ -187,7 +192,12 @@ function buildSections(catCount,lvCount){
 }
 $("parts").addEventListener("click",e=>{const b=e.target.closest(".row");if(b){setF({cat:b.dataset.cat});go()}});
 $("levels").addEventListener("click",e=>{const b=e.target.closest(".lvl");if(b){setF({lvl:b.dataset.l});go()}});
-function fromHash(){const m=location.hash.match(/^#(?:kategori|category)-([a-z0-9]+)$/i);if(m&&CAT[m[1].toUpperCase()]&&D){setF({cat:m[1].toUpperCase()});apply()}}
+function fromHash(){
+  if(!D)return;
+  const t=location.hash.match(/^#(?:judul|title)-([a-z0-9]+-\d{4})$/i);
+  if(t){const it=byCode.get(t[1].toUpperCase());if(it&&!($("dlg").open&&$("dTitle")&&$("dlg").dataset.code===it.code))openItem(it.i);return}
+  const m=location.hash.match(/^#(?:kategori|category)-([a-z0-9]+)$/i);if(m&&CAT[m[1].toUpperCase()]){setF({cat:m[1].toUpperCase()});apply()}
+}
 window.addEventListener("hashchange",fromHash);
 
 /* ================= AI assistant ================= */

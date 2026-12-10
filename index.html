@@ -6,16 +6,35 @@
 <title>Cardiovascular Digital Library</title>
 <meta name="claude:search" content="A colourful searchable catalogue of 10,000 cardiovascular education titles arranged as a six-part curriculum, with an AI chat assistant that searches, counts and filters the catalogue and builds learning pathways. Visitors search, filter by part, category, level, format and audience, open title cards, save titles and export CSV. Styled like ECG paper with a multicoloured heartbeat trace, wine-red bands and one colour per curriculum part.">
 <meta name="description" content="Katalog kurikulum 10.000 judul edukasi kardiovaskular dengan asisten AI: 6 bagian, 26 kategori, level pembelajaran L1–L5.">
-<link rel="alternate" hreflang="en" href="en.html">
+<link rel="canonical" href="https://onehealthplaza-code.github.io/CARDIO-LIBRARY/">
+<link rel="alternate" hreflang="id" href="https://onehealthplaza-code.github.io/CARDIO-LIBRARY/">
+<link rel="alternate" hreflang="en" href="https://onehealthplaza-code.github.io/CARDIO-LIBRARY/en.html">
+<link rel="alternate" hreflang="x-default" href="https://onehealthplaza-code.github.io/CARDIO-LIBRARY/">
+<meta name="theme-color" content="#4a0a1c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cardiovascular Digital Library">
+<meta property="og:title" content="Cardiovascular Digital Library — Katalog Kurikulum 10.000 Judul">
+<meta property="og:description" content="Katalog kurikulum 10.000 judul edukasi kardiovaskular dengan asisten AI: 6 bagian, 26 kategori, level pembelajaran L1–L5.">
+<meta property="og:url" content="https://onehealthplaza-code.github.io/CARDIO-LIBRARY/">
+<meta property="og:image" content="https://onehealthplaza-code.github.io/CARDIO-LIBRARY/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Cardiovascular Digital Library", "url": "https://onehealthplaza-code.github.io/CARDIO-LIBRARY/", "inLanguage": "id"}, {"@type": "Dataset", "name": "Cardiovascular Digital Library — Katalog Kurikulum 10.000 Judul", "description": "Katalog kurikulum 10.000 judul edukasi kardiovaskular dengan asisten AI: 6 bagian, 26 kategori, level pembelajaran L1–L5.", "url": "https://onehealthplaza-code.github.io/CARDIO-LIBRARY/", "inLanguage": "en", "keywords": ["cardiology", "cardiovascular education", "curriculum", "medical education"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://onehealthplaza-code.github.io/CARDIO-LIBRARY/data.json"}]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top"><svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#ff6079"/><stop offset=".5" stop-color="#f36cb0"/><stop offset="1" stop-color="#b48dff"/></linearGradient></defs><path d="M1 13h7l3-9 4 16 3-11 2 4h9" fill="none" stroke="url(#lg)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>Cardiovascular Digital Library</a>
   <nav class="nav" aria-label="Utama"><a href="#catalog">Katalog</a><a href="#curriculum">Kurikulum</a><a href="#levels-info">Level</a><a href="#governance">Tata kelola</a></nav>
-  <a class="lang" href="en.html" lang="en" hreflang="en" aria-label="English"><span class="long">English</span><span class="short">EN</span></a>
+  <a class="lang" href="en.html" lang="en" hreflang="en" title="English"><span class="long">English</span><span class="short">EN</span></a>
 </div></header>
 
 <main id="top">
@@ -27,7 +46,7 @@
     <button class="btn pri" type="submit">Cari</button>
     <button class="btn ai" type="button" id="aiHero">✦ Tanya AI</button>
   </form>
-  <div class="strip" id="strip" aria-label="Enam bagian kurikulum; tinggi tiap denyut menunjukkan jumlah judul"><svg id="ecg"></svg></div>
+  <div class="strip" id="strip" role="img" aria-label="Enam bagian kurikulum; tinggi tiap denyut menunjukkan jumlah judul"><svg id="ecg"></svg></div>
   <div class="facts"><span style="--fc:var(--p1)"><b>10.000</b>judul</span><span style="--fc:var(--p2)"><b>6</b>bagian kurikulum</span><span style="--fc:var(--p3)"><b>26</b>kategori</span><span style="--fc:var(--p4)"><b>523</b>kelompok topik</span><span style="--fc:var(--p6)"><b>26</b>format</span></div>
 </div></section>
 
@@ -49,10 +68,10 @@
     <div>
       <div class="bar">
         <strong id="count" aria-live="polite">Memuat katalog…</strong>
-        <span class="acts"><button class="btn" type="button" id="exportCsv" aria-label="Ekspor hasil pencarian sebagai CSV" disabled>⤓ Ekspor CSV</button><button class="btn filt" type="button" id="toggleRail" aria-controls="rail" aria-expanded="false">Filter</button></span>
+        <span class="acts"><button class="btn" type="button" id="exportCsv" title="Ekspor hasil pencarian sebagai CSV" disabled>⤓ Ekspor CSV</button><button class="btn filt" type="button" id="toggleRail" aria-controls="rail" aria-expanded="false">Filter</button></span>
       </div>
       <div class="chips" id="chips"></div>
-      <div id="results"><p class="load" id="loadMsg">Memuat 10.000 judul…</p></div>
+      <div id="results"><p class="load" id="loadMsg">Memuat 10.000 judul…</p><noscript><p class="empty">Katalog membutuhkan JavaScript. Aktifkan JavaScript di peramban Anda.</p></noscript></div>
       <div class="pager" id="pager"></div>
     </div>
   </div>

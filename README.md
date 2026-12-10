@@ -12,6 +12,8 @@ Katalog kurikulum 10.000 judul edukasi kardiovaskular: 6 bagian, 26 kategori, le
 | `style.css`, `app.js` | Tampilan dan logika (dipakai kedua bahasa) |
 | `data.json` | 10.000 judul katalog |
 | `scripts/build_data.py` | Membuat/memeriksa `data.json` dari PDF katalog |
+| `scripts/build_html.py` | Template teks kedua bahasa → `index.html` & `en.html` |
+| `404.html`, ikon, `og-image.png`, manifest, `robots.txt`, `sitemap.xml` | Halaman 404, ikon, pratinjau berbagi, SEO |
 | `catalog/` | Tempat PDF katalog baru (opsional) |
 | `.github/workflows/deploy.yml` | Deploy otomatis ke GitHub Pages |
 
@@ -21,6 +23,17 @@ Setiap push ke `main` menjalankan workflow **Deploy website**: `data.json` diper
 (dan dibuat ulang dari PDF di `catalog/` bila ada), lalu situs diterbitkan ke GitHub Pages.
 
 Pengaturan sekali saja: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+## Mengubah teks halaman
+
+Teks kedua bahasa ada di `scripts/build_html.py`. Ubah di sana, lalu jalankan
+`python scripts/build_html.py .` dan commit `index.html` & `en.html`
+(workflow menolak deploy kalau keduanya tidak cocok dengan template).
+
+## Tautan langsung
+
+- Judul: `…/#judul-hf-0012` (Indonesia) atau `…/en.html#title-hf-0012` (English)
+- Kategori: `…/#kategori-hf` atau `…/en.html#category-hf`
 
 ## Uji lokal
 

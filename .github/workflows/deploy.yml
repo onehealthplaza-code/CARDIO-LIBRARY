@@ -39,10 +39,17 @@ jobs:
       - name: Check data.json
         run: python scripts/build_data.py --check data.json
 
+      - name: Check the HTML pages are up to date with the template
+        run: |
+          python scripts/build_html.py /tmp
+          cmp /tmp/index.html index.html && cmp /tmp/en.html en.html || { echo "Run: python scripts/build_html.py ."; exit 1; }
+
       - name: Assemble site
         run: |
           mkdir _site
-          cp index.html en.html style.css app.js data.json .nojekyll _site/
+          cp index.html en.html 404.html style.css app.js data.json .nojekyll \
+             favicon.svg icon-192.png icon-512.png apple-touch-icon.png og-image.png \
+             manifest.webmanifest manifest-en.webmanifest robots.txt sitemap.xml _site/
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
