@@ -13,13 +13,13 @@ TPL='''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cardiovascular Digital Library</title>
-<meta name="claude:search" content="A colourful searchable catalogue of 10,000 cardiovascular education titles arranged as a six-part curriculum, with an AI chat assistant that searches, counts and filters the catalogue and builds learning pathways. Visitors search, filter by part, category, level, format and audience, open title cards, save titles and export CSV. Styled like ECG paper with a multicoloured heartbeat trace, wine-red bands and one colour per curriculum part.">
+<meta name="claude:search" content="A colourful searchable catalogue of 10,000 cardiovascular education titles arranged as a six-part curriculum, with an AI chat assistant that searches, counts and filters the catalogue and builds learning pathways. Visitors search, filter by part, category, level, format and audience, open title cards, save titles and export CSV. Styled like pale-blue ECG paper with a multicoloured heartbeat trace, navy bands, red accents and one colour per curriculum part.">
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{self_url}">
 <link rel="alternate" hreflang="id" href="{base}">
 <link rel="alternate" hreflang="en" href="{base}en.html">
 <link rel="alternate" hreflang="x-default" href="{base}">
-<meta name="theme-color" content="#4a0a1c">
+<meta name="theme-color" content="#0b2a55">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
