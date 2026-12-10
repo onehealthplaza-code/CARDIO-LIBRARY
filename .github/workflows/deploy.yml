@@ -1,0 +1,60 @@
+name: Deploy website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild data.json from the catalogue PDF (if one is in catalog/)
+        run: |
+          shopt -s nullglob
+          pdfs=(catalog/*.pdf)
+          if [ ${#pdfs[@]} -gt 1 ]; then echo "Keep only one PDF in catalog/"; exit 1; fi
+          if [ ${#pdfs[@]} -eq 1 ]; then
+            pip install pdfplumber==0.11.10
+            python scripts/build_data.py "${pdfs[0]}" data.json
+          else
+            echo "No PDF in catalog/ - using the committed data.json"
+          fi
+
+      - name: Check data.json
+        run: python scripts/build_data.py --check data.json
+
+      - name: Assemble site
+        run: |
+          mkdir _site
+          cp index.html en.html style.css app.js data.json .nojekyll _site/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

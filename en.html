@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardiovascular Digital Library</title>
+<meta name="claude:search" content="A colourful searchable catalogue of 10,000 cardiovascular education titles arranged as a six-part curriculum, with an AI chat assistant that searches, counts and filters the catalogue and builds learning pathways. Visitors search, filter by part, category, level, format and audience, open title cards, save titles and export CSV. Styled like ECG paper with a multicoloured heartbeat trace, wine-red bands and one colour per curriculum part.">
+<meta name="description" content="Curriculum catalogue of 10,000 cardiovascular education titles with an AI assistant: 6 parts, 26 categories, learning levels L1–L5.">
+<link rel="alternate" hreflang="id" href="index.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#ff6079"/><stop offset=".5" stop-color="#f36cb0"/><stop offset="1" stop-color="#b48dff"/></linearGradient></defs><path d="M1 13h7l3-9 4 16 3-11 2 4h9" fill="none" stroke="url(#lg)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>Cardiovascular Digital Library</a>
+  <nav class="nav" aria-label="Main"><a href="#catalog">Catalogue</a><a href="#curriculum">Curriculum</a><a href="#levels-info">Levels</a><a href="#governance">Governance</a></nav>
+  <a class="lang" href="index.html" lang="id" hreflang="id" aria-label="Bahasa Indonesia"><span class="long">Bahasa Indonesia</span><span class="short">ID</span></a>
+</div></header>
+
+<main id="top">
+<section class="hero band"><div class="wrap">
+  <h1>10,000 <em>cardiovascular</em> education titles,<br>arranged as one curriculum</h1>
+  <p class="lede">From heart anatomy for the general public to research and health policy. Search by title or code, filter by curriculum part, category, level, format and audience — or ask the AI assistant directly.</p>
+  <form class="search" id="heroSearch" role="search">
+    <input id="q0" type="search" placeholder="Search a title or code, e.g. “heart failure” or AN-0004" aria-label="Search the catalogue">
+    <button class="btn pri" type="submit">Search</button>
+    <button class="btn ai" type="button" id="aiHero">✦ Ask AI</button>
+  </form>
+  <div class="strip" id="strip" aria-label="Six curriculum parts; each beat’s height shows its number of titles"><svg id="ecg"></svg></div>
+  <div class="facts"><span style="--fc:var(--p1)"><b>10,000</b>titles</span><span style="--fc:var(--p2)"><b>6</b>curriculum parts</span><span style="--fc:var(--p3)"><b>26</b>categories</span><span style="--fc:var(--p4)"><b>523</b>topic groups</span><span style="--fc:var(--p6)"><b>26</b>formats</span></div>
+</div></section>
+
+<section class="band" id="catalog"><div class="wrap">
+  <h2>Catalogue</h2>
+  <p class="mute" style="margin:8px 0 24px">Click a title to open its card. The ☆ mark saves a title to your list in this browser; ⤓ Export CSV downloads every filtered result.</p>
+  <div class="cat">
+    <aside class="rail" id="rail" aria-label="Filters">
+      <div class="railhd"><h3>Filters</h3><button type="button" id="reset">Reset</button></div>
+      <label>Keyword<input id="q" type="search" placeholder="Title or code"></label>
+      <label>Curriculum part<select id="fPart"></select></label>
+      <label>Category<select id="fCat"></select></label>
+      <label>Learning level<select id="fLvl"></select></label>
+      <label>Format<select id="fFmt"></select></label>
+      <label>Original audience<select id="fAud"></select></label>
+      <label>Sort by<select id="fSort"><option value="no">Catalogue number</option><option value="az">Title A–Z</option><option value="za">Title Z–A</option></select></label>
+      <label class="chk"><input type="checkbox" id="fSaved"> Only my list (<span id="nSaved">0</span>)</label>
+    </aside>
+    <div>
+      <div class="bar">
+        <strong id="count" aria-live="polite">Loading catalogue…</strong>
+        <span class="acts"><button class="btn" type="button" id="exportCsv" aria-label="Export search results as CSV" disabled>⤓ Export CSV</button><button class="btn filt" type="button" id="toggleRail" aria-controls="rail" aria-expanded="false">Filters</button></span>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div id="results"><p class="load" id="loadMsg">Loading 10,000 titles…</p></div>
+      <div class="pager" id="pager"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band curr" id="curriculum"><div class="wrap">
+  <h2>Curriculum: six parts, from basic science to health systems</h2>
+  <p class="lede" style="margin-top:12px">Suggested learning sequence: basic sciences → prevention → cardiovascular diseases → diagnostics and therapeutics → special populations, rehabilitation and continuing care → research, education and health systems. Each part keeps its own colour across the site. Click a category to open its titles.</p>
+  <div class="parts" id="parts"></div>
+</div></section>
+
+<section class="band" id="levels-info"><div class="wrap">
+  <h2>Learning levels</h2>
+  <p class="lede" style="margin-top:12px">Levels are a provisional mapping inferred from the source audience labels, not formal accreditation levels.</p>
+  <div class="levels" id="levels"></div>
+</div></section>
+
+<section class="band govband" id="governance"><div class="wrap">
+  <h2>Curriculum governance and publication rules</h2>
+  <div class="gov">
+    <ol><li><span><b>Scope and learning outcomes.</b> Define intended audience, prerequisites, learning objectives and boundaries for every resource.</span></li><li><span><b>Scientific development.</b> Use current primary literature, systematic reviews and relevant professional society guidance. Distinguish established knowledge from emerging evidence.</span></li><li><span><b>Clinical review.</b> Route content to a qualified reviewer in the relevant cardiovascular subspecialty. High-risk treatment and procedural material requires particular scrutiny.</span></li><li><span><b>Editorial review.</b> Standardize terminology, readability, citations, visual attribution, accessibility and translation quality.</span></li><li><span><b>Publication metadata.</b> Retain the stable catalogue ID; add author, reviewer, version, publication date, last-reviewed date, next-review date, language, rights status and change log.</span></li><li><span><b>Maintenance.</b> Prioritize rapid review of guideline updates, drug information, device technology, procedural recommendations and emergency pathways.</span></li><li><span><b>Patient privacy and rights.</b> Use only authorized, de-identified clinical material and properly licensed images, figures and media.</span></li></ol>
+    <div class="note">
+      <h3 style="margin-bottom:12px">Editorial note</h3>
+      <p>This edition preserves the 10,000 source title records and their original catalogue codes, formats and target audiences. It adds curriculum part, category, topic grouping and a provisional learning-level mapping.</p><p><b>The titles are catalogue entries, not completed or clinically approved publications.</b> Individual titles should be content-developed, evidence-checked and clinically reviewed before release. AI assistant answers are built from this catalogue data and are not medical advice.</p><p class="mute">Source: 10000 Cardiovascular Education Titles Catalog, December 2026 edition. Revised Curriculum Catalogue version 2.0, prepared 8 December 2026.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <span><b>Cardiovascular Digital Library</b> · Revised Curriculum Catalogue v2.0</span>
+  <span>10,000 titles · 26 categories · Levels L1–L5 are provisional</span>
+</div></footer>
+
+<dialog id="dlg" aria-labelledby="dTitle"></dialog>
+<script src="app.js"></script>
+</body>
+</html>
