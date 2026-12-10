@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANDYTA Digital Library</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8fc;
+    color: #183153;
+}
+
+header {
+    background: #ffffff;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px #dce5ef;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #0756a5;
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 22px;
+    color: #284563;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(120deg,#073b79,#087bc1);
+    color: white;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.search {
+    max-width: 650px;
+    margin: auto;
+    display: flex;
+}
+
+.search input {
+    flex: 1;
+    padding: 17px;
+    border: none;
+    border-radius: 8px 0 0 8px;
+    font-size: 16px;
+}
+
+.search button {
+    padding: 17px 25px;
+    border: none;
+    background: #ef5b54;
+    color: white;
+    font-weight: bold;
+    border-radius: 0 8px 8px 0;
+}
+
+.container {
+    padding: 55px 8%;
+}
+
+.section-title {
+    font-size: 27px;
+    margin-bottom: 25px;
+    color: #0756a5;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 27px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px #dce5ef;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #0756a5;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.stats {
+    background: #e5f1fc;
+    padding: 45px 8%;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.stats h2 {
+    color: #0756a5;
+    font-size: 30px;
+}
+
+footer {
+    background: #092e55;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .search input {
+        width: 60%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ANDYTA DIGITAL LIBRARY</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#library">Library</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Cardiovascular Digital Library</h1>
+
+    <p>
+    A Global Knowledge Platform for Cardiovascular
+    Education, Research and Innovation
+    </p>
+
+    <div class="search">
+        <input type="text" id="searchInput"
+        placeholder="Search cardiovascular topics...">
+        <button onclick="searchLibrary()">Search</button>
+    </div>
+</section>
+
+<section class="container" id="library">
+
+    <h2 class="section-title">
+        Explore Our Knowledge Library
+    </h2>
+
+    <div class="categories" id="categoryList">
+
+        <div class="card">
+            <h3>❤️ Cardiology</h3>
+            <p>Clinical cardiology, cardiovascular diseases,
+            diagnosis and treatment.</p>
+        </div>
+
+        <div class="card">
+            <h3>🫀 Cardiovascular Surgery</h3>
+            <p>Cardiac surgery, vascular surgery,
+            surgical techniques and innovation.</p>
+        </div>
+
+        <div class="card">
+            <h3>📚 Clinical Guidelines</h3>
+            <p>Clinical practice guidelines,
+            recommendations and standards.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔬 Research & Journals</h3>
+            <p>Scientific publications,
+            research and evidence-based medicine.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎓 Education & Training</h3>
+            <p>Learning resources for students,
+            physicians and healthcare professionals.</p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 Digital Innovation</h3>
+            <p>Artificial intelligence,
+            digital health and medical technology.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="stats">
+    <div>
+        <h2>10,000+</h2>
+        <p>Knowledge Titles Target</p>
+    </div>
+
+    <div>
+        <h2>Global</h2>
+        <p>Knowledge Access</p>
+    </div>
+
+    <div>
+        <h2>24/7</h2>
+        <p>Digital Learning</p>
+    </div>
+</section>
+
+<section class="container" id="about">
+    <h2 class="section-title">About ANDYTA</h2>
+
+    <p>
+    ANDYTA Digital Library is a digital knowledge
+    platform dedicated to cardiovascular medicine,
+    education, research and professional development.
+
+    Our mission is to connect knowledge, healthcare
+    professionals, researchers and students worldwide.
+    </p>
+</section>
+
+<footer>
+    <h3>ANDYTA DIGITAL LIBRARY</h3>
+    Cardiovascular Education & Research Platform
+    <br>
+    Building Knowledge for Better Cardiovascular Health
+    <br><br>
+    © 2026 ANDYTA Digital Library
+</footer>
+
+<script>
+function searchLibrary() {
+    const input = document.getElementById("searchInput")
+        .value.toLowerCase();
+
+    const cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        card.style.display =
+            card.innerText.toLowerCase().includes(input)
+            ? "block" : "none";
+    });
+}
+</script>
+
+</body>
+</html>
