@@ -75,8 +75,8 @@ function drawECG(){
   });
   const stops=PARTS.map((p,i)=>`<stop offset="${(i+.5)/6}" stop-color="${getComputedStyle(document.documentElement).getPropertyValue(p[3]).trim()||"#c8183a"}"/>`).join("");
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
-  svg.innerHTML=`<defs><linearGradient id="tg" x1="0" x2="${W}" y1="0" y2="0" gradientUnits="userSpaceOnUse">${stops}</linearGradient></defs>${labels}<path class="trace" d="${d}" stroke="url(#tg)" pointer-events="none"/>`;
-  const p=svg.querySelector(".trace");p.style.setProperty("--len",Math.ceil(p.getTotalLength()));
+  svg.innerHTML=`<defs><linearGradient id="tg" x1="0" x2="${W}" y1="0" y2="0" gradientUnits="userSpaceOnUse">${stops}</linearGradient></defs>${labels}<path class="trace" d="${d}" stroke="url(#tg)" pointer-events="none"/><path class="sweep" d="${d}" stroke="url(#tg)" pointer-events="none"/><circle class="spark" r="5"><animateMotion dur="7s" begin="2.4s" repeatCount="indefinite" path="${d}"/></circle>`;
+  const p=svg.querySelector(".trace");p.style.setProperty("--len",Math.ceil(p.getTotalLength()));svg.querySelector(".sweep").style.setProperty("--len",Math.ceil(p.getTotalLength()));
 }
 const stripRO=new ResizeObserver(drawECG);stripRO.observe($("strip"));
 const pickPart=e=>{const g=e.target.closest(".beat");if(!g)return;setF({part:g.dataset.part,cat:""});go()};
@@ -164,7 +164,7 @@ $("exportCsv").addEventListener("click",async e=>{
 function openItem(i){
   const it=items[i],pi=catPart[it.cat],c=CAT[it.cat];
   const rel=items.filter(x=>x.cat===it.cat&&x.i!==i&&Math.abs(x.i-i)<=4).slice(0,6);
-  const ref=`${it.code} — ${it.t}. ${D.formats[it.f]}; ${T.audLbl}: ${D.audiences[it.a]}; ${D.levels[it.l]}. Cardiovascular Digital Library, ${T.catName}.`;
+  const ref=`${it.code} — ${it.t}. ${D.formats[it.f]}; ${T.audLbl}: ${D.audiences[it.a]}; ${D.levels[it.l]}. ANDYTA Cardiovascular Digital Library, ${T.catName}.`;
   $("dlg").style.setProperty("--pc",PC(pi));$("dlg").dataset.code=it.code;
   $("dlg").innerHTML=`<div class="dhd"><span class="code">${esc(it.code)} · No. ${it.i+1}</span><button type="button" id="dClose">${T.close}</button></div><div class="dlg">
   <h2 id="dTitle" style="font-size:26px">${esc(it.t)}</h2>
@@ -297,7 +297,7 @@ const TOOLS=[
 function rules(){
   const cats=PARTS.map(p=>`Part ${p[0]} ${p[1].en}: `+p[4].map(c=>`${c[0]} ${c[1]} (${items.filter(x=>x.cat===c[0]).length})`).join("; ")).join("\n");
   const cur=[F.q&&`keyword "${F.q}"`,F.part!==""&&`part ${PARTS[+F.part][0]}`,F.cat&&`category ${F.cat}`,F.lvl!==""&&`level ${D.levels[+F.lvl]}`,F.fmt!==""&&`format ${D.formats[+F.fmt]}`,F.aud!==""&&`audience ${D.audiences[+F.aud]}`].filter(Boolean).join(", ")||"none";
-  return `You are the AI assistant of the "Cardiovascular Digital Library" website, a curriculum catalogue of 10,000 cardiovascular education TITLES (catalogue entries; the books/modules themselves are not yet written or clinically reviewed).
+  return `You are the AI assistant of the "ANDYTA Cardiovascular Digital Library" website, a curriculum catalogue of 10,000 cardiovascular education TITLES (catalogue entries; the books/modules themselves are not yet written or clinically reviewed).
 Reply in ${LANG==="en"?"English":"Bahasa Indonesia"} unless the viewer writes in another language — then use theirs. Be concise and well structured: short paragraphs, bullet or numbered lists, **bold** for key words, ### for small headings. No tables.
 Ground every claim about the collection in tool results${toolsOK?"":" or in the CATALOGUE EXCERPT below"}; never invent titles or codes. When you mention a title, always write its exact code (e.g. HF-0012) — the page turns codes into clickable cards. Titles are in English: search with English keywords (translate the viewer's words; try synonyms, e.g. "hypertension" and "blood pressure").
 For learning pathways, order titles by level L1→L5 and from foundational categories (Part I) to clinical ones, 5–10 titles, one line on why each.
@@ -367,4 +367,62 @@ async function ask(q){
   opts($("fFmt"),D.formats.map((f,i)=>[i,f]),T.all.fmt);opts($("fAud"),D.audiences.map((f,i)=>[i,f]),T.all.aud);
   buildSections(catCount,lvCount);syncUI();apply();fromHash();
 })();
+
+/* ---------- 3D beating heart (particles) ---------- */
+(()=>{
+  const cv=$("heart");if(!cv||!cv.getContext)return;
+  const ctx=cv.getContext("2d"),RM=matchMedia("(prefers-reduced-motion: reduce)"),N=innerWidth<600?900:1500;
+  // points on a puffy heart surface + inner core, with a 3D position and a colour stop (0 top → 1 tip)
+  const P=[];
+  for(let i=0;i<N;i++){
+    const t=Math.random()*Math.PI*2,u=Math.random()*2-1,core=i%5===0,r=core?Math.random()*.85:Math.sqrt(1-u*u);
+    const x=16*Math.sin(t)**3,y=13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t);
+    P.push({x:x*r/17,y:-(y+2)*r/17,z:(core?u*.5:u)*.55*(1-Math.abs(x)/22),c:Math.min(1,Math.max(0,(-y+12)/30)),s:core?.7:1});
+  }
+  // orbit rings: one per curriculum part
+  const R=PARTS.map((p,i)=>({tilt:.35+i*.42,spin:i*1.1,rad:1.18+(i%3)*.1,sp:(i%2?1:-1)*(.25+i*.05),n:44}));
+  const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const lerp=(a,b,t)=>a.map((v,k)=>Math.round(v+(b[k]-v)*t));
+  const A=[255,64,96],B=[243,92,170],C=[140,92,246],col=t=>t<.5?lerp(A,B,t*2):lerp(B,C,(t-.5)*2);
+  let W=0,H=0,dpr=1,run=false,raf=0,t0=performance.now(),tx=0,ty=0,rx=0,ry=0;
+  const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr};
+  // lub-dub: two quick pulses per beat at 72 bpm
+  const beat=s=>{const ph=(s%(60/72))/(60/72);const g=(c,w)=>Math.exp(-(((ph-c)/w)**2));return g(.08,.05)+.55*g(.28,.05)};
+  function frame(now){
+    const s=(now-t0)/1000,b=beat(s),sc=Math.min(W,H)*.36*(1+.07*b);
+    rx+=(tx-rx)*.06;ry+=(ty-ry)*.06;
+    const ay=Math.sin(s*.45)*1.05+ry,ax=-.12+rx,cy=Math.cos(ay),sy=Math.sin(ay),cx=Math.cos(ax),sx=Math.sin(ax),ox=W/2,oy=H/2,fov=3.2;
+    ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+    const dark=matchMedia("(prefers-color-scheme: dark)").matches;
+    // glow
+    const gl=ctx.createRadialGradient(ox,oy,0,ox,oy,sc*1.5);gl.addColorStop(0,`rgba(255,70,110,${.16+.22*b})`);gl.addColorStop(1,"rgba(255,70,110,0)");ctx.fillStyle=gl;ctx.fillRect(0,0,W,H);
+    const out=[];
+    const proj=(x,y,z,c,s0,a0,rgb)=>{const X=x*cy+z*sy,Z0=-x*sy+z*cy,Y=y*cx-Z0*sx,Z=y*sx+Z0*cx,k=fov/(fov+Z);out.push([ox+X*sc*k,oy+Y*sc*k,Z,s0*k,a0,rgb||col(c)])};
+    for(const p of P)proj(p.x,p.y,p.z,p.c,p.s*(1.25+.6*b),1);
+    R.forEach((r,i)=>{const ct=Math.cos(r.tilt),st=Math.sin(r.tilt),c=css(PARTS[i][3])||"#c8183a",rgb=c.startsWith("#")?[1,3,5].map(k=>parseInt(c.slice(k,k+2),16)):[200,24,58];
+      for(let j=0;j<r.n;j++){const a=j/r.n*Math.PI*2+s*r.sp+r.spin,x=Math.cos(a)*r.rad,z0=Math.sin(a)*r.rad;proj(x,z0*st,z0*ct,0,j===0?3.4:1.1,j===0?1:.5,rgb)}});
+    out.sort((a,b)=>b[2]-a[2]);
+    ctx.globalCompositeOperation=dark?"lighter":"source-over";
+    for(const [x,y,z,r,a,c] of out){ctx.globalAlpha=Math.max(.12,Math.min(1,(.95-z*.75)*a));ctx.fillStyle=`rgb(${c[0]},${c[1]},${c[2]})`;ctx.beginPath();ctx.arc(x,y,Math.max(.6,r),0,6.283);ctx.fill()}
+    ctx.globalAlpha=1;ctx.globalCompositeOperation="source-over";
+    if(run)raf=requestAnimationFrame(frame);
+  }
+  const start=()=>{if(run||RM.matches)return;run=true;raf=requestAnimationFrame(frame)};
+  const stop=()=>{run=false;cancelAnimationFrame(raf)};
+  let vis=true;
+  new IntersectionObserver(e=>{vis=e[0].isIntersecting;vis&&!document.hidden?start():stop()}).observe(cv);
+  document.addEventListener("visibilitychange",()=>document.hidden?stop():vis&&start());
+  new ResizeObserver(()=>{size();if(!run)frame(performance.now())}).observe(cv);
+  RM.addEventListener("change",()=>RM.matches?(stop(),frame(t0)):start());
+  cv.parentElement.addEventListener("pointermove",e=>{const r=cv.getBoundingClientRect();ty=((e.clientX-r.left)/r.width-.5)*1.2;tx=((e.clientY-r.top)/r.height-.5)*.8});
+  cv.parentElement.addEventListener("pointerleave",()=>{tx=ty=0});
+  const go3=()=>{size();RM.matches?frame(t0+120):start()};
+  document.readyState==="complete"?go3():addEventListener("load",go3);
+})();
+
+/* ---------- 3D tilt on cards ---------- */
+if(matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)").matches){
+  document.addEventListener("pointermove",e=>{const c=e.target.closest(".mcard,.part,.lvl");if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-3px)`;c.style.setProperty("--mx",`${(x+.5)*100}%`);c.style.setProperty("--my",`${(y+.5)*100}%`)});
+  document.addEventListener("pointerout",e=>{const c=e.target.closest(".mcard,.part,.lvl");if(c&&!c.contains(e.relatedTarget))c.style.transform=""});
+}
 }
