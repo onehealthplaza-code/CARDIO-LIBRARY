@@ -46,3 +46,9 @@ lalu buka http://localhost:8000 (data dimuat lewat `fetch`, jadi jangan dobel-kl
 
 Asisten AI memakai Claude dan aktif saat situs dibuka sebagai artifact di claude.ai.
 Di GitHub Pages asisten berjalan dalam mode pencarian lokal (tanpa AI).
+
+## Materi (halaman isi)
+
+Halaman materi disimpan di folder `konten/`, satu berkas per judul, dengan nama kode katalognya, misalnya `konten/HT-0003.html`.
+Untuk menambah materi: unggah berkas HTML-nya ke folder `konten/` di GitHub (Add file → Upload files). Saat deploy, `scripts/build_konten.py` membuat ulang `konten.json` dan `sitemap.xml`, sehingga judul itu otomatis mendapat lencana "📖 Materi", tombol "Baca materi", dan kartu di bagian "Materi siap baca".
+Nama berkas harus kode yang ada di `data.json`, dan halamannya harus punya satu `<h1>` sebagai judul; kalau tidak, deploy berhenti dengan pesan galat.

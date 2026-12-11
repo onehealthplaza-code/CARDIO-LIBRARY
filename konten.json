@@ -1,0 +1,72 @@
+[
+ {
+  "code": "AR-0001",
+  "file": "konten/AR-0001.html",
+  "title": "Kenali Fibrilasi Atrium: Gejala, Penyebab, dan Kapan ke Dokter",
+  "en": "Know Atrial Fibrillation: Symptoms, Causes, and When to See a Doctor",
+  "desc": "Fibrilasi atrium (FA) adalah gangguan irama jantung yang paling sering ditemukan. Serambi jantung bergetar kacau sehingga detak jantung tidak teratur. FA penting dikenali karena meningkatkan risiko stroke secara bermakna, dan bisa dideteksi dengan meraba nadi."
+ },
+ {
+  "code": "CAD-0002",
+  "file": "konten/CAD-0002.html",
+  "title": "Angina: Tanda Bahaya yang Tidak Boleh Diabaikan",
+  "en": "Stable Angina: Warning Signs You Should Never Ignore",
+  "desc": "Angina adalah nyeri atau rasa tidak nyaman di dada karena otot jantung kekurangan aliran darah, biasanya akibat penyempitan arteri koroner. Kenali polanya, dan kenali kapan nyeri dada berarti keadaan darurat."
+ },
+ {
+  "code": "DX-0001",
+  "file": "konten/DX-0001.html",
+  "title": "Menjalani Pemeriksaan EKG: Yang Perlu Diketahui Pasien",
+  "en": "Undergoing Electrocardiography (ECG): What Patients Should Know",
+  "desc": "Elektrokardiografi (EKG) merekam aktivitas listrik jantung. Pemeriksaannya cepat, tidak nyeri, tidak memasukkan listrik ke tubuh, dan merupakan salah satu pemeriksaan jantung yang paling sering dilakukan di dunia."
+ },
+ {
+  "code": "EM2-0003",
+  "file": "konten/EM2-0003.html",
+  "title": "Resusitasi Jantung Paru (RJP): Pertanyaan yang Sering Diajukan",
+  "en": "Basic Life Support (CPR): Frequently Asked Patient Questions",
+  "desc": "Henti jantung bisa terjadi pada siapa saja, kapan saja, dan sebagian besar terjadi di luar rumah sakit. Orang awam yang segera menelepon bantuan, melakukan RJP, dan memakai AED dapat menjadi penentu hidup atau mati."
+ },
+ {
+  "code": "FR-0003",
+  "file": "konten/FR-0003.html",
+  "title": "Dislipidemia: 10 Langkah Praktis Melindungi Jantung",
+  "en": "Dyslipidemia: 10 Practical Steps to Protect Your Heart",
+  "desc": "Dislipidemia berarti kadar lemak darah tidak normal: LDL atau trigliserida terlalu tinggi, atau HDL terlalu rendah. Kondisi ini hampir tidak pernah menimbulkan gejala, sehingga satu-satunya cara mengetahuinya adalah pemeriksaan darah."
+ },
+ {
+  "code": "HF-0003",
+  "file": "konten/HF-0003.html",
+  "title": "Hidup Sehat dengan Gagal Jantung (Fraksi Ejeksi Menurun): Panduan Pasien dan Keluarga",
+  "en": "Living Well with Heart Failure with Reduced Ejection Fraction: A Guide for Patients and Families",
+  "desc": "Gagal jantung bukan berarti jantung berhenti. Artinya, pompa jantung melemah sehingga tidak mampu memenuhi kebutuhan tubuh. Dengan obat yang tepat dan kebiasaan harian yang disiplin, banyak pasien bisa hidup lebih lama, lebih jarang dirawat, dan lebih nyaman."
+ },
+ {
+  "code": "HT-0003",
+  "file": "konten/HT-0003.html",
+  "title": "Mitos dan Fakta tentang Hipertensi",
+  "en": "Myths and Facts About Essential Hypertension",
+  "desc": "Hipertensi adalah salah satu faktor risiko terbesar untuk stroke, serangan jantung, gagal jantung, dan penyakit ginjal. Banyak salah paham membuat orang terlambat berobat atau berhenti minum obat. Mari luruskan satu per satu."
+ },
+ {
+  "code": "PF-0001",
+  "file": "konten/PF-0001.html",
+  "title": "Memahami Aterosklerosis dengan Bahasa Sederhana",
+  "en": "Understanding Atherosclerosis in Plain Language",
+  "desc": "Aterosklerosis adalah penumpukan plak di dinding arteri yang berlangsung diam-diam selama bertahun-tahun. Inilah akar dari serangan jantung dan sebagian besar stroke, dan kabar baiknya, prosesnya bisa diperlambat."
+ },
+ {
+  "code": "RH-0001",
+  "file": "konten/RH-0001.html",
+  "title": "Memahami Rehabilitasi Jantung dengan Bahasa Sederhana",
+  "en": "Understanding Cardiac Rehabilitation in Plain Language",
+  "desc": "Rehabilitasi jantung adalah program pemulihan terstruktur yang diawasi tim kesehatan. Program ini menggabungkan latihan fisik, edukasi, dan dukungan psikologis untuk membantu pasien kembali aktif dan mengurangi risiko kejadian jantung berikutnya."
+ },
+ {
+  "code": "RS-0071",
+  "file": "konten/RS-0071.html",
+  "title": "Mengapa Kecerdasan Artifisial dalam Kardiologi Penting bagi Masyarakat",
+  "en": "Why Artificial Intelligence in Cardiology Matters to the Public",
+  "desc": "Kecerdasan artifisial (AI) mulai membantu membaca EKG, menganalisis gambar jantung, dan memperkirakan risiko penyakit. Masyarakat perlu tahu manfaatnya, batasannya, dan hak yang dimiliki sebagai pasien, karena AI akan semakin hadir dalam layanan jantung pada dekade mendatang."
+ }
+]

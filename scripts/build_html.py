@@ -42,7 +42,7 @@ TPL='''<!DOCTYPE html>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top"><svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#ff6079"/><stop offset=".5" stop-color="#f36cb0"/><stop offset="1" stop-color="#b48dff"/></linearGradient></defs><path d="M1 13h7l3-9 4 16 3-11 2 4h9" fill="none" stroke="url(#lg)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>Cardiovascular Digital Library</a>
-  <nav class="nav" aria-label="{navl}"><a href="#catalog">{n1}</a><a href="#curriculum">{n2}</a><a href="#levels-info">{n3}</a><a href="#governance">{n4}</a></nav>
+  <nav class="nav" aria-label="{navl}"><a href="#materi">{n0}</a><a href="#catalog">{n1}</a><a href="#curriculum">{n2}</a><a href="#levels-info">{n3}</a><a href="#governance">{n4}</a></nav>
   <a class="lang" href="{ofile}" lang="{olang}" hreflang="{olang}" title="{oname}"><span class="long">{oname}</span><span class="short">{oshort}</span></a>
 </div></header>
 
@@ -59,6 +59,12 @@ TPL='''<!DOCTYPE html>
   <div class="facts">{facts}</div>
 </div></section>
 
+<section class="band mat" id="materi"><div class="wrap">
+  <h2>{mat_h}</h2>
+  <p class="lede" style="margin-top:12px">{mat_p}</p>
+  <div class="mgrid" id="mgrid"></div>
+</div></section>
+
 <section class="band" id="catalog"><div class="wrap">
   <h2>{cat_h}</h2>
   <p class="mute" style="margin:8px 0 24px">{cat_p}</p>
@@ -72,7 +78,8 @@ TPL='''<!DOCTYPE html>
       <label>Format<select id="fFmt"></select></label>
       <label>{la}<select id="fAud"></select></label>
       <label>{ls}<select id="fSort"><option value="no">{s1}</option><option value="az">{s2}</option><option value="za">{s3}</option></select></label>
-      <label class="chk"><input type="checkbox" id="fSaved"> {only} (<span id="nSaved">0</span>)</label>
+      <label class="chk"><input type="checkbox" id="fMat"> <span>{onlym} (<span id="nMat">0</span>)</span></label>
+      <label class="chk"><input type="checkbox" id="fSaved"> <span>{only} (<span id="nSaved">0</span>)</span></label>
     </aside>
     <div>
       <div class="bar">
@@ -123,7 +130,7 @@ TPL='''<!DOCTYPE html>
 def facts(items):
     cols=['--p1','--p2','--p3','--p4','--p6']
     return ''.join(f'<span style="--fc:var({c})"><b>{n}</b>{t}</span>' for c,(n,t) in zip(cols,items))
-ID=dict(lang='id',og_title='Cardiovascular Digital Library — Katalog Kurikulum 10.000 Judul',og_locale='id_ID',manifest='manifest.webmanifest',nojs='Katalog membutuhkan JavaScript. Aktifkan JavaScript di peramban Anda.',olang='en',ofile='en.html',oname='English',oshort='EN',navl='Utama',n1='Katalog',n2='Kurikulum',n3='Level',n4='Tata kelola',
+ID=dict(lang='id',og_title='Cardiovascular Digital Library — Katalog Kurikulum 10.000 Judul',og_locale='id_ID',manifest='manifest.webmanifest',nojs='Katalog membutuhkan JavaScript. Aktifkan JavaScript di peramban Anda.',olang='en',ofile='en.html',oname='English',oshort='EN',navl='Utama',n0='Materi',onlym='Hanya yang sudah ada materinya',mat_h='Materi siap baca',mat_p='Judul katalog yang sudah memiliki materi edukasi lengkap, dengan gambar, kuis singkat dan rujukan. Klik untuk membaca. Materi ini untuk edukasi dan tidak menggantikan konsultasi dengan dokter.',n1='Katalog',n2='Kurikulum',n3='Level',n4='Tata kelola',
 desc='Katalog kurikulum 10.000 judul edukasi kardiovaskular dengan asisten AI: 6 bagian, 26 kategori, level pembelajaran L1–L5.',
 h1='10.000 judul edukasi <em>kardiovaskular</em>,<br>tersusun sebagai satu kurikulum',
 lede='Dari anatomi jantung untuk masyarakat umum hingga riset dan kebijakan kesehatan. Cari berdasarkan judul atau kode, saring menurut bagian kurikulum, kategori, level, format dan sasaran pembaca — atau tanyakan langsung ke Asisten AI.',
@@ -138,7 +145,7 @@ gov_h='Tata kelola dan aturan publikasi',
 gov=''.join(f'<li><span><b>{a}.</b> {b}</span></li>' for a,b in [('Ruang lingkup dan capaian belajar','Tetapkan sasaran pembaca, prasyarat, tujuan pembelajaran dan batasan untuk setiap sumber.'),('Pengembangan ilmiah','Gunakan literatur primer terkini, tinjauan sistematis dan panduan perhimpunan profesi yang relevan. Bedakan pengetahuan mapan dari bukti yang baru muncul.'),('Telaah klinis','Kirim konten ke penelaah yang kompeten di subspesialisasi kardiovaskular terkait. Materi tata laksana dan prosedur berisiko tinggi perlu perhatian khusus.'),('Telaah editorial','Seragamkan terminologi, keterbacaan, sitasi, atribusi visual, aksesibilitas dan mutu terjemahan.'),('Metadata publikasi','Pertahankan ID katalog; tambahkan penulis, penelaah, versi, tanggal terbit, tanggal telaah terakhir dan berikutnya, bahasa, status hak cipta dan catatan perubahan.'),('Pemeliharaan','Prioritaskan telaah cepat untuk pembaruan pedoman, informasi obat, teknologi alat, rekomendasi prosedur dan alur kegawatdaruratan.'),('Privasi pasien dan hak cipta','Gunakan hanya materi klinis yang sah dan tidak teridentifikasi, serta gambar, figur dan media berlisensi.')]),
 note_h='Catatan editorial',note='<p>Edisi ini mempertahankan 10.000 rekaman judul sumber beserta kode katalog, format dan sasaran pembaca aslinya, lalu menambahkan bagian kurikulum, kategori, pengelompokan topik dan pemetaan level pembelajaran sementara.</p><p><b>Judul-judul ini adalah entri katalog, bukan publikasi yang sudah selesai atau disetujui secara klinis.</b> Setiap judul perlu dikembangkan isinya, diperiksa buktinya dan ditelaah secara klinis sebelum dirilis. Jawaban Asisten AI disusun dari data katalog ini dan bukan nasihat medis.</p><p class="mute">Sumber: 10000 Cardiovascular Education Titles Catalog, edisi Desember 2026. Revised Curriculum Catalogue versi 2.0, disusun 8 Desember 2026.</p>',
 f1='Katalog Kurikulum Revisi v2.0',f2='10.000 judul · 26 kategori · Level L1–L5 bersifat sementara')
-EN=dict(lang='en',og_title='Cardiovascular Digital Library — 10,000-Title Curriculum Catalogue',og_locale='en_US',manifest='manifest-en.webmanifest',nojs='The catalogue needs JavaScript. Please enable JavaScript in your browser.',olang='id',ofile='index.html',oname='Bahasa Indonesia',oshort='ID',navl='Main',n1='Catalogue',n2='Curriculum',n3='Levels',n4='Governance',
+EN=dict(lang='en',og_title='Cardiovascular Digital Library — 10,000-Title Curriculum Catalogue',og_locale='en_US',manifest='manifest-en.webmanifest',nojs='The catalogue needs JavaScript. Please enable JavaScript in your browser.',olang='id',ofile='index.html',oname='Bahasa Indonesia',oshort='ID',navl='Main',n0='Read',onlym='Only titles with content',mat_h='Ready to read',mat_p='Catalogue titles that already have a full learning page with figures, a short quiz and references. The pages are in Bahasa Indonesia, with English titles. They are for education and do not replace advice from a doctor.',n1='Catalogue',n2='Curriculum',n3='Levels',n4='Governance',
 desc='Curriculum catalogue of 10,000 cardiovascular education titles with an AI assistant: 6 parts, 26 categories, learning levels L1–L5.',
 h1='10,000 <em>cardiovascular</em> education titles,<br>arranged as one curriculum',
 lede='From heart anatomy for the general public to research and health policy. Search by title or code, filter by curriculum part, category, level, format and audience — or ask the AI assistant directly.',
