@@ -50,7 +50,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir _site
-          cp -r konten konten.json _site/
+          cp -r konten vendor konten.json _site/
           cp index.html en.html 404.html style.css app.js data.json .nojekyll \
              favicon.svg icon-192.png icon-512.png apple-touch-icon.png og-image.png \
              manifest.webmanifest manifest-en.webmanifest robots.txt sitemap.xml _site/

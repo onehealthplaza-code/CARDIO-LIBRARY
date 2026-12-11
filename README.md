@@ -52,3 +52,4 @@ Di GitHub Pages asisten berjalan dalam mode pencarian lokal (tanpa AI).
 Halaman materi disimpan di folder `konten/`, satu berkas per judul, dengan nama kode katalognya, misalnya `konten/HT-0003.html`.
 Untuk menambah materi: unggah berkas HTML-nya ke folder `konten/` di GitHub (Add file → Upload files). Saat deploy, `scripts/build_konten.py` membuat ulang `konten.json` dan `sitemap.xml`, sehingga judul itu otomatis mendapat lencana "📖 Materi", tombol "Baca materi", dan kartu di bagian "Materi siap baca".
 Nama berkas harus kode yang ada di `data.json`, dan halamannya harus punya satu `<h1>` sebagai judul; kalau tidak, deploy berhenti dengan pesan galat.
+Halaman yang memakai model 3D memuat Three.js r128 dari salinan lokal `vendor/three.r128.min.js` (lisensi MIT), bukan dari CDN, dengan `<script src="../vendor/three.r128.min.js">`.

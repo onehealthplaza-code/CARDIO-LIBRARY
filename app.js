@@ -4,7 +4,7 @@ const I18N={
 id:{titles:"judul",of:"dari",untitled:"(judul kosong di katalog sumber)",all:{part:"Semua bagian",cat:"Semua kategori",lvl:"Semua level",fmt:"Semua format",aud:"Semua sasaran"},
  part:"Bagian",my:"Daftar saya",rm:"Hapus filter",title:"Judul",fmt:"Format",lvl:"Level",save:"Simpan",saveX:"Simpan",
  none:"Tidak ada judul yang cocok. Coba kata kunci lain, atur ulang filter, atau tanyakan ke Asisten AI.",prev:"‹ Sebelumnya",next:"Berikutnya ›",page:(a,b)=>`Halaman ${a} dari ${b}`,
- close:"Tutup",cat:"Kategori",aud:"Sasaran asli",status:"Status",entry:"Entri katalog — belum dikembangkan dan ditelaah klinis",entryMat:"Materi edukasi tersedia",matBadge:"📖 Materi",read:"📖 Baca materi",matTitle:"Judul materi",matOnly:"Ada materi",matAll:n=>`Lihat ${n} judul bermateri di katalog`,
+ close:"Tutup",cat:"Kategori",aud:"Sasaran asli",status:"Status",entry:"Entri katalog — belum dikembangkan dan ditelaah klinis",entryMat:"Materi edukasi tersedia (Bahasa Indonesia dan Inggris)",matBadge:"📖 Materi",read:"📖 Baca materi",matTitle:"Judul materi",matOnly:"Ada materi",matAll:n=>`Lihat ${n} judul bermateri di katalog`,
  saved:"★ Tersimpan",toSave:"☆ Simpan ke daftar",copyRef:"Salin referensi",copyLink:"Salin tautan",copied:"Tersalin ✓",copyFail:"Gagal menyalin",seeAll:c=>`Lihat semua ${c}`,askAbout:"Tanya AI tentang judul ini",
  near:"Judul berdekatan dalam kategori yang sama",audLbl:"sasaran",catName:"Katalog Kurikulum v2.0",loading:k=>`Memuat katalog… ${k} KB`,loadFail:"Katalog gagal dimuat. Buka situs ini melalui server web (bukan langsung dari berkas), lalu muat ulang.",
  csvHdr:["No.","Kode katalog","Judul","Bagian kurikulum","Kategori","Format","Sasaran asli","Level kurikulum"],csvName:"katalog-kardiovaskular",csvOk:"Tersimpan ✓",csvCopied:"CSV disalin ke papan klip",csvFail:"Ekspor gagal",csvNo:"Dibatalkan",
@@ -21,7 +21,7 @@ id:{titles:"judul",of:"dari",untitled:"(judul kosong di katalog sumber)",all:{pa
 en:{titles:"titles",of:"of",untitled:"(title missing in the source catalogue)",all:{part:"All parts",cat:"All categories",lvl:"All levels",fmt:"All formats",aud:"All audiences"},
  part:"Part",my:"My list",rm:"Remove filter",title:"Title",fmt:"Format",lvl:"Level",save:"Save",saveX:"Save",
  none:"No titles match. Try another keyword, reset the filters, or ask the AI assistant.",prev:"‹ Previous",next:"Next ›",page:(a,b)=>`Page ${a} of ${b}`,
- close:"Close",cat:"Category",aud:"Original audience",status:"Status",entry:"Catalogue entry — not yet developed or clinically reviewed",entryMat:"Learning page available (in Bahasa Indonesia)",matBadge:"📖 Page",read:"📖 Read the page",matTitle:"Page title",matOnly:"Has content",matAll:n=>`Show the ${n} titles with content in the catalogue`,
+ close:"Close",cat:"Category",aud:"Original audience",status:"Status",entry:"Catalogue entry — not yet developed or clinically reviewed",entryMat:"Learning page available (English and Bahasa Indonesia)",matBadge:"📖 Page",read:"📖 Read the page",matTitle:"Page title",matOnly:"Has content",matAll:n=>`Show the ${n} titles with content in the catalogue`,
  saved:"★ Saved",toSave:"☆ Save to my list",copyRef:"Copy reference",copyLink:"Copy link",copied:"Copied ✓",copyFail:"Copy failed",seeAll:c=>`See all ${c}`,askAbout:"Ask AI about this title",
  near:"Nearby titles in the same category",audLbl:"audience",catName:"Revised Curriculum Catalogue v2.0",loading:k=>`Loading catalogue… ${k} KB`,loadFail:"The catalogue could not load. Open this site through a web server (not directly from the file), then reload.",
  csvHdr:["No.","Catalogue code","Title","Curriculum part","Category","Format","Original audience","Curriculum level"],csvName:"cardiovascular-catalogue",csvOk:"Saved ✓",csvCopied:"CSV copied to clipboard",csvFail:"Export failed",csvNo:"Cancelled",
@@ -169,7 +169,7 @@ function openItem(i){
   $("dlg").innerHTML=`<div class="dhd"><span class="code">${esc(it.code)} · No. ${it.i+1}</span><button type="button" id="dClose">${T.close}</button></div><div class="dlg">
   <h2 id="dTitle" style="font-size:26px">${esc(it.t)}</h2>
   <dl><dt>${T.part}</dt><dd>${PARTS[pi][0]}. ${esc(PN(pi))}</dd><dt>${T.cat}</dt><dd>${esc(it.cat)} — ${esc(c[1])}</dd><dt>${T.fmt}</dt><dd>${esc(D.formats[it.f])}</dd><dt>${T.aud}</dt><dd>${esc(D.audiences[it.a])}</dd><dt>${T.lvl}</dt><dd>${lvBadge(it.l)} ${esc(LVN(it.l))}</dd>${it.k?`<dt>${T.matTitle}</dt><dd lang="id">${esc(it.k.title)}</dd>`:""}<dt>${T.status}</dt><dd style="font-weight:400">${it.k?T.entryMat:T.entry}</dd></dl>
-  ${it.k?`<p style="margin:0 0 14px"><a class="btn pri" href="${esc(it.k.file)}">${T.read}</a></p>`:""}
+  ${it.k?`<p style="margin:0 0 14px"><a class="btn pri" href="${kHref(it.k)}">${T.read}</a></p>`:""}
   <div class="acts"><button class="btn" type="button" id="dSave">${saved.has(it.code)?T.saved:T.toSave}</button><button class="btn" type="button" id="dCopy">${T.copyRef}</button><button class="btn" type="button" id="dLink">${T.copyLink}</button><button class="btn" type="button" id="dCat">${esc(T.seeAll(it.cat))}</button><button class="btn" type="button" id="dAsk" style="background:var(--grad);color:#fff;border:0">✦ ${T.askAbout}</button></div>
   ${rel.length?`<div><h3 style="margin-bottom:6px">${T.near}</h3><ul class="rel">${rel.map(r=>`<li><button type="button" data-i="${r.i}"><span class="cc">${esc(r.code)}</span> ${esc(r.t)}</button></li>`).join("")}</ul></div>`:""}</div>`;
   $("dClose").onclick=()=>$("dlg").close();
@@ -195,9 +195,10 @@ function buildSections(catCount,lvCount){
 }
 $("parts").addEventListener("click",e=>{const b=e.target.closest(".row");if(b){setF({cat:b.dataset.cat});go()}});
 $("levels").addEventListener("click",e=>{const b=e.target.closest(".lvl");if(b){setF({lvl:b.dataset.l});go()}});
+const kHref=k=>esc(k.file)+(LANG==="en"?"?lang=en":"?lang=id"),kTitle=k=>LANG==="en"&&k.en?k.en:k.title,kLang=k=>LANG==="en"&&k.en?"en":"id";
 function buildMat(){
   const g=$("mgrid");if(!K.length){$("materi").hidden=true;return}
-  g.innerHTML=K.map(k=>{const it=byCode.get(k.code),pi=catPart[it.cat];return `<a class="mcard" href="${esc(k.file)}" style="--pc:${PC(pi)}"><span class="mhd"><span class="cc">${esc(k.code)}</span>${lvBadge(it.l)}<span class="mute">${esc(D.formats[it.f])}</span></span><b lang="id">${esc(k.title)}</b>${LANG==="en"&&k.en?`<span class="men">${esc(k.en)}</span>`:""}<span class="md" lang="id">${esc(k.desc.length>150?k.desc.slice(0,147).replace(/\s+\S*$/,"")+"…":k.desc)}</span><span class="mgo">${T.read} →</span></a>`}).join("")+`<button class="btn mall" type="button" id="matAll">${esc(T.matAll(K.length))}</button>`;
+  g.innerHTML=K.map(k=>{const it=byCode.get(k.code),pi=catPart[it.cat];return `<a class="mcard" href="${kHref(k)}" style="--pc:${PC(pi)}"><span class="mhd"><span class="cc">${esc(k.code)}</span>${lvBadge(it.l)}<span class="mute">${esc(D.formats[it.f])}</span></span><b lang="${kLang(k)}">${esc(kTitle(k))}</b>${LANG==="en"?`<span class="men" lang="id">${esc(k.title)}</span>`:""}<span class="md" lang="id">${esc(k.desc.length>150?k.desc.slice(0,147).replace(/\s+\S*$/,"")+"…":k.desc)}</span><span class="mgo">${T.read} →</span></a>`}).join("")+`<button class="btn mall" type="button" id="matAll">${esc(T.matAll(K.length))}</button>`;
   $("matAll").onclick=()=>{setF({q:"",part:"",cat:"",lvl:"",fmt:"",aud:"",sort:"no",saved:false,mat:true});go()};
 }
 function fromHash(){

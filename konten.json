@@ -1,72 +1,142 @@
 [
  {
+  "code": "AN-0057",
+  "file": "konten/AN-0057.html",
+  "title": "Mengenal Bilik Kiri: Anatomi Jantung untuk Semua",
+  "en": "Meet the Left Ventricle: Heart Anatomy for Everyone",
+  "desc": "Bilik kiri adalah ruang pompa terkuat jantung. Dindingnya tebal, bentuknya seperti kerucut, dan setiap denyut ia mendorong darah ke seluruh tubuh. Buka penampang 3D-nya dan bandingkan bilik kiri yang sehat, menebal, dan melebar."
+ },
+ {
   "code": "AR-0001",
   "file": "konten/AR-0001.html",
   "title": "Kenali Fibrilasi Atrium: Gejala, Penyebab, dan Kapan ke Dokter",
   "en": "Know Atrial Fibrillation: Symptoms, Causes, and When to See a Doctor",
-  "desc": "Fibrilasi atrium (FA) adalah gangguan irama jantung yang paling sering ditemukan. Serambi jantung bergetar kacau sehingga detak jantung tidak teratur. FA penting dikenali karena meningkatkan risiko stroke secara bermakna, dan bisa dideteksi dengan meraba nadi."
+  "desc": "Fibrilasi atrium (FA) adalah gangguan irama jantung yang paling sering ditemukan. Serambi bergetar kacau sehingga detak jantung tidak teratur, dan risiko stroke meningkat. Bandingkan peta listrik 3D irama normal dan FA, lalu latih meraba nadi sendiri."
  },
  {
   "code": "CAD-0002",
   "file": "konten/CAD-0002.html",
   "title": "Angina: Tanda Bahaya yang Tidak Boleh Diabaikan",
   "en": "Stable Angina: Warning Signs You Should Never Ignore",
-  "desc": "Angina adalah nyeri atau rasa tidak nyaman di dada karena otot jantung kekurangan aliran darah, biasanya akibat penyempitan arteri koroner. Kenali polanya, dan kenali kapan nyeri dada berarti keadaan darurat."
+  "desc": "Angina adalah nyeri atau rasa tidak nyaman di dada karena otot jantung kekurangan aliran darah, biasanya akibat penyempitan arteri koroner. Lihat di jantung 3D bagaimana wilayah otot kekurangan oksigen saat beraktivitas, dan kenali kapan nyeri dada berarti darurat."
  },
  {
   "code": "DX-0001",
   "file": "konten/DX-0001.html",
   "title": "Menjalani Pemeriksaan EKG: Yang Perlu Diketahui Pasien",
   "en": "Undergoing Electrocardiography (ECG): What Patients Should Know",
-  "desc": "Elektrokardiografi (EKG) merekam aktivitas listrik jantung. Pemeriksaannya cepat, tidak nyeri, tidak memasukkan listrik ke tubuh, dan merupakan salah satu pemeriksaan jantung yang paling sering dilakukan di dunia."
+  "desc": "Elektrokardiografi (EKG) merekam aktivitas listrik jantung. Pemeriksaannya cepat, tidak nyeri, dan tidak memasukkan listrik ke tubuh. Lihat gelombang listrik menyala di jantung 3D bersamaan dengan garis EKG yang terbentuk."
  },
  {
   "code": "EM2-0003",
   "file": "konten/EM2-0003.html",
   "title": "Resusitasi Jantung Paru (RJP): Pertanyaan yang Sering Diajukan",
   "en": "Basic Life Support (CPR): Frequently Asked Patient Questions",
-  "desc": "Henti jantung bisa terjadi pada siapa saja, kapan saja, dan sebagian besar terjadi di luar rumah sakit. Orang awam yang segera menelepon bantuan, melakukan RJP, dan memakai AED dapat menjadi penentu hidup atau mati."
+  "desc": "Henti jantung bisa terjadi pada siapa saja, kapan saja, dan sebagian besar terjadi di luar rumah sakit. Orang awam yang segera menelepon bantuan, melakukan RJP, dan memakai AED dapat menjadi penentu hidup atau mati. Latih ritmenya bersama jantung 3D dan metronom."
+ },
+ {
+  "code": "EP-0019",
+  "file": "konten/EP-0019.html",
+  "title": "Menjalani Ablasi Kateter Radiofrekuensi: Yang Perlu Diketahui Pasien",
+  "en": "Undergoing Radiofrequency Catheter Ablation: What Patients Should Know",
+  "desc": "Ablasi kateter mengobati gangguan irama jantung dengan membuat bekas luka kecil yang sangat terarah untuk memutus jalur listrik yang salah. Lihat peta listrik 3D serambi kiri, mirip yang dipakai di laboratorium elektrofisiologi modern."
+ },
+ {
+  "code": "FI-0001",
+  "file": "konten/FI-0001.html",
+  "title": "Memahami Siklus Jantung dengan Bahasa Sederhana",
+  "en": "Understanding the Cardiac Cycle in Plain Language",
+  "desc": "Setiap detak jantung adalah rangkaian peristiwa yang tersusun sangat rapi: serambi berkontraksi, katup menutup dan membuka, bilik memompa, lalu jantung beristirahat sejenak. Lihat jantung 3D berdetak bersamaan dengan grafik tekanan, volume, dan EKG secara langsung."
  },
  {
   "code": "FR-0003",
   "file": "konten/FR-0003.html",
   "title": "Dislipidemia: 10 Langkah Praktis Melindungi Jantung",
   "en": "Dyslipidemia: 10 Practical Steps to Protect Your Heart",
-  "desc": "Dislipidemia berarti kadar lemak darah tidak normal: LDL atau trigliserida terlalu tinggi, atau HDL terlalu rendah. Kondisi ini hampir tidak pernah menimbulkan gejala, sehingga satu-satunya cara mengetahuinya adalah pemeriksaan darah."
+  "desc": "Dislipidemia berarti kadar lemak darah tidak normal: LDL atau trigliserida terlalu tinggi, atau HDL terlalu rendah. Hampir tidak pernah bergejala, jadi satu-satunya cara mengetahuinya adalah pemeriksaan darah. Lihat di model 3D bagaimana partikel LDL tertahan di dinding arteri."
+ },
+ {
+  "code": "GE-0001",
+  "file": "konten/GE-0001.html",
+  "title": "Memahami Genetika Penyakit Jantung dengan Bahasa Sederhana",
+  "en": "Understanding the Genetics of Heart Disease in Plain Language",
+  "desc": "Sebagian penyakit jantung diturunkan dalam keluarga melalui perubahan kecil pada DNA. Mengetahuinya sejak dini bisa menyelamatkan nyawa, bukan hanya pasien tetapi juga keluarganya. Jelajahi heliks DNA 3D dan lihat bagaimana varian genetik diwariskan."
  },
  {
   "code": "HF-0003",
   "file": "konten/HF-0003.html",
   "title": "Hidup Sehat dengan Gagal Jantung (Fraksi Ejeksi Menurun): Panduan Pasien dan Keluarga",
   "en": "Living Well with Heart Failure with Reduced Ejection Fraction: A Guide for Patients and Families",
-  "desc": "Gagal jantung bukan berarti jantung berhenti. Artinya, pompa jantung melemah sehingga tidak mampu memenuhi kebutuhan tubuh. Dengan obat yang tepat dan kebiasaan harian yang disiplin, banyak pasien bisa hidup lebih lama, lebih jarang dirawat, dan lebih nyaman."
+  "desc": "Gagal jantung bukan berarti jantung berhenti, melainkan pompanya melemah. Dengan obat yang tepat dan kebiasaan harian yang disiplin, banyak pasien hidup lebih lama, lebih jarang dirawat, dan lebih nyaman. Bandingkan bilik kiri normal dan yang melebar dalam 3D."
+ },
+ {
+  "code": "HS-0020",
+  "file": "konten/HS-0020.html",
+  "title": "Sarkomer dan Protein Kontraktil: Infografis Edukasi Publik",
+  "en": "The Sarcomere and Contractile Proteins: A Public Education Infographic",
+  "desc": "Setiap detak jantung berawal dari miliaran “mesin molekuler” bernama sarkomer. Di dalamnya, kepala miosin menarik filamen aktin seperti tim pendayung, dipicu oleh ion kalsium. Masuki dunia nanometer ini lewat model 3D."
  },
  {
   "code": "HT-0003",
   "file": "konten/HT-0003.html",
   "title": "Mitos dan Fakta tentang Hipertensi",
   "en": "Myths and Facts About Essential Hypertension",
-  "desc": "Hipertensi adalah salah satu faktor risiko terbesar untuk stroke, serangan jantung, gagal jantung, dan penyakit ginjal. Banyak salah paham membuat orang terlambat berobat atau berhenti minum obat. Mari luruskan satu per satu."
+  "desc": "Hipertensi adalah salah satu faktor risiko terbesar untuk stroke, serangan jantung, gagal jantung, dan penyakit ginjal. Banyak salah paham membuat orang terlambat berobat atau berhenti minum obat. Lihat di model 3D bagaimana tekanan tinggi menebalkan dinding arteri."
+ },
+ {
+  "code": "IC-0001",
+  "file": "konten/IC-0001.html",
+  "title": "Menjalani Intervensi Koroner Perkutan (PCI): Yang Perlu Diketahui Pasien",
+  "en": "Undergoing Percutaneous Coronary Intervention (PCI): What Patients Should Know",
+  "desc": "PCI, yang sering disebut “pasang ring”, membuka arteri koroner yang menyempit dari dalam pembuluh darah tanpa membuka dada. Ikuti langkah demi langkah dalam simulasi 3D: kawat pemandu, balon, hingga stent terpasang."
  },
  {
   "code": "PF-0001",
   "file": "konten/PF-0001.html",
   "title": "Memahami Aterosklerosis dengan Bahasa Sederhana",
   "en": "Understanding Atherosclerosis in Plain Language",
-  "desc": "Aterosklerosis adalah penumpukan plak di dinding arteri yang berlangsung diam-diam selama bertahun-tahun. Inilah akar dari serangan jantung dan sebagian besar stroke, dan kabar baiknya, prosesnya bisa diperlambat."
+  "desc": "Aterosklerosis adalah penumpukan plak di dinding arteri yang berlangsung diam-diam selama bertahun-tahun. Inilah akar dari serangan jantung dan sebagian besar stroke, dan kabar baiknya, prosesnya bisa diperlambat. Jelajahi arteri 3D dari sehat hingga plak pecah."
+ },
+ {
+  "code": "PH-0001",
+  "file": "konten/PH-0001.html",
+  "title": "Minum Aspirin dengan Benar: Panduan Pasien",
+  "en": "Taking Aspirin Correctly: A Patient Guide",
+  "desc": "Aspirin dosis rendah adalah salah satu obat jantung yang paling banyak diresepkan, tetapi tidak untuk semua orang. Pahami cara kerjanya pada trombosit lewat model molekul 3D, siapa yang benar-benar membutuhkannya, dan bagaimana meminumnya dengan aman."
+ },
+ {
+  "code": "PS-0001",
+  "file": "konten/PS-0001.html",
+  "title": "Memahami Stres dan Kesehatan Jantung dengan Bahasa Sederhana",
+  "en": "Understanding Stress and Heart Health in Plain Language",
+  "desc": "Stres bukan sekadar perasaan. Ia mengubah denyut jantung, tekanan darah, hormon, dan peradangan, dan dalam jangka panjang berkaitan dengan risiko penyakit jantung. Coba latihan napas 6 kali per menit bersama “bola napas” 3D dan lihat denyut jantung simulasi menjadi lebih tenang."
  },
  {
   "code": "RH-0001",
   "file": "konten/RH-0001.html",
   "title": "Memahami Rehabilitasi Jantung dengan Bahasa Sederhana",
   "en": "Understanding Cardiac Rehabilitation in Plain Language",
-  "desc": "Rehabilitasi jantung adalah program pemulihan terstruktur yang diawasi tim kesehatan. Program ini menggabungkan latihan fisik, edukasi, dan dukungan psikologis untuk membantu pasien kembali aktif dan mengurangi risiko kejadian jantung berikutnya."
+  "desc": "Rehabilitasi jantung adalah program pemulihan terstruktur yang diawasi tim kesehatan: latihan fisik, edukasi, dan dukungan psikologis. Program ini terbukti menurunkan kematian kardiovaskular dan rawat inap. Lihat jantung 3D menyesuaikan denyutnya dengan intensitas latihan."
  },
  {
   "code": "RS-0071",
   "file": "konten/RS-0071.html",
   "title": "Mengapa Kecerdasan Artifisial dalam Kardiologi Penting bagi Masyarakat",
   "en": "Why Artificial Intelligence in Cardiology Matters to the Public",
-  "desc": "Kecerdasan artifisial (AI) mulai membantu membaca EKG, menganalisis gambar jantung, dan memperkirakan risiko penyakit. Masyarakat perlu tahu manfaatnya, batasannya, dan hak yang dimiliki sebagai pasien, karena AI akan semakin hadir dalam layanan jantung pada dekade mendatang."
+  "desc": "Kecerdasan artifisial (AI) mulai membantu membaca EKG, menganalisis gambar jantung, dan memperkirakan risiko penyakit. Masyarakat perlu tahu manfaat, batasan, dan hak sebagai pasien. Lihat jaringan saraf 3D “membaca” EKG dan memberi keluaran."
+ },
+ {
+  "code": "VA-0001",
+  "file": "konten/VA-0001.html",
+  "title": "Kenali Aneurisma Aorta Abdominal: Gejala, Penyebab, dan Kapan ke Dokter",
+  "en": "Know Abdominal Aortic Aneurysm: Symptoms, Causes, and When to See a Doctor",
+  "desc": "Aneurisma aorta abdominal (AAA) adalah pelebaran permanen aorta di perut. Biasanya tanpa gejala, tetapi bila pecah dapat mengancam nyawa. Gunakan model 3D untuk melihat bagaimana aorta melebar dan kapan tindakan dipertimbangkan."
+ },
+ {
+  "code": "VHD-0001",
+  "file": "konten/VHD-0001.html",
+  "title": "Kenali Stenosis Aorta: Gejala, Penyebab, dan Kapan ke Dokter",
+  "en": "Know Aortic Stenosis: Symptoms, Causes, and When to See a Doctor",
+  "desc": "Stenosis aorta adalah penyempitan katup aorta, “pintu keluar” utama jantung. Katup yang kaku dan berkapur memaksa jantung bekerja jauh lebih keras. Bandingkan katup normal dan katup yang menyempit dalam simulasi 3D."
  }
 ]
