@@ -1,0 +1,432 @@
+<!DOCTYPE html><html lang="id" class="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#050b1a">
+<script>(function(){var q=new URLSearchParams(location.search).get('lang'),L=null;
+if(q==='en'||q==='id')L=q;
+if(!L){try{var r=document.referrer?new URL(document.referrer):null;if(r&&r.host===location.host){if(/\/en\.html$/.test(r.pathname))L='en';else if(/\/(index\.html)?$/.test(r.pathname))L='id';}}catch(e){}}
+if(!L){try{L=localStorage.getItem('cdl-lang')}catch(e){}}
+if(L!=='en'&&L!=='id'){var n=(navigator.language||'id').toLowerCase();L=(n.indexOf('id')===0||n.indexOf('ms')===0)?'id':'en';}
+window.LANG=L;document.documentElement.className=L;document.documentElement.lang=L;})();</script><title>Memahami Kardiomiosit dengan Bahasa Sederhana · ANDYTA Cardiovascular Digital Library</title><meta name="description" content="Kardiomiosit adalah sel otot jantung: kecil, berbentuk bata bercabang, penuh mitokondria, dan terhubung erat dengan tetangganya sehingga miliaran sel berde">
+<meta property="og:title" content="Memahami Kardiomiosit dengan Bahasa Sederhana | Understanding the Cardiomyocyte in Plain Language"><meta property="og:description" content="Cardiomyocytes are heart-muscle cells: small, brick-shaped and branched, packed with mitochondria and tightly linked to their neighbours so billions of cel">
+<link rel="icon" href="../favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@500;800&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
+:root{--ink:#0c1626;--mute:#55627a;--line:#e3ebf6;--bg:#f6f9fe;--card:#fff;--navy:#0b2a55;--deep:#050b1a;--red:#c8183a;--glass:rgba(255,255,255,.08)}
+@media (prefers-color-scheme:dark){:root{--ink:#eef3fb;--mute:#a7b3c8;--line:#1f2a3c;--bg:#070d1a;--card:#0f1828}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.12;margin:0;text-wrap:balance}
+a{color:var(--pc)}
+.top{position:sticky;top:0;z-index:20;background:rgba(5,11,26,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.top .w{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(4vw,16px)}
+.top a{color:#fff;text-decoration:none;font:700 15px Archivo,sans-serif;display:flex;gap:8px;align-items:center}
+.top .b{font:600 13px "Public Sans",sans-serif;border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 12px}
+.prog{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--pc),#ffd43b);width:0;z-index:30}
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(1200px 500px at 80% -10%,color-mix(in srgb,var(--pc) 55%,transparent),transparent 60%),radial-gradient(800px 400px at -10% 110%,rgba(45,95,211,.45),transparent 60%),linear-gradient(160deg,#050b1a,#0b2a55)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(#000,transparent 90%)}
+.hero .w{position:relative;max-width:1120px;margin:auto;padding:clamp(28px,6vw,70px) max(4vw,16px) 30px;display:grid;gap:28px;grid-template-columns:1.15fr .85fr;align-items:center}
+@media (max-width:820px){.hero .w{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{font:700 12px/1 "Public Sans";padding:7px 11px;border-radius:99px;background:var(--glass);border:1px solid rgba(255,255,255,.18);letter-spacing:.02em}
+.chip.p{background:var(--pc);border-color:transparent}.mono{font-family:"IBM Plex Mono",monospace}
+.hero h1{font-size:clamp(30px,5.2vw,54px);font-weight:800;letter-spacing:-.02em;background:linear-gradient(90deg,#fff 30%,color-mix(in srgb,var(--pc) 40%,#ffd6de));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .en{opacity:.65;font-style:italic;font-size:14.5px;margin:10px 0 0}
+.hero .lede{font-size:clamp(17px,2vw,19.5px);margin:18px 0 0;opacity:.92;max-width:58ch}
+.heroart{position:relative;border-radius:28px;background:rgba(255,255,255,.96);padding:14px;box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.2);color:#0c1626}
+.heroart:after{content:"";position:absolute;inset:-2px;border-radius:30px;padding:2px;background:linear-gradient(135deg,var(--pc),transparent 40%,#ffd43b);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.ecgline{position:relative;height:60px;max-width:1120px;margin:auto}
+.ecgline path{fill:none;stroke:var(--pc);stroke-width:2.5;filter:drop-shadow(0 0 6px var(--pc));stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3.2s linear infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+.stats{position:relative;max-width:1120px;margin:auto;padding:0 max(4vw,16px) 34px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.stat{background:var(--glass);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:14px 16px;backdrop-filter:blur(6px)}
+.stat b{display:block;font:800 clamp(26px,3.4vw,34px)/1.05 Archivo,sans-serif;color:#fff}.stat b i{font-style:normal;color:color-mix(in srgb,var(--pc) 50%,#fff)}
+.stat>span{font-size:13px;opacity:.8;line-height:1.4;display:block;margin-top:6px}
+/* body */
+main{max-width:860px;margin:auto;padding:clamp(26px,5vw,56px) max(4vw,16px)}
+.toc{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin:0 0 18px;scrollbar-width:none}
+.toc a{flex:none;font:600 13px "Public Sans";text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);padding:7px 12px;border-radius:99px}
+section{margin:0 0 44px}
+.kick{font:800 12px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--pc);display:flex;align-items:center;gap:8px}
+.kick:before{content:"";width:22px;height:2px;background:var(--pc)}
+h2{font-size:clamp(24px,3.4vw,32px);margin:8px 0 14px;letter-spacing:-.01em}
+h3{font-size:18.5px;margin:18px 0 6px}
+p{margin:0 0 14px}ul,ol{padding-left:1.25em;margin:0 0 14px}li{margin:5px 0}
+.fig{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(12px,2.5vw,22px);margin:18px 0 22px;box-shadow:0 10px 30px rgba(11,42,85,.06);color:var(--ink)}
+.fig.split{display:grid;gap:18px;grid-template-columns:1fr 1fr;align-items:center}@media (max-width:700px){.fig.split{grid-template-columns:1fr}}
+.fig svg{width:100%;height:auto;display:block}
+.fig .cap{font-size:13.5px;color:var(--mute);margin-top:10px;line-height:1.5}.fig .cap b{color:var(--ink)}
+ol.legend{list-style:none;padding:0;margin:0;columns:2;column-gap:18px;font-size:14.5px}@media (max-width:560px){ol.legend{columns:1}}
+ol.legend li{counter-increment:l;display:flex;gap:9px;break-inside:avoid;margin:0 0 8px;line-height:1.4}
+ol.legend li:before{content:counter(l);flex:none;width:20px;height:20px;border-radius:50%;background:#0b2a55;color:#fff;font:700 11px/20px Archivo;text-align:center}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));margin:14px 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 18px;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--pc)}
+.card .ic{font-size:26px;line-height:1;margin-bottom:8px;display:block}.card h3{margin:0 0 6px;font-size:16.5px}.card p{margin:0;font-size:15px;color:var(--mute)}
+ol.steps{counter-reset:s;list-style:none;padding:0}
+ol.steps li{counter-increment:s;position:relative;padding:12px 0 12px 56px;border-bottom:1px dashed var(--line)}
+ol.steps li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:10px;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--pc),color-mix(in srgb,var(--pc) 50%,#0b2a55));color:#fff;font:800 14px/40px "IBM Plex Mono";text-align:center;box-shadow:0 6px 16px color-mix(in srgb,var(--pc) 40%,transparent)}
+.callout{border-radius:20px;padding:16px 20px;margin:16px 0;background:color-mix(in srgb,var(--pc) 9%,var(--card));border:1px solid color-mix(in srgb,var(--pc) 30%,transparent)}
+.callout b:first-child{color:var(--pc)}
+.alarm{background:linear-gradient(135deg,#2a0610,#5b0f1c);color:#fff;border-radius:24px;padding:20px 22px;margin:16px 0;box-shadow:0 14px 40px rgba(200,24,58,.3);position:relative;overflow:hidden}
+.alarm h3{margin:0 0 8px;color:#fff}.alarm:after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:radial-gradient(#ff2d55,transparent 70%);opacity:.5;animation:beat 1.1s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.15)}30%{transform:scale(1)}45%{transform:scale(1.1)}}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:10px 0 18px}
+.tbl th{background:var(--navy);color:#fff;text-align:left;padding:10px 12px;font:700 13.5px "Public Sans"}.tbl td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+.mf{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.flip{perspective:1000px;cursor:pointer}.flip .in{display:grid;min-height:170px;transition:transform .6s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}.flip .fa,.flip .fb{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.flip .fa{background:var(--card);border:1px solid var(--line)}.flip .fb{background:linear-gradient(135deg,#0a7770,#0b2a55);color:#fff;transform:rotateY(180deg)}
+.tag{align-self:flex-start;font:800 11px "IBM Plex Mono";letter-spacing:.1em;padding:3px 8px;border-radius:6px;color:#fff;background:#6b7280}.fb .tag{background:#3cd3c5;color:#04211f}
+.flip small{margin-top:auto;font-size:12px;opacity:.7}
+.warn{background:linear-gradient(160deg,#050b1a,#0b2a55);color:#e7efff;border-radius:26px;padding:22px 24px;position:relative;overflow:hidden}
+.warn h2{color:#fff}.warn .kick{color:#ffd43b}.warn .kick:before{background:#ffd43b}
+.sos{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.sos a{flex:1;min-width:130px;text-align:center;text-decoration:none;background:var(--red);color:#fff;border-radius:16px;padding:12px;font:800 24px Archivo}.sos a span{display:block;font:600 12px "Public Sans";opacity:.85}
+/* widget */
+.widget{background:linear-gradient(160deg,#050b1a,#0e2a52);color:#eaf1ff;border-radius:26px;padding:20px;margin:18px 0;box-shadow:0 20px 50px rgba(5,11,26,.35);border:1px solid rgba(255,255,255,.08)}
+.widget h3{margin:0 0 4px;color:#fff}.widget .sub{font-size:14px;opacity:.75;margin:0 0 14px}
+.widget input,.widget select{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:12px;padding:10px 12px;font:600 16px "Public Sans";width:100%}
+.widget label{font-size:13px;opacity:.8;display:block;margin-bottom:4px}
+.row{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));margin-bottom:12px}
+.btn{appearance:none;border:0;border-radius:14px;padding:12px 18px;font:800 15px "Public Sans";background:var(--pc);color:#fff;cursor:pointer;box-shadow:0 8px 20px color-mix(in srgb,var(--pc) 45%,transparent)}
+.btn.ghost{background:rgba(255,255,255,.1);box-shadow:none}
+.out{margin-top:12px;border-radius:14px;padding:12px 14px;background:rgba(255,255,255,.06);font-size:15px;min-height:48px}
+.widget svg{color:#eaf1ff}
+/* quiz */
+.quiz .q{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 18px;margin:0 0 12px}
+.quiz .q p{font-weight:700;margin:0 0 10px}.quiz button{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px "Public Sans";cursor:pointer}
+.quiz button.ok{background:#d3f9d8;border-color:#2b8a3e;color:#0b3d17}.quiz button.no{background:#ffe3e3;border-color:#e03131;color:#5c0a0a}
+.quiz .ex{display:none;font-size:14.5px;color:var(--mute);margin-top:8px}.quiz .done .ex{display:block}
+.score{font:800 15px "IBM Plex Mono";color:var(--pc)}
+.refs{font-size:14px;color:var(--mute)}.refs li{margin:6px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;margin-top:10px}.meta span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:5px 11px}
+footer{background:#050b1a;color:#9fb3d6;text-align:center;font-size:13px;padding:24px 16px}
+footer a{color:#fff}
+/* animasi */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.bar{animation:grow 1.3s cubic-bezier(.2,.8,.2,1) both}@keyframes grow{from{width:0}}
+.vb{transform-box:fill-box;transform-origin:bottom;animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{transform:scaleY(0)}}
+.arc{animation:arc 1.4s ease both}@keyframes arc{from{stroke-dasharray:0 999}}
+.drawline{stroke-dasharray:900;stroke-dashoffset:900;animation:dl 2.4s ease forwards}@keyframes dl{to{stroke-dashoffset:0}}
+.trace{stroke-dasharray:3000;stroke-dashoffset:3000;animation:dl2 4s linear infinite}.trace.d2{animation-delay:.6s}@keyframes dl2{to{stroke-dashoffset:0}}
+.flow path{stroke-dasharray:6 8;animation:fl 1.2s linear infinite}@keyframes fl{to{stroke-dashoffset:-28}}
+.cond path{stroke-dasharray:10 6;animation:fl .9s linear infinite;filter:drop-shadow(0 0 3px #ffd43b)}
+.pulse{animation:pl 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.pulse.d2{animation-delay:.18s}@keyframes pl{50%{transform:scale(1.5);opacity:.4}}
+.af path{animation:afl .6s ease-in-out infinite alternate;filter:drop-shadow(0 0 2px #ffd43b)}@keyframes afl{from{opacity:.25}to{opacity:1}}
+.pain{animation:pn 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.pain.p2,.pain.p4{animation-delay:.3s}.pain.p3,.pain.p5{animation-delay:.6s}@keyframes pn{50%{transform:scale(1.25);opacity:.55}}
+.rbc{animation:rb 3s linear infinite}@keyframes rb{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
+.isch{animation:pl 2s ease-in-out infinite}
+.link{transform-box:fill-box;transform-origin:center;animation:lk 2.4s ease-in-out infinite}@keyframes lk{10%{transform:scale(1.12)}20%{transform:scale(1)}}
+.hands{animation:cp .545s ease-in-out infinite}@keyframes cp{50%{transform:translateY(10px)}}.press{animation:pl .545s ease-in-out infinite}
+.node{transform-box:fill-box;transform-origin:center;animation:nd 2s ease-in-out infinite}@keyframes nd{50%{transform:scale(1.35);filter:drop-shadow(0 0 6px #fff)}}
+.flowline{stroke-dasharray:5 5;animation:fl 1s linear infinite}
+.ill.dark{background:#050b1a;border-radius:16px}
+.hb{margin:12px 0 6px}.hbr{display:grid;grid-template-columns:minmax(0,38%) 1fr auto;gap:10px;align-items:center;margin:0 0 12px}
+.hbl{font-weight:600;font-size:15px;line-height:1.3}.hbt{height:22px;border-radius:99px;background:color-mix(in srgb,var(--ink) 8%,transparent);overflow:hidden}
+.hbf{height:100%;border-radius:99px;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both;transform-origin:left}.hbv{font:800 14px "IBM Plex Mono";min-width:54px;text-align:right}
+@keyframes grow{from{transform:scaleX(0)}}
+svg.narrow{max-width:420px;margin:auto}svg.donut{max-width:250px;margin:auto}
+@media (max-width:520px){.card{padding:14px}.card p{font-size:14px}.card h3{font-size:15.5px}}
+.chain{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media (min-width:700px){.chain{grid-template-columns:repeat(6,1fr)}}
+.ch{text-align:center;background:var(--card);border:2px solid #c8183a;border-radius:18px;padding:12px 6px;position:relative;animation:lk 3s ease-in-out infinite}
+.ch span{font-size:30px;display:block}.ch b{position:absolute;top:-10px;left:-8px;width:26px;height:26px;border-radius:50%;background:#c8183a;color:#fff;font:800 13px/26px Archivo}.ch p{margin:4px 0 0;font-size:13px;font-weight:700;line-height:1.3}
+.pipe{display:flex;flex-direction:column;gap:10px}@media (min-width:700px){.pipe{flex-direction:row}}
+.pn{flex:1;background:var(--c);color:#fff;border-radius:16px;padding:12px 14px;position:relative;box-shadow:0 8px 20px color-mix(in srgb,var(--c) 35%,transparent)}
+.pn b{font:800 17px Archivo;display:block}.pn span{font-size:14px;opacity:.9}.pn:not(:last-child):after{content:"↓";position:absolute;left:50%;bottom:-17px;color:var(--c);font-weight:900;font-size:18px}
+@media (min-width:700px){.pn:not(:last-child):after{content:"→";left:auto;right:-14px;bottom:auto;top:40%}}
+.loop{text-align:center;color:#0a7770;font-weight:700;font-size:14px;margin:12px 0 0}
+.phz{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}.phz div{border-radius:18px;padding:14px 16px;background:color-mix(in srgb,var(--c) 10%,#fff);border-top:5px solid var(--c);color:#0c1626}
+.phz i{font:800 28px Archivo;font-style:normal;color:var(--c);display:block}.phz b{display:block;font-size:16px}.phz em{font-style:normal;font-size:13px;color:var(--c);font-weight:700;display:block}.phz span{font-size:14px;color:#55627a}
+.efb{display:flex;height:58px;border-radius:16px;overflow:hidden;margin-top:8px}.efb div{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;min-width:0}.efb b{font:800 14px Archivo}.efb span{font-size:12px}
+.efs{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);margin-top:4px}
+.org{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px;color:#0c1626}.org div{text-align:center}.org svg{width:76px;height:76px;filter:drop-shadow(0 4px 10px rgba(11,42,85,.18))}
+.org b{display:block;font:800 15px Archivo}.org span{font-size:13px;color:#55627a;line-height:1.3;display:block}
+.fig .org{color:var(--ink)}.fig .org span{color:var(--mute)}
+.gleg{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:13px;margin-top:6px}.gleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.trace,.drawline{stroke-dashoffset:0}}
+@media print{.top,.prog,footer,.widget,.toc{display:none}.hero{background:#0b2a55!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}.rv{opacity:1;transform:none}}
+
+html.id [data-l=en],html.en [data-l=id]{display:none!important}
+.ch p span{font-size:inherit}.phz b span,.phz em span{font:inherit;color:inherit}.efb b{font-size:12px}
+.lang{display:flex;border:1px solid rgba(255,255,255,.3);border-radius:99px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;font:700 12.5px "IBM Plex Mono";padding:6px 10px;color:#cfe0ff}
+.lang button.on{background:var(--pc);color:#fff}
+.top .right{display:flex;gap:8px;align-items:center}
+@media (min-width:821px){.hero .w{grid-template-columns:1fr 1.05fr}}
+.v3{position:relative;border-radius:28px;overflow:hidden;background:radial-gradient(120% 90% at 50% 30%,#17284a 0%,#070d1c 70%);aspect-ratio:1/1;box-shadow:0 30px 80px rgba(0,0,0,.5),inset 0 0 0 1px rgba(255,255,255,.08);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.v3.wide{aspect-ratio:4/3}@media (max-width:640px){.v3.wide{aspect-ratio:1/1}}
+.v3:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(120,170,255,.06) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(circle at 50% 60%,#000,transparent 75%);pointer-events:none}
+.v3 canvas{position:absolute;inset:0;width:100%!important;height:100%!important;cursor:grab}.v3 canvas:active{cursor:grabbing}
+.v3 .hud{position:absolute;left:12px;top:12px;right:12px;display:flex;justify-content:space-between;gap:8px;pointer-events:none;z-index:3}
+.v3 .badge{font:700 11px "IBM Plex Mono";letter-spacing:.08em;color:#9fc0ff;background:rgba(7,13,28,.6);border:1px solid rgba(159,192,255,.25);padding:5px 9px;border-radius:99px;backdrop-filter:blur(6px)}
+.v3 .badge b{color:#fff}
+.v3 .ctl{position:absolute;left:10px;right:10px;bottom:10px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;z-index:3}
+.v3 .ctl button{all:unset;cursor:pointer;font:700 12.5px "Public Sans";color:#e6efff;background:rgba(10,20,40,.72);border:1px solid rgba(159,192,255,.28);padding:8px 12px;border-radius:12px;backdrop-filter:blur(8px);transition:.2s}
+.v3 .ctl button.on{background:var(--pc);border-color:transparent;color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--pc) 50%,transparent)}
+.v3 .ctl input[type=range]{flex:1 1 100%;accent-color:var(--pc)}
+.v3 .read{position:absolute;right:12px;top:44px;z-index:3;text-align:right;color:#fff;font:800 22px/1.1 Archivo;text-shadow:0 2px 12px rgba(0,0,0,.6);pointer-events:none}
+.v3 .read small{display:block;font:600 11.5px "Public Sans";color:#9fc0ff;letter-spacing:.02em}
+.v3 .pin{position:absolute;z-index:2;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#fff;color:#0b2a55;font:800 11px/22px Archivo;text-align:center;box-shadow:0 0 0 4px rgba(255,255,255,.18),0 4px 12px rgba(0,0,0,.4);pointer-events:none;transition:opacity .2s}
+.v3 .pin.back{opacity:.25}
+.v3 .hint{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#9fc0ff;font:600 13px "Public Sans";opacity:.0;transition:opacity .6s;pointer-events:none}
+.v3 .nogl{position:absolute;inset:0;display:none;place-items:center;text-align:center;padding:20px;color:#cfe0ff;font-size:14px}
+.v3.fail .nogl{display:grid}
+.v3 .t4d{position:absolute;left:10px;right:10px;bottom:10px;z-index:4;display:flex;align-items:center;gap:8px;background:rgba(7,13,28,.78);border:1px solid rgba(159,192,255,.25);border-radius:14px;padding:6px 10px;backdrop-filter:blur(8px)}
+.v3 .t4d .d4{font:800 11px "IBM Plex Mono";color:#07101f;background:linear-gradient(90deg,#3cd3c5,#7ea4ff);padding:3px 6px;border-radius:6px}
+.v3 .t4d button{all:unset;cursor:pointer;color:#fff;font-size:13px;width:22px;text-align:center}.v3 .t4d input{flex:1;accent-color:var(--pc);min-width:60px}
+.v3 .t4d .tl{font:700 11.5px "IBM Plex Mono";color:#cfe0ff;white-space:nowrap;min-width:70px;text-align:right}
+.v3.has4d .ctl{bottom:56px}
+.figcap{font-size:13.5px;color:var(--mute);margin:10px 2px 0;line-height:1.5}.figcap b{color:var(--ink)}
+.hero .figcap{color:#9fb3d6}.hero .figcap b{color:#fff}
+.chart2{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px;margin:16px 0}
+.chart2 svg{width:100%;height:auto;display:block}
+.chart2 .leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:8px}.chart2 .leg i{display:inline-block;width:12px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.phase{display:inline-block;font:800 13px "IBM Plex Mono";padding:6px 10px;border-radius:10px;background:var(--pc);color:#fff}
+.refs ol{padding-left:1.4em}.refs li{margin:8px 0;line-height:1.5}.refs a{word-break:break-word}
+.evid{display:inline-block;font:800 10.5px "IBM Plex Mono";letter-spacing:.06em;padding:2px 7px;border-radius:6px;background:#0b2a55;color:#fff;margin-right:6px;vertical-align:1px}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:12px 0}
+.kv div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px}.kv b{display:block;font:800 19px/1.2 Archivo;color:var(--pc);margin-bottom:4px}.kv>div>span{font-size:13px;color:var(--mute);line-height:1.35;display:block}
+</style>
+<script src="../vendor/three.r128.min.js"></script></head>
+<body style="--pc:#d0213b" data-tid="Memahami Kardiomiosit dengan Bahasa Sederhana" data-ten="Understanding the Cardiomyocyte in Plain Language" data-lid="Kardiomiosit adalah sel otot jantung: kecil, berbentuk bata bercabang, penuh mitokondria, dan terhubung erat dengan tetangganya sehingga miliaran sel berdenyut bersama. Masuki satu sel dalam model 3D dan lihat apa yang membuatnya bekerja tanpa lelah seumur hidup." data-len="Cardiomyocytes are heart-muscle cells: small, brick-shaped and branched, packed with mitochondria and tightly linked to their neighbours so billions of cells beat as one. Step inside a cell in 3D and see what lets it work tirelessly for a lifetime."><div class="prog"></div>
+<header class="top"><div class="w"><a href="https://onehealthplaza-code.github.io/CARDIO-LIBRARY/"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 21C5 16 2 12 2 8.5 2 5.4 4.4 3 7.4 3c1.8 0 3.4.9 4.6 2.3C13.2 3.9 14.8 3 16.6 3 19.6 3 22 5.4 22 8.5 22 12 19 16 12 21z" fill="#c8183a"/><path d="M3 11h5l2-3 3 6 2-3h6" stroke="#fff" stroke-width="1.6" fill="none"/></svg> ANDYTA Cardiovascular Digital Library</a><div class="right"><a class="b" id="catlink" href="https://onehealthplaza-code.github.io/CARDIO-LIBRARY/#judul-hs-0001" data-id="https://onehealthplaza-code.github.io/CARDIO-LIBRARY/#judul-hs-0001" data-en="https://onehealthplaza-code.github.io/CARDIO-LIBRARY/en.html#title-hs-0001"><span data-l="id">Katalog</span><span data-l="en">Catalogue</span></a><div class="lang" role="group" aria-label="Bahasa / Language"><button data-set="id">ID</button><button data-set="en">EN</button></div></div></div></header>
+<div class="hero"><div class="w"><div><div class="chips"><span class="chip p"><span data-l="id">Bagian I · Ilmu Dasar Kardiovaskular</span><span data-l="en">Part I · Basic Cardiovascular Science</span></span><span class="chip mono">HS-0001</span><span class="chip">Flyer</span><span class="chip">L1 Public / Patient</span></div>
+<h1>Memahami Kardiomiosit dengan Bahasa Sederhana</h1><p class="en">Understanding the Cardiomyocyte in Plain Language</p><p class="lede">Kardiomiosit adalah sel otot jantung: kecil, berbentuk bata bercabang, penuh mitokondria, dan terhubung erat dengan tetangganya sehingga miliaran sel berdenyut bersama. Masuki satu sel dalam model 3D dan lihat apa yang membuatnya bekerja tanpa lelah seumur hidup.</p></div>
+<div><div class="v3" id="v-cell"><div class="hud"><span class="badge">◉ <span data-l="id">Model 3D interaktif</span><span data-l="en">Interactive 3D model</span></span></div><div class="read"></div><div class="ctl"></div><div class="nogl"><span data-l="id">Perangkat Anda tidak mendukung WebGL untuk model 3D. Konten lainnya tetap bisa dibaca.</span><span data-l="en">Your device does not support WebGL for the 3D model. The rest of the content is still available.</span></div></div><p class="figcap"><span data-l="id"><b>Kardiomiosit 3D (membran dibuat transparan).</b> ① Sarkolema (membran sel) ② Miofibril bergaris ③ Mitokondria ④ Inti sel ⑤ Diskus interkalaris. Titik kuning = kilatan kalsium saat kontraksi.</span><span data-l="en"><b>3D cardiomyocyte (membrane made transparent).</b> ① Sarcolemma (cell membrane) ② Striated myofibrils ③ Mitochondria ④ Nucleus ⑤ Intercalated disc. Yellow dots = calcium flash during contraction.</span></p></div></div>
+<svg class="ecgline" viewBox="0 0 1120 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34 L200 34 Q225 24 235 34 L250 34 L258 42 L270 4 L282 52 L292 34 L330 34 Q350 20 370 34 L560 34 Q585 24 595 34 L610 34 L618 42 L630 4 L642 52 L652 34 L690 34 Q710 20 730 34 L920 34 Q945 24 955 34 L970 34 L978 42 L990 4 L1002 52 L1012 34 L1050 34 Q1070 20 1090 34 L1120 34"/></svg>
+<div class="stats"><div class="stat"><b><span data-l="id">± 100 µm</span><span data-l="en">≈ 100 µm</span></b><span><span data-l="id">panjang satu kardiomiosit dewasa</span><span data-l="en">length of one adult cardiomyocyte</span></span></div><div class="stat"><b><span data-l="id">< 1%/tahun</span><span data-l="en">< 1%/year</span></b><span><span data-l="id">laju pembaruan kardiomiosit pada dewasa (Bergmann dkk., Science 2009)</span><span data-l="en">adult cardiomyocyte renewal rate (Bergmann et al., Science 2009)</span></span></div><div class="stat"><b><span data-l="id">± 30%</span><span data-l="en">≈ 30%</span></b><span><span data-l="id">volume sel yang diisi mitokondria</span><span data-l="en">of cell volume occupied by mitochondria</span></span></div></div></div>
+<main><nav class="toc"><a href="#s0"><span data-l="id">Komponen sebuah kardiomiosit</span><span data-l="en">Parts of a cardiomyocyte</span></a><a href="#s1"><span data-l="id">Bekerja sebagai satu kesatuan</span><span data-l="en">Working as one</span></a><a href="#s2"><span data-l="id">Bisakah sel jantung tumbuh kembali?</span><span data-l="en">Can heart cells grow back?</span></a><a href="#kuis"><span data-l="id">Kuis</span><span data-l="en">Quiz</span></a></nav><section id="s0" class="rv"><div class="kick"><span data-l="id">Struktur</span><span data-l="en">Structure</span></div><h2><span data-l="id">Komponen sebuah kardiomiosit</span><span data-l="en">Parts of a cardiomyocyte</span></h2><div class='grid'><div class='card'><span class='ic'>🧱</span><h3><span data-l="id">Sarkolema & tubulus-T</span><span data-l="en">Sarcolemma & T-tubules</span></h3><p><span data-l="id">Membran sel yang masuk ke dalam sel sebagai tubulus agar sinyal listrik cepat mencapai bagian dalam.</span><span data-l="en">The cell membrane dips inward as tubules so electrical signals reach deep inside quickly.</span></p></div><div class='card'><span class='ic'>🎞️</span><h3><span data-l="id">Miofibril</span><span data-l="en">Myofibrils</span></h3><p><span data-l="id">Rangkaian sarkomer yang memberi tampilan bergaris; mesin kontraksi.</span><span data-l="en">Chains of sarcomeres that give the striped look; the contractile machinery.</span></p></div><div class='card'><span class='ic'>🔋</span><h3><span data-l="id">Mitokondria</span><span data-l="en">Mitochondria</span></h3><p><span data-l="id">Pembangkit ATP; jantung hampir seluruhnya bergantung pada metabolisme aerobik.</span><span data-l="en">ATP generators; the heart relies almost entirely on aerobic metabolism.</span></p></div><div class='card'><span class='ic'>🧬</span><h3><span data-l="id">Inti sel</span><span data-l="en">Nucleus</span></h3><p><span data-l="id">Biasanya satu atau dua inti di tengah sel.</span><span data-l="en">Usually one or two central nuclei.</span></p></div><div class='card'><span class='ic'>🔗</span><h3><span data-l="id">Diskus interkalaris</span><span data-l="en">Intercalated discs</span></h3><p><span data-l="id">Sambungan bertingkat berisi desmosom (perekat) dan <i>gap junction</i> (jalur listrik).</span><span data-l="en">Stepped junctions with desmosomes (glue) and gap junctions (electrical links).</span></p></div><div class='card'><span class='ic'>🫙</span><h3><span data-l="id">Retikulum sarkoplasma</span><span data-l="en">Sarcoplasmic reticulum</span></h3><p><span data-l="id">Gudang kalsium yang dilepas setiap denyut.</span><span data-l="en">The calcium store released with every beat.</span></p></div></div></section><section id="s1" class="rv"><div class="kick"><span data-l="id">Fungsi</span><span data-l="en">Function</span></div><h2><span data-l="id">Bekerja sebagai satu kesatuan</span><span data-l="en">Working as one</span></h2><div data-l="id"><p>Karena <i>gap junction</i>, sinyal listrik mengalir langsung dari sel ke sel. Seluruh otot serambi atau bilik pun berkontraksi hampir serentak, seolah satu sel raksasa (sinsitium fungsional). Setiap denyut, kalsium masuk lewat membran memicu pelepasan kalsium lebih banyak dari retikulum sarkoplasma, sehingga miofibril memendek; kalsium lalu dipompa kembali sehingga sel relaksasi.</p></div><div data-l="en"><p>Thanks to gap junctions, electrical signals flow directly from cell to cell, so the whole atrial or ventricular muscle contracts almost simultaneously, like one giant cell (a functional syncytium). Each beat, calcium entering through the membrane triggers a larger release from the sarcoplasmic reticulum, the myofibrils shorten, and calcium is then pumped back so the cell relaxes.</p></div><div class='hb'><div class='hbr'><div class='hbl'><span data-l="id">Kardiomiosit</span><span data-l="en">Cardiomyocyte</span></div><div class='hbt'><div class='hbf' style='width:85.7%;background:#d9822b'></div></div><div class='hbv' style='color:#d9822b'>± 30%</div></div><div class='hbr'><div class='hbl'><span data-l="id">Otot rangka (kisaran umum)</span><span data-l="en">Skeletal muscle (typical)</span></div><div class='hbt'><div class='hbf' style='width:14.3%;background:#7ea4ff'></div></div><div class='hbv' style='color:#7ea4ff'>± 3–8%</div></div></div><p class='figcap'><span data-l="id"><b>Gambar 1.</b> Perkiraan porsi volume sel yang diisi mitokondria. Jantung sangat bergantung pada pasokan oksigen terus-menerus.</span><span data-l="en"><b>Figure 1.</b> Approximate share of cell volume taken by mitochondria. The heart depends on a constant oxygen supply.</span></p></section><section id="s2" class="rv"><div class="kick"><span data-l="id">Regenerasi</span><span data-l="en">Regeneration</span></div><h2><span data-l="id">Bisakah sel jantung tumbuh kembali?</span><span data-l="en">Can heart cells grow back?</span></h2><div data-l="id"><p>Penelitian penanggalan karbon-14 menunjukkan kardiomiosit manusia memang diperbarui, tetapi sangat lambat: sekitar 1% per tahun pada usia 25 tahun dan makin turun seiring usia. Akibatnya, otot yang mati karena serangan jantung digantikan jaringan parut, bukan otot baru. Inilah sebabnya pencegahan dan penanganan cepat serangan jantung sangat penting.</p></div><div data-l="en"><p>Carbon-14 dating studies show human cardiomyocytes do renew, but very slowly: about 1% per year at age 25, declining with age. So muscle killed by a heart attack is replaced by scar, not new muscle. This is why prevention and rapid heart-attack treatment matter so much.</p></div><div class='grid'><div class='card'><span class='ic'>🧪</span><h3><span data-l="id">Riset sel punca</span><span data-l="en">Stem-cell research</span></h3><p><span data-l="id">Masih diteliti; belum menjadi terapi standar.</span><span data-l="en">Still under investigation; not standard therapy.</span></p></div><div class='card'><span class='ic'>💪</span><h3><span data-l="id">Hipertrofi</span><span data-l="en">Hypertrophy</span></h3><p><span data-l="id">Sel dewasa beradaptasi dengan membesar, bukan membelah.</span><span data-l="en">Adult cells adapt by enlarging, not dividing.</span></p></div><div class='card'><span class='ic'>❤️‍🩹</span><h3><span data-l="id">Lindungi yang ada</span><span data-l="en">Protect what you have</span></h3><p><span data-l="id">Kendalikan tekanan darah, kolesterol, gula, dan berhenti merokok.</span><span data-l="en">Control blood pressure, cholesterol and sugar, and stop smoking.</span></p></div></div></section>
+<section class="warn rv"><div class="kick"><span data-l="id">Keselamatan</span><span data-l="en">Safety</span></div><h2><span data-l="id">Kapan harus ke dokter atau IGD?</span><span data-l="en">When to see a doctor or go to the ER?</span></h2><ul><li><span data-l="id">Nyeri dada lebih dari beberapa menit: hubungi 119/112 — setiap menit ada sel otot jantung yang mati</span><span data-l="en">Chest pain lasting more than a few minutes: call emergency services — heart-muscle cells die every minute</span></li><li><span data-l="id">Sesak dan bengkak yang memburuk</span><span data-l="en">Worsening breathlessness and swelling</span></li><li><span data-l="id">Pingsan atau berdebar hebat</span><span data-l="en">Fainting or severe palpitations</span></li></ul>
+<div class="sos"><a href="tel:119">119<span><span data-l="id">Gawat darurat medis</span><span data-l="en">Medical emergency (Indonesia)</span></span></a><a href="tel:112">112<span><span data-l="id">Panggilan darurat</span><span data-l="en">Emergency call</span></span></a></div></section>
+<section id="kuis" class="rv"><div class="kick"><span data-l="id">Uji pemahaman</span><span data-l="en">Check your understanding</span></div><h2><span data-l="id">Kuis singkat</span><span data-l="en">Quick quiz</span></h2><div class="quiz"><div class="q"><p><span data-l="id">Struktur yang menyambungkan listrik antar-kardiomiosit adalah…</span><span data-l="en">Which structure links cardiomyocytes electrically?</span></p><button data-ok="1"><span data-l="id">Gap junction di diskus interkalaris</span><span data-l="en">Gap junctions in intercalated discs</span></button><button data-ok="0"><span data-l="id">Inti sel</span><span data-l="en">The nucleus</span></button><button data-ok="0"><span data-l="id">Lemak</span><span data-l="en">Fat</span></button><div class="ex"><span data-l="id">Membentuk sinsitium fungsional.</span><span data-l="en">They create a functional syncytium.</span></div></div><div class="q"><p><span data-l="id">Mengapa kardiomiosit penuh mitokondria?</span><span data-l="en">Why are cardiomyocytes packed with mitochondria?</span></p><button data-ok="1"><span data-l="id">Jantung butuh ATP terus-menerus</span><span data-l="en">The heart needs a constant ATP supply</span></button><button data-ok="0"><span data-l="id">Untuk warna</span><span data-l="en">For colour</span></button><button data-ok="0"><span data-l="id">Tidak ada alasan</span><span data-l="en">No reason</span></button><div class="ex"><span data-l="id">Metabolisme aerobik tanpa henti.</span><span data-l="en">Non-stop aerobic metabolism.</span></div></div><div class="q"><p><span data-l="id">Otot yang mati karena serangan jantung digantikan oleh…</span><span data-l="en">Muscle killed by a heart attack is replaced by…</span></p><button data-ok="1"><span data-l="id">Jaringan parut</span><span data-l="en">Scar tissue</span></button><button data-ok="0"><span data-l="id">Otot baru yang sama</span><span data-l="en">Identical new muscle</span></button><button data-ok="0"><span data-l="id">Tulang</span><span data-l="en">Bone</span></button><div class="ex"><span data-l="id">Regenerasi alami sangat lambat.</span><span data-l="en">Natural regeneration is very slow.</span></div></div><p class="score"><span data-l="id">Skor</span><span data-l="en">Score</span>: <span class="sc">0</span>/3</p></div></section>
+<section class="refs rv"><div class="kick"><span data-l="id">Rujukan</span><span data-l="en">References</span></div><h2><span data-l="id">Sumber ilmiah</span><span data-l="en">Scientific sources</span></h2><ol><li><span class='evid'>STUDY</span>Bergmann O, Bhardwaj RD, Bernard S, et al. Evidence for cardiomyocyte renewal in humans. <i>Science</i>. 2009;324:98–102. <a href='https://doi.org/10.1126/science.1164680' rel='noopener' target='_blank'>doi.org/10.1126/science.1164680</a></li><li><span class='evid'>REVIEW</span>Bers DM. Cardiac excitation–contraction coupling. <i>Nature</i>. 2002;415:198–205. <a href='https://doi.org/10.1038/415198a' rel='noopener' target='_blank'>doi.org/10.1038/415198a</a></li><li><span class='evid'>REVIEW</span>Woodcock EA, Matkovich SJ. Cardiomyocytes structure, function and associated pathologies. <i>Int J Biochem Cell Biol</i>. 2005;37:1746–1751. <a href='https://doi.org/10.1016/j.biocel.2005.04.011' rel='noopener' target='_blank'>doi.org/10.1016/j.biocel.2005.04.011</a></li><li><span class='evid'>TEXTBOOK</span>Hall JE, Hall ME. <i>Guyton and Hall Textbook of Medical Physiology</i>. 14th ed. Elsevier; 2021.</li></ol>
+<div class="meta"><span class="mono">HS-0001</span><span><span data-l="id">Bagian I</span><span data-l="en">Part I</span></span><span>Flyer</span><span>L1 Public / Patient</span></div></section></main>
+<footer><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 21C5 16 2 12 2 8.5 2 5.4 4.4 3 7.4 3c1.8 0 3.4.9 4.6 2.3C13.2 3.9 14.8 3 16.6 3 19.6 3 22 5.4 22 8.5 22 12 19 16 12 21z" fill="#c8183a"/><path d="M3 11h5l2-3 3 6 2-3h6" stroke="#fff" stroke-width="1.6" fill="none"/></svg><br>ANDYTA Cardiovascular Digital Library · <a href="https://onehealthplaza-code.github.io/CARDIO-LIBRARY/"><span data-l="id">Kembali ke katalog</span><span data-l="en">Back to catalogue</span></a></footer>
+<script>
+(()=>{const H=document.documentElement;const sw=L=>{window.LANG=L;H.className=L;H.lang=L;try{localStorage.setItem('cdl-lang',L)}catch(e){}
+const D=document.body.dataset,E=L==='en';const h=document.querySelector('.hero h1'),pe=document.querySelector('.hero p.en'),ld=document.querySelector('.hero p.lede');
+if(h){h.textContent=E?D.ten:D.tid;pe.textContent=E?D.tid:D.ten;ld.textContent=E?D.len:D.lid}
+document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.set===L));
+const c=document.getElementById('catlink');if(c)c.href=c.dataset[L];document.title=(L==='en'?document.body.dataset.ten:document.body.dataset.tid)+' · ANDYTA Cardiovascular Digital Library';
+dispatchEvent(new CustomEvent('langchange',{detail:L}))};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>sw(b.dataset.set)));sw(window.LANG)})();
+window.tr=o=>o[window.LANG]||o.id;
+</script><script>
+window.V3=function(el,build,o){o=o||{};
+ const fail=()=>{el.classList.add('fail')};
+ if(!window.THREE){fail();return}
+ let R;try{R=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'})}catch(e){fail();return}
+ R.setPixelRatio(Math.min(devicePixelRatio||1,2));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=o.exposure||1.05;
+ el.prepend(R.domElement);
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(o.fov||35,1,0.05,200);C.position.set(...(o.cam||[0,0.4,7]));C.lookAt(0,o.lookY||0,0);
+ // lingkungan pantulan (studio)
+ const pm=new THREE.PMREMGenerator(R),es=new THREE.Scene();
+ es.add(new THREE.Mesh(new THREE.SphereGeometry(20,32,16),new THREE.MeshBasicMaterial({color:0x0b1426,side:THREE.BackSide})));
+ const box=(c,x,y,z,w,h)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:c,side:THREE.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);es.add(m)};
+ box(0xffffff,0,9,4,10,6);box(0x9fc0ff,-9,2,3,4,8);box(0xffd6c9,9,1,-4,4,8);box(0x445577,0,-8,0,12,4);
+ S.environment=pm.fromScene(es,0.035).texture;
+ S.add(new THREE.HemisphereLight(0xcfe0ff,0x1a0d10,0.55));
+ const k=new THREE.DirectionalLight(0xffffff,1.6);k.position.set(3,5,4);S.add(k);
+ const r2=new THREE.DirectionalLight(0x7ea4ff,1.1);r2.position.set(-4,1,-3);S.add(r2);
+ const r3=new THREE.DirectionalLight(0xff8aa0,0.6);r3.position.set(2,-3,-4);S.add(r3);
+ // bayangan kontak lembut
+ const cv=document.createElement('canvas');cv.width=cv.height=128;const g=cv.getContext('2d'),gr=g.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,'rgba(0,0,0,.55)');gr.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gr;g.fillRect(0,0,128,128);
+ if(o.shadowY!==undefined){const sh=new THREE.Mesh(new THREE.PlaneGeometry(o.shadowW||4,o.shadowW||4),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(cv),transparent:true,depthWrite:false}));sh.rotation.x=-Math.PI/2;sh.position.y=o.shadowY;S.add(sh)}
+ const root=new THREE.Group();S.add(root);
+ // kontrol putar (drag) + zoom ringan
+ let rx=o.rx||0.15,ry=o.ry||0,vx=0,vy=0,drag=false,px=0,py=0,auto=o.auto!==false,idle=0,zoom=1;
+ const cvs=R.domElement;
+ cvs.addEventListener('pointerdown',e=>{drag=true;px=e.clientX;py=e.clientY;idle=0;cvs.setPointerCapture(e.pointerId)});
+ cvs.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-px,dy=e.clientY-py;px=e.clientX;py=e.clientY;vy=dx*0.006;vx=dy*0.004;ry+=vy;rx=Math.max(-1.2,Math.min(1.2,rx+vx))});
+ const up=()=>{drag=false};cvs.addEventListener('pointerup',up);cvs.addEventListener('pointercancel',up);
+ cvs.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();zoom=Math.max(.6,Math.min(1.6,zoom*(e.deltaY>0?1.06:.94)))},{passive:false});
+ cvs.addEventListener('dblclick',()=>{zoom=zoom>1.1?1:1.35});
+ const pins=[];const P={el,S,C,R,root,THREE,pins,
+   pin:(n,v,obj)=>{const d=document.createElement('div');d.className='pin';d.textContent=n;el.appendChild(d);pins.push({d,v:new THREE.Vector3(...v),obj})},
+   setAuto:a=>auto=a};
+ const api=build(P)||{};
+ let T4=null;if(o.t4d){el.classList.add('has4d');const b=document.createElement('div');b.className='t4d';b.innerHTML='<span class="d4">4D</span><button type="button" aria-label="play/pause">❚❚</button><input type="range" min="0" max="1000" value="0" aria-label="timeline"><span class="tl"></span>';el.appendChild(b);
+  T4={t:0,run:true,btn:b.querySelector('button'),rg:b.querySelector('input'),lb:b.querySelector('.tl')};T4.btn.onclick=()=>{T4.run=!T4.run;T4.btn.textContent=T4.run?'❚❚':'▶'};
+  T4.rg.addEventListener('input',()=>{T4.run=false;T4.btn.textContent='▶';T4.t=T4.rg.value/1000*o.t4d.P});}
+ const resize=()=>{const w=el.clientWidth,h=el.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()};resize();
+ new ResizeObserver(resize).observe(el);
+ let vis=false,last=performance.now(),t=0;
+ new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis){last=performance.now();requestAnimationFrame(loop)}},{threshold:0.05}).observe(el);
+ const base=C.position.clone(),tmp=new THREE.Vector3();
+ function loop(now){if(!vis)return;const dt=Math.min((now-last)/1000,0.05);last=now;t+=dt;
+  if(!drag){idle+=dt;vy*=0.92;vx*=0.9;ry+=vy;if(auto&&idle>2.5)ry+=dt*(o.spin||0.18)}
+  root.rotation.set(rx,ry,0);
+  C.position.copy(base).multiplyScalar(1/zoom);C.lookAt(0,o.lookY||0,0);
+  let tt=t;if(T4){if(T4.run){T4.t=(T4.t+dt*(o.t4d.speed||1))%o.t4d.P;T4.rg.value=T4.t/o.t4d.P*1000}tt=T4.t;T4.lb.textContent=o.t4d.fmt?o.t4d.fmt(T4.t):''}
+  api.update&&api.update(tt,T4&&!T4.run?0:dt);
+  R.render(S,C);
+  const w=el.clientWidth,h=el.clientHeight;
+  for(const p of pins){tmp.copy(p.v);(p.obj||root).updateMatrixWorld();(p.obj||root).localToWorld(tmp);const z=tmp.clone().sub(C.position).length();tmp.project(C);
+   p.d.style.left=((tmp.x+1)/2*w)+'px';p.d.style.top=((1-tmp.y)/2*h)+'px';const cz=root.localToWorld(new THREE.Vector3()).sub(C.position).length();p.d.classList.toggle('back',z>cz+0.15)}
+  requestAnimationFrame(loop)}
+ return api};
+// material bantu
+window.MAT={
+ myo:(T,c)=>new T.MeshPhysicalMaterial({color:c||0x8f1d27,roughness:.42,metalness:0,clearcoat:.55,clearcoatRoughness:.35,sheen:new T.Color(0xff9aa2).multiplyScalar(.5),vertexColors:false}),
+ vessel:(T,c,op)=>new T.MeshPhysicalMaterial({color:c,roughness:.3,clearcoat:.8,clearcoatRoughness:.2,transparent:op!==undefined,opacity:op===undefined?1:op,side:T.DoubleSide,depthWrite:op===undefined}),
+ glass:(T,c,op)=>new T.MeshPhysicalMaterial({color:c,roughness:.15,metalness:0,clearcoat:1,transparent:true,opacity:op||.25,side:T.DoubleSide,depthWrite:false}),
+ metal:(T,c)=>new T.MeshPhysicalMaterial({color:c||0xc9d3e0,roughness:.22,metalness:1}),
+ glow:(T,c)=>new T.MeshBasicMaterial({color:c,transparent:true,opacity:.9,blending:T.AdditiveBlending,depthWrite:false})};
+// tombol kontrol
+window.ctl=(el,items,cb,sel)=>{const box=el.querySelector('.ctl');box.innerHTML='';items.forEach((it,i)=>{const b=document.createElement('button');b.type='button';b.dataset.i=i;b.innerHTML=`<span data-l="id">${it[0]}</span><span data-l="en">${it[1]}</span>`;if(i===(sel||0))b.classList.add('on');b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));cb(i)};box.appendChild(b)})};
+</script><script>document.querySelectorAll('.quiz').forEach(qz=>{let sc=0,n=0;const tot=qz.querySelectorAll('.q').length,out=qz.querySelector('.sc');
+ qz.querySelectorAll('.q').forEach(q=>{q.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{if(q.classList.contains('done'))return;q.classList.add('done');n++;
+  const ok=b.dataset.ok==='1';if(ok)sc++;b.classList.add(ok?'ok':'no');q.querySelector('[data-ok="1"]').classList.add('ok');out.textContent=sc+(n===tot&&sc===tot?' 🎉':'')}))})});
+document.querySelectorAll('.flip').forEach(f=>{f.addEventListener('click',()=>f.classList.toggle('on'));f.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();f.classList.toggle('on')}})});
+(()=>{const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});document.querySelectorAll('.rv').forEach(x=>io.observe(x));
+const pr=document.querySelector('.prog');addEventListener('scroll',()=>{const h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true})})();</script><script>
+window.patchV=(T,m,body,U,decl)=>{m.onBeforeCompile=sh=>{Object.assign(sh.uniforms,U);
+ sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\n'+Object.keys(U).map(k=>'uniform float '+k+';').join('\n')+'\n'+(decl||''))
+ .replace('#include <begin_vertex>','#include <begin_vertex>\n'+body)};m.needsUpdate=true};
+window.tube=(T,pts,r,mat,seg)=>new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p))),seg||64,r,20,false),mat);
+window.cap=(T,p,r,mat)=>{const m=new T.Mesh(new T.SphereGeometry(r,24,16),mat);m.position.set(...p);return m};
+window.sm=(a,b,x)=>{const t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t)};
+window.rbcGeo=(T)=>{const pts=[];const N=28;for(let i=0;i<=N;i++){const x=i/N*0.999;const t=0.5*Math.sqrt(1-x*x)*(0.207+2.003*x*x-1.123*x**4);pts.push(new T.Vector2(x,t))}
+ for(let i=N;i>=0;i--){const x=i/N*0.999;const t=0.5*Math.sqrt(1-x*x)*(0.207+2.003*x*x-1.123*x**4);pts.push(new T.Vector2(x,-t))}
+ const g=new T.LatheGeometry(pts,48);g.computeVertexNormals();return g};
+window.NOISE=`
+vec3 mod289(vec3 x){return x-floor(x*(1.0/289.0))*289.0;}vec4 mod289(vec4 x){return x-floor(x*(1.0/289.0))*289.0;}vec4 permute(vec4 x){return mod289(((x*34.0)+1.0)*x);}
+vec4 taylorInvSqrt(vec4 r){return 1.79284291400159-0.85373472095314*r;}
+float snoise(vec3 v){const vec2 C=vec2(1.0/6.0,1.0/3.0);const vec4 D=vec4(0.0,0.5,1.0,2.0);vec3 i=floor(v+dot(v,C.yyy));vec3 x0=v-i+dot(i,C.xxx);vec3 g=step(x0.yzx,x0.xyz);vec3 l=1.0-g;vec3 i1=min(g.xyz,l.zxy);vec3 i2=max(g.xyz,l.zxy);
+vec3 x1=x0-i1+C.xxx;vec3 x2=x0-i2+C.yyy;vec3 x3=x0-D.yyy;i=mod289(i);vec4 p=permute(permute(permute(i.z+vec4(0.0,i1.z,i2.z,1.0))+i.y+vec4(0.0,i1.y,i2.y,1.0))+i.x+vec4(0.0,i1.x,i2.x,1.0));
+float n_=0.142857142857;vec3 ns=n_*D.wyz-D.xzx;vec4 j=p-49.0*floor(p*ns.z*ns.z);vec4 x_=floor(j*ns.z);vec4 y_=floor(j-7.0*x_);vec4 x=x_*ns.x+ns.yyyy;vec4 y=y_*ns.x+ns.yyyy;vec4 h=1.0-abs(x)-abs(y);
+vec4 b0=vec4(x.xy,y.xy);vec4 b1=vec4(x.zw,y.zw);vec4 s0=floor(b0)*2.0+1.0;vec4 s1=floor(b1)*2.0+1.0;vec4 sh=-step(h,vec4(0.0));vec4 a0=b0.xzyw+s0.xzyw*sh.xxyy;vec4 a1=b1.xzyw+s1.xzyw*sh.zzww;
+vec3 p0=vec3(a0.xy,h.x);vec3 p1=vec3(a0.zw,h.y);vec3 p2=vec3(a1.xy,h.z);vec3 p3=vec3(a1.zw,h.w);vec4 norm=taylorInvSqrt(vec4(dot(p0,p0),dot(p1,p1),dot(p2,p2),dot(p3,p3)));p0*=norm.x;p1*=norm.y;p2*=norm.z;p3*=norm.w;
+vec4 m=max(0.6-vec4(dot(x0,x0),dot(x1,x1),dot(x2,x2),dot(x3,x3)),0.0);m=m*m;return 42.0*dot(m*m,vec4(dot(p0,x0),dot(p1,x1),dot(p2,x2),dot(p3,x3)));}
+`;
+window.hdef=(x,y,z)=>{const t=(y+1)/2;let w=0.62+0.5*Math.pow(t,0.6);if(y<0)w*=1-0.42*Math.pow(-y,1.8);
+ let X=x*w*1.05,Z=z*w*0.86,Y=y*1.22;if(Z<0)Z*=0.86;if(Y>0.92)Y=0.92+(Y-0.92)*0.55;
+ const len=Math.hypot(X,Z)||1;const gx=0.12-0.1*Y,d=(X-gx)/0.11;const gro=Math.exp(-d*d)*(Z>0?0.055:0.03);
+ const a=(Y-0.45)/0.09,avg=Math.exp(-a*a)*0.05;X-=X/len*(gro+avg);Z-=Z/len*(gro+avg);
+ const n=0.007*Math.sin(9*X+4*Y)*Math.sin(7*Z-5*Y);return[X+x*n,Y+y*n,Z+z*n,gro+avg]};
+window.hsurf=(x0,y0,z0,k)=>{const l=Math.hypot(x0,y0,z0);const r=hdef(x0/l,y0/l,z0/l);return[r[0]*(k||1.018),r[1]*(k||1.018),r[2]*(k||1.018)]};
+window.buildHeart=(P,U)=>{const T=P.THREE;
+ const BEAT=`float vent=smoothstep(0.55,-0.7,position.y);float atr=smoothstep(0.35,0.95,position.y);
+ transformed.xz*=1.0-0.075*uS*vent-0.07*uA*atr;transformed.y+=0.07*uS*smoothstep(0.1,-1.2,position.y);`;
+ const body=new T.Group();body.rotation.set(0.22,0,0.5);P.root.add(body);
+ const g=new T.SphereGeometry(1,180,140),pa=g.attributes.position,col=new Float32Array(pa.count*3);
+ const cV=new T.Color(0x6e0f18),cAt=new T.Color(0x8f2a31),cF=new T.Color(0xd9b56f),c=new T.Color();
+ for(let i=0;i<pa.count;i++){const x=pa.getX(i),y=pa.getY(i),z=pa.getZ(i),r=hdef(x,y,z);pa.setXYZ(i,r[0],r[1],r[2]);
+  c.copy(cV).lerp(cAt,sm(0.45,0.85,r[1]));c.lerp(cF,Math.min(0.8,r[3]*13));const m=0.9+0.1*Math.sin(23*x+11*y)*Math.sin(17*z+3*x);col.set([c.r*m,c.g*m,c.b*m],i*3)}
+ g.setAttribute('color',new T.BufferAttribute(col,3));g.computeVertexNormals();
+ const mm=MAT.myo(T,0xffffff);mm.vertexColors=true;patchV(T,mm,BEAT,U);body.add(new T.Mesh(g,mm));
+ const art=new T.MeshPhysicalMaterial({color:0xb0222f,roughness:.3,clearcoat:.9,clearcoatRoughness:.15});patchV(T,art,BEAT,U);
+ const fat=new T.MeshPhysicalMaterial({color:0xcfa560,roughness:.75,transparent:true,opacity:.45});patchV(T,fat,BEAT,U);
+ const wv=y=>{const t=(y+1)/2;let w=0.62+0.5*Math.pow(t,0.6);if(y<0)w*=1-0.42*Math.pow(-y,1.8);return w};
+ const lad=[];for(let s=0;s<=1.0001;s+=0.05){const Yt=0.78-1.95*s,y0=Math.max(-0.985,Yt/1.22),x0=(0.12-0.1*Yt)/(wv(y0)*1.05),z0=Math.sqrt(Math.max(0.0004,1-x0*x0-y0*y0));lad.push(hsurf(x0,y0,z0))}
+ const ring=(a0,a1,y0)=>{const p=[];for(let s=0;s<=1.0001;s+=0.06){const f=a0+(a1-a0)*s,q=Math.sqrt(1-y0*y0);p.push(hsurf(Math.cos(f)*q,y0,Math.sin(f)*q))}return p};
+ const rca=ring(1.78,3.7,0.37),lcx=ring(1.22,-0.7,0.37);
+ const br=(a,b)=>{const p=[];for(let s=0;s<=1.0001;s+=0.1){p.push(hsurf(a[0]+(b[0]-a[0])*s,a[1]+(b[1]-a[1])*s,a[2]+(b[2]-a[2])*s))}return p};
+ const diag=[br([0.12,0.45,0.88],[0.62,-0.05,0.75]),br([0.08,0.05,0.99],[0.55,-0.45,0.68]),br([-0.62,0.37,0.7],[-0.7,-0.25,0.65]),br([0.82,0.37,0.45],[0.85,-0.3,0.4])];
+ for(const p of [lad,rca,lcx,...diag]){const big=p.length>12;body.add(tube(T,p.map(v=>[v[0]*0.995,v[1]*0.995,v[2]*0.995]),big?0.05:0.03,fat));body.add(tube(T,p,big?0.028:0.017,art))}
+ const ao=new T.MeshPhysicalMaterial({color:0xc23a45,roughness:.32,clearcoat:.8});const pul=new T.MeshPhysicalMaterial({color:0x5d6fb8,roughness:.35,clearcoat:.7});
+ P.root.add(tube(T,[[-0.28,0.7,-0.05],[-0.38,1.4,0.02],[-0.22,1.95,-0.1],[0.2,2.08,-0.35],[0.42,1.75,-0.6],[0.45,0.6,-0.72],[0.45,-0.4,-0.75]],0.17,ao,90));
+ for(const [x,z] of [[-0.12,-0.18],[0.06,-0.28],[0.24,-0.42]])P.root.add(tube(T,[[x,1.95,z],[x*1.2,2.25,z],[x*1.4,2.55,z]],0.06,ao));
+ P.root.add(tube(T,[[-0.02,0.7,0.42],[0.04,1.3,0.42],[0.22,1.6,0.2]],0.15,pul));
+ P.root.add(tube(T,[[0.22,1.6,0.2],[0.55,1.65,0.0],[0.85,1.6,-0.2]],0.1,pul));P.root.add(tube(T,[[0.22,1.6,0.2],[-0.2,1.62,-0.25],[-0.75,1.55,-0.35]],0.1,pul));
+ const vc=new T.MeshPhysicalMaterial({color:0x3e4f9a,roughness:.4,clearcoat:.5});
+ P.root.add(tube(T,[[-0.78,0.75,-0.12],[-0.8,1.4,-0.15],[-0.8,2.1,-0.2]],0.12,vc));P.root.add(tube(T,[[-0.62,-0.2,-0.45],[-0.62,-0.8,-0.5],[-0.62,-1.3,-0.5]],0.13,vc));
+ const pv=new T.MeshPhysicalMaterial({color:0xb4555d,roughness:.4});for(const [x,y] of [[0.55,0.75],[0.55,0.45],[-0.25,0.75],[-0.25,0.45]])P.root.add(tube(T,[[x*0.8,y,-0.55],[x,y,-0.9],[x*1.4,y+0.05,-1.2]],0.07,pv));
+ return{body,lad,g,BEAT}};
+
+window.CYC=(()=>{const T0=[0,0.10,0.15,0.40,0.48,0.62,0.80];
+ const N=[["Sistol atrium","Atrial systole"],["Kontraksi isovolumetrik","Isovolumetric contraction"],["Ejeksi","Ejection"],["Relaksasi isovolumetrik","Isovolumetric relaxation"],["Pengisian cepat","Rapid filling"],["Pengisian lambat (diastasis)","Slow filling (diastasis)"]];
+ const D=[["Serambi berkontraksi dan “menambah” ±20% darah ke bilik. Katup mitral terbuka.","The atria contract and top up the ventricle with about 20% of its blood. The mitral valve is open."],
+ ["Bilik mulai berkontraksi. Semua katup tertutup sehingga volume tetap, tetapi tekanan naik tajam. Bunyi jantung S1 (“lub”).","The ventricle starts to contract. All valves are shut, so volume stays the same while pressure rises steeply. First heart sound S1 (“lub”)."],
+ ["Tekanan bilik melampaui aorta: katup aorta terbuka dan darah dipompa keluar.","Ventricular pressure exceeds aortic pressure: the aortic valve opens and blood is ejected."],
+ ["Bilik relaksasi. Katup aorta menutup (S2, “dub”) dan tekanan turun cepat tanpa perubahan volume.","The ventricle relaxes. The aortic valve closes (S2, “dub”) and pressure falls fast with no change in volume."],
+ ["Katup mitral terbuka; darah dari serambi mengalir cepat ke bilik.","The mitral valve opens; blood rushes from the atrium into the ventricle."],
+ ["Pengisian melambat sambil menunggu denyut berikutnya.","Filling slows while waiting for the next beat."]];
+ const s=x=>x*x*(3-2*x),g=(t,c,w)=>Math.exp(-(((t-c)/w)**2));
+ function at(t){t=((t%0.8)+0.8)%0.8;let k=0;while(t>=T0[k+1])k++;const u=(t-T0[k])/(T0[k+1]-T0[k]);let V,Pl,Pa,Pla;
+  if(k==0){V=108+12*s(u);Pl=6+4*Math.sin(Math.PI*u*0.9);Pa=82-2*u;Pla=6+4*Math.sin(Math.PI*u)}
+  else if(k==1){V=120;Pl=10+70*s(u);Pa=80-1*u;Pla=6+2*Math.sin(Math.PI*u)}
+  else if(k==2){V=120-70*(1-Math.cos(Math.PI*u))/2;Pl=80+40*Math.sin(Math.PI*u*0.9);Pa=Pl-2;Pla=4+8*Math.pow(u,1.5)}
+  else if(k==3){V=50;Pl=92-86*s(u);Pa=90-5*u+3*g(u,0.4,0.18)-5*g(u,0.1,0.07);Pla=12+1*Math.sin(Math.PI*u)}
+  else if(k==4){V=50+50*(1-(1-u)**2);Pl=3+3*(1-u)**2;Pa=86-2*u;Pla=12-7*(1-(1-u)**2)}
+  else{V=100+8*u;Pl=3+3*u;Pa=84-2*u;Pla=5+1*u}
+  const E=0.12*g(t,0.76,0.02)-0.1*g(t,0.095,0.006)+1.0*g(t,0.11,0.008)-0.22*g(t,0.126,0.007)+0.28*g(t,0.33,0.04);
+  return{t,k,u,V,Pl,Pa,Pla,E,mit:k==0||k>=4,aor:k==2}}
+ return{T0,N,D,at}})();
+window.drawWiggers=(svg)=>{const X=t=>50+t/0.8*540,Yp=p=>200-p/130*180,Yv=v=>300-(v-40)/90*80,Ye=e=>352-e*38;let h='';
+ const cols=['#7ea4ff','#ffd43b','#ff6079','#b48dff','#3cd3c5','#5b6b88'];
+ for(let k=0;k<6;k++){h+=`<rect x="${X(CYC.T0[k])}" y="14" width="${X(CYC.T0[k+1])-X(CYC.T0[k])}" height="356" fill="${cols[k]}" opacity=".09"/><text x="${(X(CYC.T0[k])+X(CYC.T0[k+1]))/2}" y="12" text-anchor="middle" font-size="12" font-weight="800" fill="${cols[k]}">${k+1}</text>`}
+ for(const p of [0,40,80,120])h+=`<line x1="50" x2="590" y1="${Yp(p)}" y2="${Yp(p)}" stroke="currentColor" opacity=".08"/><text x="44" y="${Yp(p)+4}" text-anchor="end" font-size="11" fill="currentColor" opacity=".7">${p}</text>`;
+ for(const v of [50,120])h+=`<text x="44" y="${Yv(v)+4}" text-anchor="end" font-size="11" fill="currentColor" opacity=".7">${v}</text>`;
+ const path=(f,y)=>{let d='';for(let i=0;i<=400;i++){const t=i/400*0.7999,c=CYC.at(t);d+=(i?'L':'M')+X(t).toFixed(1)+' '+y(f(c)).toFixed(1)}return d};
+ h+=`<path d="${path(c=>c.Pa,Yp)}" stroke="#ff6079" stroke-width="2.6" fill="none"/><path d="${path(c=>c.Pl,Yp)}" stroke="#7ea4ff" stroke-width="2.6" fill="none"/><path d="${path(c=>c.Pla,Yp)}" stroke="#ffd43b" stroke-width="2.2" fill="none"/>`;
+ h+=`<path d="${path(c=>c.V,Yv)}" stroke="#3cd3c5" stroke-width="2.6" fill="none"/><path d="${path(c=>c.E,Ye)}" stroke="#e6efff" stroke-width="1.8" fill="none"/>`;
+ h+=`<text x="56" y="214" font-size="11" fill="currentColor" opacity=".7">mmHg</text><text x="56" y="232" font-size="11" fill="currentColor" opacity=".7">mL</text><text x="56" y="330" font-size="11" fill="currentColor" opacity=".7">EKG / ECG</text>`;
+ h+=`<line id="wcur" x1="50" x2="50" y1="14" y2="372" stroke="#fff" stroke-width="2"/><circle id="wdot1" r="5" fill="#7ea4ff"/><circle id="wdot2" r="5" fill="#3cd3c5"/>`;
+ svg.innerHTML=h;return t=>{const c=CYC.at(t),x=X(c.t);svg.querySelector('#wcur').setAttribute('x1',x);svg.querySelector('#wcur').setAttribute('x2',x);
+  const a=svg.querySelector('#wdot1'),b=svg.querySelector('#wdot2');a.setAttribute('cx',x);a.setAttribute('cy',Yp(c.Pl));b.setAttribute('cx',x);b.setAttribute('cy',Yv(c.V))}};
+window.drawPV=(svg)=>{const X=v=>40+(v-40)/90*240,Y=p=>230-p/130*210;let d='';for(let i=0;i<=400;i++){const c=CYC.at(i/400*0.7999);d+=(i?'L':'M')+X(c.V).toFixed(1)+' '+Y(c.Pl).toFixed(1)}
+ let h=`<rect x="40" y="20" width="240" height="210" fill="none" stroke="currentColor" opacity=".15"/><path d="${d}Z" fill="#7ea4ff" fill-opacity=".14" stroke="#7ea4ff" stroke-width="2.6"/>`;
+ h+=`<text x="160" y="252" text-anchor="middle" font-size="12" fill="currentColor">Volume (mL)</text><text x="14" y="125" font-size="12" fill="currentColor" transform="rotate(-90 14 125)" text-anchor="middle">P (mmHg)</text>`;
+ for(const v of [50,80,110])h+=`<text x="${X(v)}" y="242" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".7">${v}</text>`;
+ h+=`<text x="${X(50)+6}" y="${Y(98)}" font-size="11" fill="#b48dff" font-weight="700">ESV</text><text x="${X(120)-8}" y="${Y(20)}" text-anchor="end" font-size="11" fill="#3cd3c5" font-weight="700">EDV</text><circle id="pvd" r="7" fill="#fff" stroke="#7ea4ff" stroke-width="3"/>`;
+ svg.innerHTML=h;return t=>{const c=CYC.at(t),p=svg.querySelector('#pvd');p.setAttribute('cx',X(c.V));p.setAttribute('cy',Y(c.Pl))}};
+
+window.heartFX=(P,H,U)=>{const T=P.THREE;const u=Object.assign({uP:{value:0},uF:{value:-9},uQ:{value:0},uI:{value:0}},U);
+ const m=new T.ShaderMaterial({uniforms:u,transparent:true,depthWrite:false,blending:T.AdditiveBlending,
+  vertexShader:`uniform float uS;uniform float uA;varying vec3 vp;void main(){vec3 transformed=position;${H.BEAT}vp=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(transformed*1.012,1.0);}`,
+  fragmentShader:`uniform float uP;uniform float uF;uniform float uQ;uniform float uI;varying vec3 vp;void main(){float atr=smoothstep(0.38,0.8,vp.y)*uP;float band=exp(-pow((vp.y-uF)/0.22,2.0))*smoothstep(0.55,0.3,vp.y)*uQ;
+   float isch=uI*smoothstep(0.0,0.35,vp.z)*smoothstep(0.1,-0.5,vp.y)*smoothstep(-0.55,0.1,vp.x);vec3 c=vec3(1.0,0.82,0.25)*(atr+band)+vec3(0.35,0.25,1.0)*isch;gl_FragColor=vec4(c,clamp(atr+band+isch,0.0,1.0)*0.85);}`});
+ H.body.add(new T.Mesh(H.g,m));return u};
+
+window.L2=o=>o[LANG]||o.id;
+window.inst=(T,geo,mat,n)=>{const m=new T.InstancedMesh(geo,mat,n);m.instanceMatrix.setUsage(T.DynamicDrawUsage);return m};
+window.pts=(T,n,col,size,add)=>{const p=new Float32Array(n*3);const o=new T.Points(new T.BufferGeometry().setAttribute('position',new T.BufferAttribute(p,3)),new T.PointsMaterial({color:col,size:size||0.05,transparent:true,depthWrite:false,blending:add===false?T.NormalBlending:T.AdditiveBlending}));o.userData.p=p;return o};
+// tabung dengan jari-jari variabel & warna per segmen (untuk embriologi)
+window.varTube=(T,N,R)=>{const g=new T.BufferGeometry();const pos=new Float32Array((N+1)*(R+1)*3),col=new Float32Array((N+1)*(R+1)*3),idx=[];
+ for(let i=0;i<N;i++)for(let j=0;j<R;j++){const a=i*(R+1)+j,b=(i+1)*(R+1)+j;idx.push(a,b,a+1,b,b+1,a+1)}
+ g.setIndex(idx);g.setAttribute('position',new T.BufferAttribute(pos,3));g.setAttribute('color',new T.BufferAttribute(col,3));
+ g.upd=(curve,rf,cf)=>{const fr=curve.computeFrenetFrames(N,false),P=new T.Vector3(),c=new T.Color();for(let i=0;i<=N;i++){const s=i/N;curve.getPointAt(s,P);const r=rf(s);cf(s,c);const n=fr.normals[i],bn=fr.binormals[i];
+  for(let j=0;j<=R;j++){const a=j/R*Math.PI*2,cs=Math.cos(a),sn=Math.sin(a);const k=(i*(R+1)+j)*3;pos[k]=P.x+r*(cs*n.x+sn*bn.x);pos[k+1]=P.y+r*(cs*n.y+sn*bn.y);pos[k+2]=P.z+r*(cs*n.z+sn*bn.z);col[k]=c.r;col[k+1]=c.g;col[k+2]=c.b}}
+  g.attributes.position.needsUpdate=true;g.attributes.color.needsUpdate=true;g.computeVertexNormals()};return g};
+// parser path SVG sederhana (M L C Z) -> THREE.Shape, koordinat diskalakan
+window.svgShape=(T,d,sx,sy,ox,oy,asPath)=>{const sh=asPath?new T.Path():new T.Shape();const tk=d.match(/[MLCZ]|-?[\d.]+/g);let i=0,cmd='';const X=v=>(v-ox)*sx,Y=v=>-(v-oy)*sy;
+ while(i<tk.length){if(/[MLCZ]/.test(tk[i]))cmd=tk[i++];if(cmd==='M'){sh.moveTo(X(+tk[i]),Y(+tk[i+1]));i+=2;cmd='L'}else if(cmd==='L'){sh.lineTo(X(+tk[i]),Y(+tk[i+1]));i+=2}else if(cmd==='C'){sh.bezierCurveTo(X(+tk[i]),Y(+tk[i+1]),X(+tk[i+2]),Y(+tk[i+3]),X(+tk[i+4]),Y(+tk[i+5]));i+=6}else if(cmd==='Z'){i++}}return sh};
+
+window.buildSlab=(P,opt)=>{const T=P.THREE;const G=new T.Group();P.root.add(G);const k=0.0105,ox=205,oy=220,map=(x,y,z)=>[(x-ox)*k,-(y-oy)*k,z||0];
+ const OUT="M205 78 C120 66 58 118 60 200 C62 285 140 352 218 404 C292 346 350 278 348 192 C346 112 288 70 205 78 Z";
+ const CH=opt.ch||{RA:"M84 194 C78 136 112 104 190 104 L194 198 Z",RV:"M84 218 L194 218 L204 366 C150 334 92 284 84 218 Z",LA:"M220 104 C292 104 326 134 326 194 L222 198 Z",LV:"M224 218 L318 218 C314 282 270 334 220 374 Z"};
+ const sh=svgShape(T,OUT,k,k,ox,oy);for(const c in CH)sh.holes.push(svgShape(T,CH[c],k,k,ox,oy,true));
+ const myo=new T.Mesh(new T.ExtrudeGeometry(sh,{depth:0.42,bevelEnabled:true,bevelThickness:0.08,bevelSize:0.06,bevelSegments:4,curveSegments:40}),new T.MeshPhysicalMaterial({color:0x9b2731,roughness:.5,clearcoat:.5,clearcoatRoughness:.35}));myo.position.z=-0.21;G.add(myo);
+ const back=new T.Mesh(new T.ExtrudeGeometry(svgShape(T,OUT,k,k,ox,oy),{depth:0.12,bevelEnabled:false,curveSegments:40}),new T.MeshPhysicalMaterial({color:0x7d1a23,roughness:.6}));back.position.z=-0.33;G.add(back);
+ const fl={};const cols={RA:0x3d5cb8,RV:0x3552a8,LA:0xb3263a,LV:0xa51f33,HOLE:0x0c1020};for(const c in CH){const m=new T.Mesh(new T.ShapeGeometry(svgShape(T,CH[c],k,k,ox,oy),40),new T.MeshPhysicalMaterial({color:cols[c],roughness:.35,clearcoat:.8,emissive:cols[c],emissiveIntensity:.08}));m.position.z=-0.2;G.add(m);fl[c]=m}
+ const vm=new T.MeshPhysicalMaterial({color:0x4258b0,roughness:.35,clearcoat:.6}),am=new T.MeshPhysicalMaterial({color:0xc23a45,roughness:.3,clearcoat:.8});
+ G.add(tube(T,[map(118,40,0),map(118,0,0),map(118,-60,0)],0.13,vm));G.add(tube(T,[map(118,330,-0.1),map(118,380,-0.1),map(118,440,-0.1)],0.15,vm));
+ G.add(tube(T,[map(240,110,0),map(250,40,0),map(300,-10,-0.2),map(345,40,-0.5)],0.16,am));G.add(tube(T,[map(175,110,0.15),map(165,50,0.2),map(120,10,0.3)],0.14,new T.MeshPhysicalMaterial({color:0x5d6fb8,roughness:.35,clearcoat:.6})));
+ const lea=new T.MeshPhysicalMaterial({color:0xf3e6d6,roughness:.5,side:T.DoubleSide});const vl={};
+ for(const [n,x0,x1,y] of [["tri",92,190,208],["mit",226,316,208]]){const g=new T.Group();for(const s of [0,1]){const L=new T.Mesh(new T.PlaneGeometry(Math.abs(x1-x0)*k*0.5,0.34),lea);L.position.set(((s?x1:x0)-ox)*k+(s?-1:1)*Math.abs(x1-x0)*k*0.25,-(y-oy)*k-0.17,0.02);L.userData.s=s;g.add(L)}G.add(g);vl[n]=g}
+ return{G,fl,vl,map,k}};
+window.flowAlong=(T,G,paths,n,col,size)=>{const P=pts(T,n,col,size||0.06);G.add(P);const C=paths.map(p=>new T.CatmullRomCurve3(p.map(q=>new T.Vector3(...q))));const sd=Array.from({length:n},(_,i)=>[i%C.length,Math.random(),(Math.random()-0.5)*0.12,(Math.random()-0.5)*0.12]);const v=new T.Vector3();
+ return{P,step:(t,sp,mask)=>{const a=P.userData.p;sd.forEach((s,i)=>{const ok=!mask||mask(s[0]);const f=(((s[1]+t*(sp||0.25))%1)+1)%1;C[s[0]].getPointAt(Math.min(f,0.998),v);a[i*3]=ok?v.x+s[2]:999;a[i*3+1]=v.y+s[3];a[i*3+2]=v.z+0.05});P.geometry.attributes.position.needsUpdate=true}}};
+
+window.heartVF=(P,H,U)=>{const T=P.THREE;const u=Object.assign({uV:{value:0},uT:{value:0},uW:{value:0},uI:{value:0},uR:{value:0}},U);
+ const m=new T.ShaderMaterial({uniforms:u,transparent:true,depthWrite:false,blending:T.AdditiveBlending,
+  vertexShader:`uniform float uS;uniform float uA;varying vec3 vp;void main(){vec3 transformed=position;${H.BEAT}vp=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(transformed*1.012,1.0);}`,
+  fragmentShader:`uniform float uV;uniform float uT;uniform float uW;uniform float uI;uniform float uR;varying vec3 vp;void main(){float n=sin(vp.x*9.0+uT*13.0)*sin(vp.y*11.0-uT*9.0)*sin(vp.z*7.0+uT*17.0);float vf=uV*smoothstep(0.5,-0.2,vp.y)*max(0.0,n)*1.6;
+  float isch=uI*smoothstep(0.0,0.35,vp.z)*smoothstep(0.1,-0.5,vp.y)*smoothstep(-0.55,0.1,vp.x);float re=uR*exp(-pow(length(vp.xz-vec2(-0.15,0.15))/0.18,2.0))*smoothstep(0.7,0.3,vp.y)*smoothstep(0.0,0.4,vp.y);
+  vec3 c=vec3(1.0,0.82,0.25)*vf+vec3(1.0)*uW+vec3(0.35,0.25,1.0)*isch+vec3(1.0,0.55,0.15)*re;gl_FragColor=vec4(c,clamp(vf+uW+isch+re,0.0,1.0)*0.9);}`});
+ H.body.add(new T.Mesh(H.g,m));return u};
+</script><script>(()=>{const el=document.getElementById('v-cell');const rd=el.querySelector('.read');
+V3(el,P=>{const T=P.THREE;const G=new T.Group();P.root.add(G);
+ const sq=(g,ax,n)=>{const p=g.attributes.position;for(let i=0;i<p.count;i++){const v=[p.getX(i),p.getY(i),p.getZ(i)].map(x=>Math.sign(x)*Math.pow(Math.abs(x),2/n));p.setXYZ(i,v[0]*ax[0],v[1]*ax[1],v[2]*ax[2])}g.computeVertexNormals();return g};
+ const mem=new T.Mesh(sq(new T.SphereGeometry(1,96,64),[2.4,0.62,0.78],6),new T.MeshPhysicalMaterial({color:0xff9aa8,roughness:.2,clearcoat:1,transparent:true,opacity:.22,side:T.DoubleSide,depthWrite:false}));G.add(mem);
+ const cv=document.createElement('canvas');cv.width=256;cv.height=8;const cx=cv.getContext('2d');for(let i=0;i<256;i++){const f=(i%64)/64;cx.fillStyle=f<0.04||f>0.96?'#f1f3ff':f>0.3&&f<0.7?'#b3243a':'#e67a86';cx.fillRect(i,0,1,8)}
+ const tex=new T.CanvasTexture(cv);tex.wrapS=tex.wrapT=T.RepeatWrapping;tex.repeat.set(1,9);tex.encoding=T.sRGBEncoding;
+ const fib=new T.MeshPhysicalMaterial({map:tex,roughness:.45,clearcoat:.4});const fibs=[];
+ for(let i=0;i<5;i++)for(let j=0;j<4;j++){const y=-0.36+i*0.18,z=-0.45+j*0.3;if(Math.hypot(y/0.62,z/0.78)>0.85)continue;const m=new T.Mesh(new T.CylinderGeometry(0.065,0.065,4.2,16),fib);m.rotation.z=Math.PI/2;m.position.set(0,y,z);G.add(m);fibs.push(m)}
+ const mito=inst(T,new T.SphereGeometry(1,16,10),new T.MeshPhysicalMaterial({color:0xd9822b,roughness:.5,clearcoat:.3}),60);const M=new T.Matrix4(),Q=new T.Quaternion(),V=new T.Vector3(),S=new T.Vector3();
+ for(let i=0;i<60;i++){M.compose(V.set(-1.9+Math.random()*3.8,-0.42+Math.floor(Math.random()*5)*0.18+0.09,-0.5+Math.random()),Q.identity(),S.set(0.16,0.045,0.06));mito.setMatrixAt(i,M)}G.add(mito);
+ const nuc=new T.Mesh(new T.SphereGeometry(1,40,28),new T.MeshPhysicalMaterial({color:0x6b5bd2,roughness:.3,clearcoat:.8,transparent:true,opacity:.9}));nuc.scale.set(0.42,0.2,0.24);nuc.position.set(0.2,0.05,0.05);G.add(nuc);
+ const disc=new T.MeshPhysicalMaterial({color:0x9fd8ff,roughness:.2,metalness:.2,clearcoat:1,emissive:0x1d4f80,emissiveIntensity:.4});for(const s of [-1,1]){const d=new T.Mesh(new T.BoxGeometry(0.06,1.15,1.45,1,8,8),disc);const p=d.geometry.attributes.position;for(let i=0;i<p.count;i++)p.setX(i,p.getX(i)+0.06*Math.sign(Math.sin(p.getY(i)*9+p.getZ(i)*5)));d.geometry.computeVertexNormals();d.position.x=s*2.42;G.add(d)}
+ const nb=new T.MeshPhysicalMaterial({color:0xc94f5c,roughness:.45,transparent:true,opacity:.35});for(const [x,y,r] of [[-3.6,0,0],[3.6,0.4,0.35],[3.5,-0.5,-0.35]]){const m=new T.Mesh(sq(new T.SphereGeometry(1,48,32),[1.2,0.55,0.7],6),nb);m.position.set(x,y,0);m.rotation.z=r;G.add(m)}
+ const ca=pts(T,200,0xffe066,0.05);G.add(ca);const cs=Array.from({length:200},()=>[(Math.random()-0.5)*4.4,(Math.random()-0.5)*1.0,(Math.random()-0.5)*1.3]);
+ P.pin(1,[1.4,0.55,0.4]);P.pin(2,[-1.0,0.0,0.32]);P.pin(3,[0.9,-0.3,0.45]);P.pin(4,[0.2,0.2,0.25]);P.pin(5,[2.42,0.4,0.6]);
+ ctl(el,[["Kontraksi","Contraction"]],()=>{});
+ return{update:(t)=>{const ph=(t%1);const c=ph<0.35?Math.sin(ph/0.35*Math.PI):0;G.scale.x=1-0.1*c;tex.offset.x=0;const a=ca.userData.p;cs.forEach((p,i)=>{a[i*3]=p[0];a[i*3+1]=p[1];a[i*3+2]=p[2]});ca.geometry.attributes.position.needsUpdate=true;ca.material.opacity=0.9*c;
+  const L=LANG==='en';rd.innerHTML=`${c>0.05?(L?'Systole':'Sistol'):(L?'Diastole':'Diastol')}<small>${L?'Ca²⁺ flash triggers contraction':'kilatan Ca²⁺ memicu kontraksi'}</small>`}}},{cam:[0,0.8,6.4],rx:0.25,ry:-0.4,spin:0.07,t4d:{P:4,speed:1,fmt:t=>(LANG==='en'?'beat ':'denyut ')+(Math.floor(t)+1)}})})()</script></body></html>
