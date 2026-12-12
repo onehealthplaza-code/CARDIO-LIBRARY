@@ -29,8 +29,11 @@ def build(root):
             continue
         en = re.search(r'</h1>\s*<p class="en">(.*?)</p>', src, re.S)
         lede = re.search(r'<p class="lede">(.*?)</p>', src, re.S)
-        out.append({'code': code, 'file': f'konten/{p.name}', 'title': text(h1.group(1)),
-                    'en': text(en.group(1)) if en else '', 'desc': text(lede.group(1)) if lede else ''})
+        page = {'code': code, 'file': f'konten/{p.name}', 'title': text(h1.group(1)),
+                'en': text(en.group(1)) if en else '', 'desc': text(lede.group(1)) if lede else ''}
+        if (p.parent / 'cover' / f'{code}.webp').is_file():  # made by scripts/build_covers.js
+            page['cover'] = f'konten/cover/{code}.webp'
+        out.append(page)
     if bad:
         sys.exit('\n'.join(bad))
     return json.dumps(out, ensure_ascii=False, indent=1) + '\n'

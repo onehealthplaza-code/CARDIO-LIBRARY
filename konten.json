@@ -4,279 +4,319 @@
   "file": "konten/AN-0001.html",
   "title": "Mengenal Serambi Kanan: Anatomi Jantung untuk Semua",
   "en": "Meet the Right Atrium: Heart Anatomy for Everyone",
-  "desc": "Serambi kanan adalah “ruang penerima” darah dari seluruh tubuh, sekaligus rumah bagi nodus SA, pacu alami jantung. Jelajahi irisan 3D jantung bergaya atlas untuk menemukan bagian-bagian pentingnya."
+  "desc": "Serambi kanan adalah “ruang penerima” darah dari seluruh tubuh, sekaligus rumah bagi nodus SA, pacu alami jantung. Jelajahi irisan 3D jantung bergaya atlas untuk menemukan bagian-bagian pentingnya.",
+  "cover": "konten/cover/AN-0001.webp"
  },
  {
   "code": "AN-0057",
   "file": "konten/AN-0057.html",
   "title": "Mengenal Bilik Kiri: Anatomi Jantung untuk Semua",
   "en": "Meet the Left Ventricle: Heart Anatomy for Everyone",
-  "desc": "Bilik kiri adalah ruang pompa terkuat jantung. Dindingnya tebal, bentuknya seperti kerucut, dan setiap denyut ia mendorong darah ke seluruh tubuh. Buka penampang 3D-nya dan bandingkan bilik kiri yang sehat, menebal, dan melebar."
+  "desc": "Bilik kiri adalah ruang pompa terkuat jantung. Dindingnya tebal, bentuknya seperti kerucut, dan setiap denyut ia mendorong darah ke seluruh tubuh. Buka penampang 3D-nya dan bandingkan bilik kiri yang sehat, menebal, dan melebar.",
+  "cover": "konten/cover/AN-0057.webp"
  },
  {
   "code": "AR-0001",
   "file": "konten/AR-0001.html",
   "title": "Kenali Fibrilasi Atrium: Gejala, Penyebab, dan Kapan ke Dokter",
   "en": "Know Atrial Fibrillation: Symptoms, Causes, and When to See a Doctor",
-  "desc": "Fibrilasi atrium (FA) adalah gangguan irama jantung yang paling sering ditemukan. Serambi bergetar kacau sehingga detak jantung tidak teratur, dan risiko stroke meningkat. Bandingkan peta listrik 3D irama normal dan FA, lalu latih meraba nadi sendiri."
+  "desc": "Fibrilasi atrium (FA) adalah gangguan irama jantung yang paling sering ditemukan. Serambi bergetar kacau sehingga detak jantung tidak teratur, dan risiko stroke meningkat. Bandingkan peta listrik 3D irama normal dan FA, lalu latih meraba nadi sendiri.",
+  "cover": "konten/cover/AR-0001.webp"
  },
  {
   "code": "AR-0049",
   "file": "konten/AR-0049.html",
   "title": "Kenali Takikardia Supraventrikular (SVT): Gejala, Penyebab, dan Kapan ke Dokter",
   "en": "Know Supraventricular Tachycardia: Symptoms, Causes, and When to See a Doctor",
-  "desc": "SVT adalah denyut jantung sangat cepat dan teratur yang mulai dan berhenti tiba-tiba, sering karena sinyal listrik “berputar” di dekat nodus AV. Umumnya tidak mengancam nyawa dan sering bisa disembuhkan. Lihat sirkuit re-entri dalam jantung 3D transparan."
+  "desc": "SVT adalah denyut jantung sangat cepat dan teratur yang mulai dan berhenti tiba-tiba, sering karena sinyal listrik “berputar” di dekat nodus AV. Umumnya tidak mengancam nyawa dan sering bisa disembuhkan. Lihat sirkuit re-entri dalam jantung 3D transparan.",
+  "cover": "konten/cover/AR-0049.webp"
  },
  {
   "code": "CAD-0002",
   "file": "konten/CAD-0002.html",
   "title": "Angina: Tanda Bahaya yang Tidak Boleh Diabaikan",
   "en": "Stable Angina: Warning Signs You Should Never Ignore",
-  "desc": "Angina adalah nyeri atau rasa tidak nyaman di dada karena otot jantung kekurangan aliran darah, biasanya akibat penyempitan arteri koroner. Lihat di jantung 3D bagaimana wilayah otot kekurangan oksigen saat beraktivitas, dan kenali kapan nyeri dada berarti darurat."
+  "desc": "Angina adalah nyeri atau rasa tidak nyaman di dada karena otot jantung kekurangan aliran darah, biasanya akibat penyempitan arteri koroner. Lihat di jantung 3D bagaimana wilayah otot kekurangan oksigen saat beraktivitas, dan kenali kapan nyeri dada berarti darurat.",
+  "cover": "konten/cover/CAD-0002.webp"
  },
  {
   "code": "CAD-0458",
   "file": "konten/CAD-0458.html",
   "title": "Kenali Henti Jantung Mendadak: Gejala, Penyebab, dan Kapan ke Dokter",
   "en": "Know Sudden Cardiac Arrest: Symptoms, Causes, and When to See a Doctor",
-  "desc": "Henti jantung mendadak terjadi ketika listrik jantung kacau (fibrilasi ventrikel) sehingga jantung berhenti memompa. Tanpa RJP dan kejut listrik dalam beberapa menit, korban meninggal. Saksikan urutan 4D: irama normal, fibrilasi ventrikel, kejut AED, hingga sirkulasi kembali."
+  "desc": "Henti jantung mendadak terjadi ketika listrik jantung kacau (fibrilasi ventrikel) sehingga jantung berhenti memompa. Tanpa RJP dan kejut listrik dalam beberapa menit, korban meninggal. Saksikan urutan 4D: irama normal, fibrilasi ventrikel, kejut AED, hingga sirkulasi kembali.",
+  "cover": "konten/cover/CAD-0458.webp"
  },
  {
   "code": "CHD-0001",
   "file": "konten/CHD-0001.html",
   "title": "Kenali Defek Septum Atrium (ASD): Gejala, Penyebab, dan Kapan ke Dokter",
   "en": "Know Atrial Septal Defect: Symptoms, Causes, and When to See a Doctor",
-  "desc": "Defek septum atrium (ASD) adalah lubang pada sekat antara dua serambi yang ada sejak lahir. Darah mengalir dari serambi kiri ke kanan sehingga jantung kanan dan paru bekerja ekstra. Banyak ASD baru ketahuan saat dewasa. Lihat aliran pirau dalam irisan 3D."
+  "desc": "Defek septum atrium (ASD) adalah lubang pada sekat antara dua serambi yang ada sejak lahir. Darah mengalir dari serambi kiri ke kanan sehingga jantung kanan dan paru bekerja ekstra. Banyak ASD baru ketahuan saat dewasa. Lihat aliran pirau dalam irisan 3D.",
+  "cover": "konten/cover/CHD-0001.webp"
  },
  {
   "code": "CM-0025",
   "file": "konten/CM-0025.html",
   "title": "Kenali Kardiomiopati Hipertrofik: Gejala, Penyebab, dan Kapan ke Dokter",
   "en": "Know Hypertrophic Cardiomyopathy: Symptoms, Causes, and When to See a Doctor",
-  "desc": "Kardiomiopati hipertrofik (HCM) adalah penebalan otot jantung yang umumnya diturunkan secara genetik. Pada sebagian pasien, sekat yang tebal menghalangi jalan keluar darah dari bilik kiri. Bandingkan jantung normal dan HCM obstruktif dalam irisan 3D."
+  "desc": "Kardiomiopati hipertrofik (HCM) adalah penebalan otot jantung yang umumnya diturunkan secara genetik. Pada sebagian pasien, sekat yang tebal menghalangi jalan keluar darah dari bilik kiri. Bandingkan jantung normal dan HCM obstruktif dalam irisan 3D.",
+  "cover": "konten/cover/CM-0025.webp"
  },
  {
   "code": "CS-0001",
   "file": "konten/CS-0001.html",
   "title": "Persiapan dan Pemulihan Operasi Bypass Koroner (CABG)",
   "en": "Preparing for and Recovering from Coronary Artery Bypass Grafting (CABG)",
-  "desc": "Operasi bypass membuat “jalan memutar” bagi darah melewati arteri koroner yang tersumbat, menggunakan pembuluh dari dada, lengan, atau tungkai Anda sendiri. Lihat cangkok dipasang dan aliran pulih dalam 4D, lalu pahami persiapan serta pemulihannya."
+  "desc": "Operasi bypass membuat “jalan memutar” bagi darah melewati arteri koroner yang tersumbat, menggunakan pembuluh dari dada, lengan, atau tungkai Anda sendiri. Lihat cangkok dipasang dan aliran pulih dalam 4D, lalu pahami persiapan serta pemulihannya.",
+  "cover": "konten/cover/CS-0001.webp"
  },
  {
   "code": "DX-0001",
   "file": "konten/DX-0001.html",
   "title": "Menjalani Pemeriksaan EKG: Yang Perlu Diketahui Pasien",
   "en": "Undergoing Electrocardiography (ECG): What Patients Should Know",
-  "desc": "Elektrokardiografi (EKG) merekam aktivitas listrik jantung. Pemeriksaannya cepat, tidak nyeri, dan tidak memasukkan listrik ke tubuh. Lihat gelombang listrik menyala di jantung 3D bersamaan dengan garis EKG yang terbentuk."
+  "desc": "Elektrokardiografi (EKG) merekam aktivitas listrik jantung. Pemeriksaannya cepat, tidak nyeri, dan tidak memasukkan listrik ke tubuh. Lihat gelombang listrik menyala di jantung 3D bersamaan dengan garis EKG yang terbentuk.",
+  "cover": "konten/cover/DX-0001.webp"
  },
  {
   "code": "EM-0001",
   "file": "konten/EM-0001.html",
   "title": "Memahami Embriologi Jantung dengan Bahasa Sederhana",
   "en": "Understanding Cardiac Embryology in Plain Language",
-  "desc": "Jantung adalah organ pertama yang berfungsi pada embrio. Berawal dari tabung lurus sederhana, ia berdenyut sekitar hari ke-22, melipat membentuk huruf S, lalu bersekat menjadi empat ruang. Saksikan perjalanan ini dalam animasi 4D dari hari ke-20 sampai ke-50."
+  "desc": "Jantung adalah organ pertama yang berfungsi pada embrio. Berawal dari tabung lurus sederhana, ia berdenyut sekitar hari ke-22, melipat membentuk huruf S, lalu bersekat menjadi empat ruang. Saksikan perjalanan ini dalam animasi 4D dari hari ke-20 sampai ke-50.",
+  "cover": "konten/cover/EM-0001.webp"
  },
  {
   "code": "EM2-0003",
   "file": "konten/EM2-0003.html",
   "title": "Resusitasi Jantung Paru (RJP): Pertanyaan yang Sering Diajukan",
   "en": "Basic Life Support (CPR): Frequently Asked Patient Questions",
-  "desc": "Henti jantung bisa terjadi pada siapa saja, kapan saja, dan sebagian besar terjadi di luar rumah sakit. Orang awam yang segera menelepon bantuan, melakukan RJP, dan memakai AED dapat menjadi penentu hidup atau mati. Latih ritmenya bersama jantung 3D dan metronom."
+  "desc": "Henti jantung bisa terjadi pada siapa saja, kapan saja, dan sebagian besar terjadi di luar rumah sakit. Orang awam yang segera menelepon bantuan, melakukan RJP, dan memakai AED dapat menjadi penentu hidup atau mati. Latih ritmenya bersama jantung 3D dan metronom.",
+  "cover": "konten/cover/EM2-0003.webp"
  },
  {
   "code": "EP-0019",
   "file": "konten/EP-0019.html",
   "title": "Menjalani Ablasi Kateter Radiofrekuensi: Yang Perlu Diketahui Pasien",
   "en": "Undergoing Radiofrequency Catheter Ablation: What Patients Should Know",
-  "desc": "Ablasi kateter mengobati gangguan irama jantung dengan membuat bekas luka kecil yang sangat terarah untuk memutus jalur listrik yang salah. Lihat peta listrik 3D serambi kiri, mirip yang dipakai di laboratorium elektrofisiologi modern."
+  "desc": "Ablasi kateter mengobati gangguan irama jantung dengan membuat bekas luka kecil yang sangat terarah untuk memutus jalur listrik yang salah. Lihat peta listrik 3D serambi kiri, mirip yang dipakai di laboratorium elektrofisiologi modern.",
+  "cover": "konten/cover/EP-0019.webp"
  },
  {
   "code": "EP-0075",
   "file": "konten/EP-0075.html",
   "title": "Menjalani Pemasangan Alat Pacu Jantung Permanen: Yang Perlu Diketahui Pasien",
   "en": "Undergoing Permanent Pacemaker Implantation: What Patients Should Know",
-  "desc": "Alat pacu jantung adalah perangkat kecil yang dipasang di bawah kulit dada untuk mencegah denyut terlalu lambat. Kabelnya (lead) masuk lewat vena ke jantung dan memberi impuls listrik saat dibutuhkan. Lihat alat, lead, dan lonjakan pacu pada EKG dalam 3D."
+  "desc": "Alat pacu jantung adalah perangkat kecil yang dipasang di bawah kulit dada untuk mencegah denyut terlalu lambat. Kabelnya (lead) masuk lewat vena ke jantung dan memberi impuls listrik saat dibutuhkan. Lihat alat, lead, dan lonjakan pacu pada EKG dalam 3D.",
+  "cover": "konten/cover/EP-0075.webp"
  },
  {
   "code": "FI-0001",
   "file": "konten/FI-0001.html",
   "title": "Memahami Siklus Jantung dengan Bahasa Sederhana",
   "en": "Understanding the Cardiac Cycle in Plain Language",
-  "desc": "Setiap detak jantung adalah rangkaian peristiwa yang tersusun sangat rapi: serambi berkontraksi, katup menutup dan membuka, bilik memompa, lalu jantung beristirahat sejenak. Lihat jantung 3D berdetak bersamaan dengan grafik tekanan, volume, dan EKG secara langsung."
+  "desc": "Setiap detak jantung adalah rangkaian peristiwa yang tersusun sangat rapi: serambi berkontraksi, katup menutup dan membuka, bilik memompa, lalu jantung beristirahat sejenak. Lihat jantung 3D berdetak bersamaan dengan grafik tekanan, volume, dan EKG secara langsung.",
+  "cover": "konten/cover/FI-0001.webp"
  },
  {
   "code": "FI-0019",
   "file": "konten/FI-0019.html",
   "title": "Memahami Potensial Aksi Jantung dengan Bahasa Sederhana",
   "en": "Understanding the Cardiac Action Potential in Plain Language",
-  "desc": "Setiap denyut jantung dimulai dari perubahan listrik sepersekian detik di membran sel otot jantung. Ion natrium, kalsium, dan kalium keluar-masuk melalui kanal protein dengan urutan yang sangat tepat. Lihat kanal-kanal itu bekerja dalam model 4D yang bisa Anda putar dan hentikan di setiap milidetik."
+  "desc": "Setiap denyut jantung dimulai dari perubahan listrik sepersekian detik di membran sel otot jantung. Ion natrium, kalsium, dan kalium keluar-masuk melalui kanal protein dengan urutan yang sangat tepat. Lihat kanal-kanal itu bekerja dalam model 4D yang bisa Anda putar dan hentikan di setiap milidetik.",
+  "cover": "konten/cover/FI-0019.webp"
  },
  {
   "code": "FR-0003",
   "file": "konten/FR-0003.html",
   "title": "Dislipidemia: 10 Langkah Praktis Melindungi Jantung",
   "en": "Dyslipidemia: 10 Practical Steps to Protect Your Heart",
-  "desc": "Dislipidemia berarti kadar lemak darah tidak normal: LDL atau trigliserida terlalu tinggi, atau HDL terlalu rendah. Hampir tidak pernah bergejala, jadi satu-satunya cara mengetahuinya adalah pemeriksaan darah. Lihat di model 3D bagaimana partikel LDL tertahan di dinding arteri."
+  "desc": "Dislipidemia berarti kadar lemak darah tidak normal: LDL atau trigliserida terlalu tinggi, atau HDL terlalu rendah. Hampir tidak pernah bergejala, jadi satu-satunya cara mengetahuinya adalah pemeriksaan darah. Lihat di model 3D bagaimana partikel LDL tertahan di dinding arteri.",
+  "cover": "konten/cover/FR-0003.webp"
  },
  {
   "code": "FR-0019",
   "file": "konten/FR-0019.html",
   "title": "Kampanye Jantung Sehat: Diabetes dan Jantung",
   "en": "Healthy Heart Campaign: Diabetes and the Heart",
-  "desc": "Gula darah yang tinggi dalam jangka panjang “melapisi” protein di dinding pembuluh darah, membuatnya kaku dan meradang. Diabetes sekitar menggandakan risiko penyakit jantung koroner dan stroke. Lihat prosesnya dalam 3D, lalu kenali langkah perlindungannya."
+  "desc": "Gula darah yang tinggi dalam jangka panjang “melapisi” protein di dinding pembuluh darah, membuatnya kaku dan meradang. Diabetes sekitar menggandakan risiko penyakit jantung koroner dan stroke. Lihat prosesnya dalam 3D, lalu kenali langkah perlindungannya.",
+  "cover": "konten/cover/FR-0019.webp"
  },
  {
   "code": "FR-0052",
   "file": "konten/FR-0052.html",
   "title": "Kampanye Jantung Sehat: Rokok dan Rokok Elektrik",
   "en": "Healthy Heart Campaign: Smoking and E-Cigarettes",
-  "desc": "Asap rokok merusak lapisan dalam pembuluh darah dalam hitungan menit, membuat darah lebih mudah menggumpal, dan mempercepat aterosklerosis. Rokok elektrik bukan pilihan aman. Kabar baiknya, manfaat berhenti merokok dimulai hampir seketika. Lihat perubahannya di model 3D."
+  "desc": "Asap rokok merusak lapisan dalam pembuluh darah dalam hitungan menit, membuat darah lebih mudah menggumpal, dan mempercepat aterosklerosis. Rokok elektrik bukan pilihan aman. Kabar baiknya, manfaat berhenti merokok dimulai hampir seketika. Lihat perubahannya di model 3D.",
+  "cover": "konten/cover/FR-0052.webp"
  },
  {
   "code": "GE-0001",
   "file": "konten/GE-0001.html",
   "title": "Memahami Genetika Penyakit Jantung dengan Bahasa Sederhana",
   "en": "Understanding the Genetics of Heart Disease in Plain Language",
-  "desc": "Sebagian penyakit jantung diturunkan dalam keluarga melalui perubahan kecil pada DNA. Mengetahuinya sejak dini bisa menyelamatkan nyawa, bukan hanya pasien tetapi juga keluarganya. Jelajahi heliks DNA 3D dan lihat bagaimana varian genetik diwariskan."
+  "desc": "Sebagian penyakit jantung diturunkan dalam keluarga melalui perubahan kecil pada DNA. Mengetahuinya sejak dini bisa menyelamatkan nyawa, bukan hanya pasien tetapi juga keluarganya. Jelajahi heliks DNA 3D dan lihat bagaimana varian genetik diwariskan.",
+  "cover": "konten/cover/GE-0001.webp"
  },
  {
   "code": "HF-0003",
   "file": "konten/HF-0003.html",
   "title": "Hidup Sehat dengan Gagal Jantung (Fraksi Ejeksi Menurun): Panduan Pasien dan Keluarga",
   "en": "Living Well with Heart Failure with Reduced Ejection Fraction: A Guide for Patients and Families",
-  "desc": "Gagal jantung bukan berarti jantung berhenti, melainkan pompanya melemah. Dengan obat yang tepat dan kebiasaan harian yang disiplin, banyak pasien hidup lebih lama, lebih jarang dirawat, dan lebih nyaman. Bandingkan bilik kiri normal dan yang melebar dalam 3D."
+  "desc": "Gagal jantung bukan berarti jantung berhenti, melainkan pompanya melemah. Dengan obat yang tepat dan kebiasaan harian yang disiplin, banyak pasien hidup lebih lama, lebih jarang dirawat, dan lebih nyaman. Bandingkan bilik kiri normal dan yang melebar dalam 3D.",
+  "cover": "konten/cover/HF-0003.webp"
  },
  {
   "code": "HS-0001",
   "file": "konten/HS-0001.html",
   "title": "Memahami Kardiomiosit dengan Bahasa Sederhana",
   "en": "Understanding the Cardiomyocyte in Plain Language",
-  "desc": "Kardiomiosit adalah sel otot jantung: kecil, berbentuk bata bercabang, penuh mitokondria, dan terhubung erat dengan tetangganya sehingga miliaran sel berdenyut bersama. Masuki satu sel dalam model 3D dan lihat apa yang membuatnya bekerja tanpa lelah seumur hidup."
+  "desc": "Kardiomiosit adalah sel otot jantung: kecil, berbentuk bata bercabang, penuh mitokondria, dan terhubung erat dengan tetangganya sehingga miliaran sel berdenyut bersama. Masuki satu sel dalam model 3D dan lihat apa yang membuatnya bekerja tanpa lelah seumur hidup.",
+  "cover": "konten/cover/HS-0001.webp"
  },
  {
   "code": "HS-0020",
   "file": "konten/HS-0020.html",
   "title": "Sarkomer dan Protein Kontraktil: Infografis Edukasi Publik",
   "en": "The Sarcomere and Contractile Proteins: A Public Education Infographic",
-  "desc": "Setiap detak jantung berawal dari miliaran “mesin molekuler” bernama sarkomer. Di dalamnya, kepala miosin menarik filamen aktin seperti tim pendayung, dipicu oleh ion kalsium. Masuki dunia nanometer ini lewat model 3D."
+  "desc": "Setiap detak jantung berawal dari miliaran “mesin molekuler” bernama sarkomer. Di dalamnya, kepala miosin menarik filamen aktin seperti tim pendayung, dipicu oleh ion kalsium. Masuki dunia nanometer ini lewat model 3D.",
+  "cover": "konten/cover/HS-0020.webp"
  },
  {
   "code": "HT-0003",
   "file": "konten/HT-0003.html",
   "title": "Mitos dan Fakta tentang Hipertensi",
   "en": "Myths and Facts About Essential Hypertension",
-  "desc": "Hipertensi adalah salah satu faktor risiko terbesar untuk stroke, serangan jantung, gagal jantung, dan penyakit ginjal. Banyak salah paham membuat orang terlambat berobat atau berhenti minum obat. Lihat di model 3D bagaimana tekanan tinggi menebalkan dinding arteri."
+  "desc": "Hipertensi adalah salah satu faktor risiko terbesar untuk stroke, serangan jantung, gagal jantung, dan penyakit ginjal. Banyak salah paham membuat orang terlambat berobat atau berhenti minum obat. Lihat di model 3D bagaimana tekanan tinggi menebalkan dinding arteri.",
+  "cover": "konten/cover/HT-0003.webp"
  },
  {
   "code": "IC-0001",
   "file": "konten/IC-0001.html",
   "title": "Menjalani Intervensi Koroner Perkutan (PCI): Yang Perlu Diketahui Pasien",
   "en": "Undergoing Percutaneous Coronary Intervention (PCI): What Patients Should Know",
-  "desc": "PCI, yang sering disebut “pasang ring”, membuka arteri koroner yang menyempit dari dalam pembuluh darah tanpa membuka dada. Ikuti langkah demi langkah dalam simulasi 3D: kawat pemandu, balon, hingga stent terpasang."
+  "desc": "PCI, yang sering disebut “pasang ring”, membuka arteri koroner yang menyempit dari dalam pembuluh darah tanpa membuka dada. Ikuti langkah demi langkah dalam simulasi 3D: kawat pemandu, balon, hingga stent terpasang.",
+  "cover": "konten/cover/IC-0001.webp"
  },
  {
   "code": "IC-0020",
   "file": "konten/IC-0020.html",
   "title": "Menjalani PCI Primer untuk STEMI: Yang Perlu Diketahui Pasien",
   "en": "Undergoing Primary PCI for STEMI: What Patients Should Know",
-  "desc": "STEMI adalah serangan jantung akibat arteri koroner tersumbat total oleh bekuan. PCI primer membuka sumbatan itu secepat mungkin dengan kawat, balon, dan stent. Setiap menit berarti otot jantung yang diselamatkan. Ikuti langkah-langkahnya dalam simulasi 4D."
+  "desc": "STEMI adalah serangan jantung akibat arteri koroner tersumbat total oleh bekuan. PCI primer membuka sumbatan itu secepat mungkin dengan kawat, balon, dan stent. Setiap menit berarti otot jantung yang diselamatkan. Ikuti langkah-langkahnya dalam simulasi 4D.",
+  "cover": "konten/cover/IC-0020.webp"
  },
  {
   "code": "IM-0019",
   "file": "konten/IM-0019.html",
   "title": "Memahami Makrofag dan Sel Busa dengan Bahasa Sederhana",
   "en": "Understanding Macrophages and Foam Cells in Plain Language",
-  "desc": "Di balik plak arteri ada “perang kecil” sistem imun. Monosit masuk ke dinding pembuluh, berubah menjadi makrofag, menelan kolesterol LDL, lalu menjadi sel busa yang memicu peradangan. Ikuti kisahnya tahap demi tahap dalam animasi 4D."
+  "desc": "Di balik plak arteri ada “perang kecil” sistem imun. Monosit masuk ke dinding pembuluh, berubah menjadi makrofag, menelan kolesterol LDL, lalu menjadi sel busa yang memicu peradangan. Ikuti kisahnya tahap demi tahap dalam animasi 4D.",
+  "cover": "konten/cover/IM-0019.webp"
  },
  {
   "code": "PF-0001",
   "file": "konten/PF-0001.html",
   "title": "Memahami Aterosklerosis dengan Bahasa Sederhana",
   "en": "Understanding Atherosclerosis in Plain Language",
-  "desc": "Aterosklerosis adalah penumpukan plak di dinding arteri yang berlangsung diam-diam selama bertahun-tahun. Inilah akar dari serangan jantung dan sebagian besar stroke, dan kabar baiknya, prosesnya bisa diperlambat. Jelajahi arteri 3D dari sehat hingga plak pecah."
+  "desc": "Aterosklerosis adalah penumpukan plak di dinding arteri yang berlangsung diam-diam selama bertahun-tahun. Inilah akar dari serangan jantung dan sebagian besar stroke, dan kabar baiknya, prosesnya bisa diperlambat. Jelajahi arteri 3D dari sehat hingga plak pecah.",
+  "cover": "konten/cover/PF-0001.webp"
  },
  {
   "code": "PH-0001",
   "file": "konten/PH-0001.html",
   "title": "Minum Aspirin dengan Benar: Panduan Pasien",
   "en": "Taking Aspirin Correctly: A Patient Guide",
-  "desc": "Aspirin dosis rendah adalah salah satu obat jantung yang paling banyak diresepkan, tetapi tidak untuk semua orang. Pahami cara kerjanya pada trombosit lewat model molekul 3D, siapa yang benar-benar membutuhkannya, dan bagaimana meminumnya dengan aman."
+  "desc": "Aspirin dosis rendah adalah salah satu obat jantung yang paling banyak diresepkan, tetapi tidak untuk semua orang. Pahami cara kerjanya pada trombosit lewat model molekul 3D, siapa yang benar-benar membutuhkannya, dan bagaimana meminumnya dengan aman.",
+  "cover": "konten/cover/PH-0001.webp"
  },
  {
   "code": "PH-0017",
   "file": "konten/PH-0017.html",
   "title": "Kenali Obat Anda: Penghambat P2Y12, Manfaat dan Efek Samping",
   "en": "Know Your Medicine: P2Y12 Inhibitors, Benefits and Side Effects",
-  "desc": "Klopidogrel, tikagrelor, dan prasugrel adalah penghambat P2Y12, obat antiplatelet yang biasanya diminum bersama aspirin setelah serangan jantung atau pemasangan stent. Lihat di 3D bagaimana obat menutup “kunci” ADP di permukaan trombosit."
+  "desc": "Klopidogrel, tikagrelor, dan prasugrel adalah penghambat P2Y12, obat antiplatelet yang biasanya diminum bersama aspirin setelah serangan jantung atau pemasangan stent. Lihat di 3D bagaimana obat menutup “kunci” ADP di permukaan trombosit.",
+  "cover": "konten/cover/PH-0017.webp"
  },
  {
   "code": "PS-0001",
   "file": "konten/PS-0001.html",
   "title": "Memahami Stres dan Kesehatan Jantung dengan Bahasa Sederhana",
   "en": "Understanding Stress and Heart Health in Plain Language",
-  "desc": "Stres bukan sekadar perasaan. Ia mengubah denyut jantung, tekanan darah, hormon, dan peradangan, dan dalam jangka panjang berkaitan dengan risiko penyakit jantung. Coba latihan napas 6 kali per menit bersama “bola napas” 3D dan lihat denyut jantung simulasi menjadi lebih tenang."
+  "desc": "Stres bukan sekadar perasaan. Ia mengubah denyut jantung, tekanan darah, hormon, dan peradangan, dan dalam jangka panjang berkaitan dengan risiko penyakit jantung. Coba latihan napas 6 kali per menit bersama “bola napas” 3D dan lihat denyut jantung simulasi menjadi lebih tenang.",
+  "cover": "konten/cover/PS-0001.webp"
  },
  {
   "code": "RH-0001",
   "file": "konten/RH-0001.html",
   "title": "Memahami Rehabilitasi Jantung dengan Bahasa Sederhana",
   "en": "Understanding Cardiac Rehabilitation in Plain Language",
-  "desc": "Rehabilitasi jantung adalah program pemulihan terstruktur yang diawasi tim kesehatan: latihan fisik, edukasi, dan dukungan psikologis. Program ini terbukti menurunkan kematian kardiovaskular dan rawat inap. Lihat jantung 3D menyesuaikan denyutnya dengan intensitas latihan."
+  "desc": "Rehabilitasi jantung adalah program pemulihan terstruktur yang diawasi tim kesehatan: latihan fisik, edukasi, dan dukungan psikologis. Program ini terbukti menurunkan kematian kardiovaskular dan rawat inap. Lihat jantung 3D menyesuaikan denyutnya dengan intensitas latihan.",
+  "cover": "konten/cover/RH-0001.webp"
  },
  {
   "code": "RS-0012",
   "file": "konten/RS-0012.html",
   "title": "Mengapa Metodologi Uji Klinis Kardiovaskular Penting bagi Masyarakat",
   "en": "Why Cardiovascular Clinical Trial Methodology Matters to the Public",
-  "desc": "Setiap obat jantung yang Anda minum hari ini lolos dari uji klinis yang dirancang dengan cermat. Randomisasi, penyamaran, dan analisis yang jujur memisahkan pengobatan yang benar-benar menolong dari yang hanya tampak menolong. Saksikan uji acak berjalan dalam simulasi 4D."
+  "desc": "Setiap obat jantung yang Anda minum hari ini lolos dari uji klinis yang dirancang dengan cermat. Randomisasi, penyamaran, dan analisis yang jujur memisahkan pengobatan yang benar-benar menolong dari yang hanya tampak menolong. Saksikan uji acak berjalan dalam simulasi 4D.",
+  "cover": "konten/cover/RS-0012.webp"
  },
  {
   "code": "RS-0071",
   "file": "konten/RS-0071.html",
   "title": "Mengapa Kecerdasan Artifisial dalam Kardiologi Penting bagi Masyarakat",
   "en": "Why Artificial Intelligence in Cardiology Matters to the Public",
-  "desc": "Kecerdasan artifisial (AI) mulai membantu membaca EKG, menganalisis gambar jantung, dan memperkirakan risiko penyakit. Masyarakat perlu tahu manfaat, batasan, dan hak sebagai pasien. Lihat jaringan saraf 3D “membaca” EKG dan memberi keluaran."
+  "desc": "Kecerdasan artifisial (AI) mulai membantu membaca EKG, menganalisis gambar jantung, dan memperkirakan risiko penyakit. Masyarakat perlu tahu manfaat, batasan, dan hak sebagai pasien. Lihat jaringan saraf 3D “membaca” EKG dan memberi keluaran.",
+  "cover": "konten/cover/RS-0071.webp"
  },
  {
   "code": "SP-0001",
   "file": "konten/SP-0001.html",
   "title": "Memahami Kardio-Onkologi dengan Bahasa Sederhana",
   "en": "Understanding Cardio-Oncology in Plain Language",
-  "desc": "Pengobatan kanker modern menyelamatkan banyak nyawa, tetapi beberapa obat dan radiasi dapat memengaruhi jantung. Kardio-onkologi menjaga jantung pasien kanker sebelum, selama, dan sesudah terapi. Lihat dalam 4D bagaimana pemantauan dan proteksi menjaga fungsi pompa sepanjang bulan-bulan pengobatan."
+  "desc": "Pengobatan kanker modern menyelamatkan banyak nyawa, tetapi beberapa obat dan radiasi dapat memengaruhi jantung. Kardio-onkologi menjaga jantung pasien kanker sebelum, selama, dan sesudah terapi. Lihat dalam 4D bagaimana pemantauan dan proteksi menjaga fungsi pompa sepanjang bulan-bulan pengobatan.",
+  "cover": "konten/cover/SP-0001.webp"
  },
  {
   "code": "VA-0001",
   "file": "konten/VA-0001.html",
   "title": "Kenali Aneurisma Aorta Abdominal: Gejala, Penyebab, dan Kapan ke Dokter",
   "en": "Know Abdominal Aortic Aneurysm: Symptoms, Causes, and When to See a Doctor",
-  "desc": "Aneurisma aorta abdominal (AAA) adalah pelebaran permanen aorta di perut. Biasanya tanpa gejala, tetapi bila pecah dapat mengancam nyawa. Gunakan model 3D untuk melihat bagaimana aorta melebar dan kapan tindakan dipertimbangkan."
+  "desc": "Aneurisma aorta abdominal (AAA) adalah pelebaran permanen aorta di perut. Biasanya tanpa gejala, tetapi bila pecah dapat mengancam nyawa. Gunakan model 3D untuk melihat bagaimana aorta melebar dan kapan tindakan dipertimbangkan.",
+  "cover": "konten/cover/VA-0001.webp"
  },
  {
   "code": "VA-0169",
   "file": "konten/VA-0169.html",
   "title": "Kenali Trombosis Vena Dalam (DVT): Gejala, Penyebab, dan Kapan ke Dokter",
   "en": "Know Deep Vein Thrombosis: Symptoms, Causes, and When to See a Doctor",
-  "desc": "Trombosis vena dalam (DVT) adalah bekuan darah di vena dalam, paling sering di betis atau paha. Bahaya terbesarnya: bekuan dapat lepas dan menyumbat paru (emboli paru). Lihat dalam 4D bagaimana bekuan tumbuh saat tubuh lama tidak bergerak, dan bagaimana pompa otot betis mencegahnya."
+  "desc": "Trombosis vena dalam (DVT) adalah bekuan darah di vena dalam, paling sering di betis atau paha. Bahaya terbesarnya: bekuan dapat lepas dan menyumbat paru (emboli paru). Lihat dalam 4D bagaimana bekuan tumbuh saat tubuh lama tidak bergerak, dan bagaimana pompa otot betis mencegahnya.",
+  "cover": "konten/cover/VA-0169.webp"
  },
  {
   "code": "VA-0434",
   "file": "konten/VA-0434.html",
   "title": "Diseksi Aorta: Tanda Bahaya yang Tidak Boleh Diabaikan",
   "en": "Aortic Dissection: Warning Signs You Should Never Ignore",
-  "desc": "Diseksi aorta terjadi ketika lapisan dalam aorta robek dan darah menyusup di antara lapisan dinding, membentuk saluran palsu. Ini kegawatdaruratan yang mengancam nyawa dan butuh pertolongan dalam hitungan jam. Saksikan robekan menjalar dalam simulasi 4D."
+  "desc": "Diseksi aorta terjadi ketika lapisan dalam aorta robek dan darah menyusup di antara lapisan dinding, membentuk saluran palsu. Ini kegawatdaruratan yang mengancam nyawa dan butuh pertolongan dalam hitungan jam. Saksikan robekan menjalar dalam simulasi 4D.",
+  "cover": "konten/cover/VA-0434.webp"
  },
  {
   "code": "VHD-0001",
   "file": "konten/VHD-0001.html",
   "title": "Kenali Stenosis Aorta: Gejala, Penyebab, dan Kapan ke Dokter",
   "en": "Know Aortic Stenosis: Symptoms, Causes, and When to See a Doctor",
-  "desc": "Stenosis aorta adalah penyempitan katup aorta, “pintu keluar” utama jantung. Katup yang kaku dan berkapur memaksa jantung bekerja jauh lebih keras. Bandingkan katup normal dan katup yang menyempit dalam simulasi 3D."
+  "desc": "Stenosis aorta adalah penyempitan katup aorta, “pintu keluar” utama jantung. Katup yang kaku dan berkapur memaksa jantung bekerja jauh lebih keras. Bandingkan katup normal dan katup yang menyempit dalam simulasi 3D.",
+  "cover": "konten/cover/VHD-0001.webp"
  },
  {
   "code": "VHD-0049",
   "file": "konten/VHD-0049.html",
   "title": "Kenali Stenosis Mitral: Gejala, Penyebab, dan Kapan ke Dokter",
   "en": "Know Mitral Stenosis: Symptoms, Causes, and When to See a Doctor",
-  "desc": "Stenosis mitral adalah penyempitan katup antara serambi kiri dan bilik kiri, paling sering akibat demam rematik di masa kecil. Darah “mengantre” di serambi kiri dan paru, menyebabkan sesak dan fibrilasi atrium. Bandingkan katup mitral normal dan yang menyempit dalam 4D."
+  "desc": "Stenosis mitral adalah penyempitan katup antara serambi kiri dan bilik kiri, paling sering akibat demam rematik di masa kecil. Darah “mengantre” di serambi kiri dan paru, menyebabkan sesak dan fibrilasi atrium. Bandingkan katup mitral normal dan yang menyempit dalam 4D.",
+  "cover": "konten/cover/VHD-0049.webp"
  }
 ]
